@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-27T23:11:02.779Z",
+  "generated": "2026-11-28T23:11:43.947Z",
   "updates": {
-    "It's Nice That": {
-      "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
-      "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
-      "date": "2026-11-26",
-      "fresh": true
-    },
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
+      "fresh": false
+    },
+    "It's Nice That": {
+      "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
+      "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
+      "date": "2026-11-26",
       "fresh": false
     },
     "HTML Review – Archive": {
@@ -20,9 +20,15 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "FREOCAST",
-      "url": "https://fontsinuse.com/uses/81431/freocast",
-      "date": "2026-11-27",
+      "title": "Saytouché",
+      "url": "https://fontsinuse.com/uses/81452/saytouche",
+      "date": "2026-11-28",
+      "fresh": true
+    },
+    "Another Graphic": {
+      "title": "Nelly Nakahara",
+      "url": "https://anothergraphic.org/nelly-nakahara-2/",
+      "date": "2026-11-28",
       "fresh": true
     },
     "Brands in Motion": {
@@ -31,23 +37,17 @@
       "date": "2026-11-20",
       "fresh": false
     },
-    "Another Graphic": {
-      "title": "Nelly Nakahara",
-      "url": "https://anothergraphic.org/nelly-nakahara-2/",
-      "date": "2026-11-28",
-      "fresh": true
-    },
-    "Hallointer": {
-      "title": "meretkern.de",
-      "url": "https://hallointer.net/meretkern-de",
-      "date": "2026-11-25",
-      "fresh": false
-    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
       "fresh": false
+    },
+    "Hallointer": {
+      "title": "intimacy-machine.net",
+      "url": "https://hallointer.net/intimacy-machine-net",
+      "date": "2026-11-29",
+      "fresh": true
     },
     "Visual Journal": {
       "title": "Tare",
@@ -59,30 +59,30 @@
       "title": "Self-PortraitsVivian Maierヴィヴィアン・マイヤー",
       "url": "https://www.books-atelier.com/?pid=194913786",
       "date": "2026-11-26",
-      "fresh": true
-    },
-    "Nostos Books": {
-      "title": "Sony Design Making Modearn",
-      "url": "https://nostos.jp/archives/266621",
-      "date": "2026-11-27",
-      "fresh": true
-    },
-    "Page Spread": {
-      "title": "COMME des GARÇONS 1991 Monumental B0 Poster",
-      "url": "https://page-spread.com/comme-des-garcons-1991-monumental-b0-poster/",
-      "date": "2026-11-26",
-      "fresh": true
-    },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
       "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
       "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
       "date": "2026-10-07",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "COMME des GARÇONS 1991 Monumental B0 Poster",
+      "url": "https://page-spread.com/comme-des-garcons-1991-monumental-b0-poster/",
+      "date": "2026-11-26",
+      "fresh": false
+    },
+    "Nostos Books": {
+      "title": "Sony Design Making Modearn",
+      "url": "https://nostos.jp/archives/266621",
+      "date": "2026-11-27",
+      "fresh": false
+    },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -92,15 +92,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "森星が初写真展を京都・東京で開催。光と時間が織りなす、目に見えない世界を写す",
-      "url": "https://imaonline.jp/news/exhibition/20261127/",
-      "date": "2026-11-27",
+      "title": "福島・小高の風景を5年の時を経て再構成。濵本奏写真展「木、傷、森」が開催",
+      "url": "https://imaonline.jp/news/exhibition/20261128/",
+      "date": "2026-11-28",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "森星が初写真展を京都・東京で開催。光と時間が織りなす、目に見えない世界を写す",
-      "url": "https://imaonline.jp/news/exhibition/20261127/",
-      "date": "2026-11-27",
+      "title": "福島・小高の風景を5年の時を経て再構成。濵本奏写真展「木、傷、森」が開催",
+      "url": "https://imaonline.jp/news/exhibition/20261128/",
+      "date": "2026-11-28",
       "fresh": true
     },
     "ECAL Typefaces": {
