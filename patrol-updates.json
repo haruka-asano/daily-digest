@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-28T23:11:43.947Z",
+  "generated": "2026-11-29T23:11:05.385Z",
   "updates": {
-    "Site of Sites": {
-      "title": "Product Spotlight with Yael Renous / Brik",
-      "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
-      "date": "2026-08-18",
-      "fresh": false
-    },
     "It's Nice That": {
       "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
       "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
       "date": "2026-11-26",
+      "fresh": false
+    },
+    "Site of Sites": {
+      "title": "Product Spotlight with Yael Renous / Brik",
+      "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
+      "date": "2026-08-18",
       "fresh": false
     },
     "HTML Review – Archive": {
@@ -20,16 +20,16 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Saytouché",
-      "url": "https://fontsinuse.com/uses/81452/saytouche",
-      "date": "2026-11-28",
+      "title": "Alka-Seltzer International ad series",
+      "url": "https://fontsinuse.com/uses/79113/alka-seltzer-international-ad-series",
+      "date": "2026-11-30",
       "fresh": true
     },
     "Another Graphic": {
       "title": "Nelly Nakahara",
       "url": "https://anothergraphic.org/nelly-nakahara-2/",
       "date": "2026-11-28",
-      "fresh": true
+      "fresh": false
     },
     "Brands in Motion": {
       "title": "Taking Up Space: Play’s Brand Identity for Midi",
@@ -43,16 +43,28 @@
       "date": "2020-12-02",
       "fresh": false
     },
-    "Hallointer": {
-      "title": "intimacy-machine.net",
-      "url": "https://hallointer.net/intimacy-machine-net",
-      "date": "2026-11-29",
-      "fresh": true
-    },
     "Visual Journal": {
       "title": "Tare",
       "url": "https://visualjournal.it/home/2026/tare",
       "date": "2026-11-25",
+      "fresh": false
+    },
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "COMME des GARÇONS 1991 Monumental B0 Poster",
+      "url": "https://page-spread.com/comme-des-garcons-1991-monumental-b0-poster/",
+      "date": "2026-11-26",
+      "fresh": false
+    },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
       "fresh": false
     },
     "Books Atelier": {
@@ -67,40 +79,22 @@
       "date": "2026-10-07",
       "fresh": false
     },
-    "Page Spread": {
-      "title": "COMME des GARÇONS 1991 Monumental B0 Poster",
-      "url": "https://page-spread.com/comme-des-garcons-1991-monumental-b0-poster/",
-      "date": "2026-11-26",
-      "fresh": false
-    },
     "Nostos Books": {
-      "title": "Sony Design Making Modearn",
-      "url": "https://nostos.jp/archives/266621",
-      "date": "2026-11-27",
-      "fresh": false
-    },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
-      "fresh": false
-    },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
-      "fresh": false
+      "title": "40 Years Danish Furniture Design Book",
+      "url": "https://nostos.jp/archives/582429",
+      "date": "2026-11-30",
+      "fresh": true
     },
     "IMA Pedia – Artist": {
-      "title": "福島・小高の風景を5年の時を経て再構成。濵本奏写真展「木、傷、森」が開催",
-      "url": "https://imaonline.jp/news/exhibition/20261128/",
-      "date": "2026-11-28",
+      "title": "ロマン・ラプラードがBAO BAO ISSEY MIYAKEを通してパリの街を再発見。特別展開催",
+      "url": "https://imaonline.jp/news/exhibition/20261129/",
+      "date": "2026-11-29",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "福島・小高の風景を5年の時を経て再構成。濵本奏写真展「木、傷、森」が開催",
-      "url": "https://imaonline.jp/news/exhibition/20261128/",
-      "date": "2026-11-28",
+      "title": "ロマン・ラプラードがBAO BAO ISSEY MIYAKEを通してパリの街を再発見。特別展開催",
+      "url": "https://imaonline.jp/news/exhibition/20261129/",
+      "date": "2026-11-29",
       "fresh": true
     },
     "ECAL Typefaces": {
