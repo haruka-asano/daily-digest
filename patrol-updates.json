@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-29T23:11:05.385Z",
+  "generated": "2026-11-30T23:12:40.680Z",
   "updates": {
-    "It's Nice That": {
-      "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
-      "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
-      "date": "2026-11-26",
-      "fresh": false
-    },
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
       "fresh": false
+    },
+    "It's Nice That": {
+      "title": "“Great work and great balance is possible, but not in every studio.”",
+      "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+      "date": "2026-11-30",
+      "fresh": true
     },
     "HTML Review – Archive": {
       "title": "Submissions are open",
@@ -20,22 +20,22 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Alka-Seltzer International ad series",
-      "url": "https://fontsinuse.com/uses/79113/alka-seltzer-international-ad-series",
+      "title": "Robson Rak | Permanent Residence",
+      "url": "https://fontsinuse.com/uses/81009/robson-rak-permanent-residence",
       "date": "2026-11-30",
       "fresh": true
     },
-    "Another Graphic": {
-      "title": "Nelly Nakahara",
-      "url": "https://anothergraphic.org/nelly-nakahara-2/",
-      "date": "2026-11-28",
-      "fresh": false
-    },
     "Brands in Motion": {
-      "title": "Taking Up Space: Play’s Brand Identity for Midi",
-      "url": "https://www.brandsinmotion.xyz/resource/play-midi",
-      "date": "2026-11-20",
-      "fresh": false
+      "title": "Yat Fung Leung",
+      "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
+      "date": "2026-12-02",
+      "fresh": true
+    },
+    "Another Graphic": {
+      "title": "Carolina Incerti",
+      "url": "https://anothergraphic.org/carolina-incerti/",
+      "date": "2026-12-01",
+      "fresh": true
     },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
@@ -44,10 +44,22 @@
       "fresh": false
     },
     "Visual Journal": {
-      "title": "Tare",
-      "url": "https://visualjournal.it/home/2026/tare",
-      "date": "2026-11-25",
+      "title": "FROMETO",
+      "url": "https://visualjournal.it/home/2026/frometo",
+      "date": "2026-11-29",
       "fresh": false
+    },
+    "Books Atelier": {
+      "title": "Self-PortraitsVivian Maierヴィヴィアン・マイヤー",
+      "url": "https://www.books-atelier.com/?pid=194913786",
+      "date": "2026-11-26",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "idea 280 : DesignX2K",
+      "url": "https://page-spread.com/idea-280-designx2k/",
+      "date": "2026-11-30",
+      "fresh": true
     },
     "SDA Member Archives": {
       "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
@@ -55,22 +67,10 @@
       "date": "2025-11-13",
       "fresh": false
     },
-    "Page Spread": {
-      "title": "COMME des GARÇONS 1991 Monumental B0 Poster",
-      "url": "https://page-spread.com/comme-des-garcons-1991-monumental-b0-poster/",
-      "date": "2026-11-26",
-      "fresh": false
-    },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
       "url": "https://www.bird-graphics.com/?p=44711",
       "date": "2025-10-23",
-      "fresh": false
-    },
-    "Books Atelier": {
-      "title": "Self-PortraitsVivian Maierヴィヴィアン・マイヤー",
-      "url": "https://www.books-atelier.com/?pid=194913786",
-      "date": "2026-11-26",
       "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
@@ -80,21 +80,21 @@
       "fresh": false
     },
     "Nostos Books": {
-      "title": "40 Years Danish Furniture Design Book",
-      "url": "https://nostos.jp/archives/582429",
+      "title": "Danish Furniture Design in the 20th Century",
+      "url": "https://nostos.jp/archives/582430",
+      "date": "2026-12-01",
+      "fresh": true
+    },
+    "IMA Graphy": {
+      "title": "TOKYO ART BOOK FAIR、2027年1月下旬に2週末にわたって開催",
+      "url": "https://imaonline.jp/news/event/20261130/",
       "date": "2026-11-30",
       "fresh": true
     },
     "IMA Pedia – Artist": {
-      "title": "ロマン・ラプラードがBAO BAO ISSEY MIYAKEを通してパリの街を再発見。特別展開催",
-      "url": "https://imaonline.jp/news/exhibition/20261129/",
-      "date": "2026-11-29",
-      "fresh": true
-    },
-    "IMA Graphy": {
-      "title": "ロマン・ラプラードがBAO BAO ISSEY MIYAKEを通してパリの街を再発見。特別展開催",
-      "url": "https://imaonline.jp/news/exhibition/20261129/",
-      "date": "2026-11-29",
+      "title": "TOKYO ART BOOK FAIR、2027年1月下旬に2週末にわたって開催",
+      "url": "https://imaonline.jp/news/event/20261130/",
+      "date": "2026-11-30",
       "fresh": true
     },
     "ECAL Typefaces": {
