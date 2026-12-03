@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T23:11:18.564Z",
+  "generated": "2026-12-03T23:10:57.806Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -7,35 +7,35 @@
       "date": "2026-08-18",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "More than a trend report – Stocksy’s Existential Grammar explores how images work",
-      "url": "https://www.itsnicethat.com/articles/stocksy-existential-grammar-trend-report-creative-industry-sponsored-content-021226",
-      "date": "2026-12-02",
-      "fresh": true
-    },
-    "Fonts In Use": {
-      "title": "Gatluzi",
-      "url": "https://fontsinuse.com/uses/80060/gatluzi",
-      "date": "2026-12-02",
-      "fresh": true
-    },
     "HTML Review – Archive": {
       "title": "Submissions are open",
       "url": "https://thehtml.review/submit.html",
       "date": "2026-11-01",
       "fresh": false
     },
-    "Another Graphic": {
-      "title": "Studio Yukiko",
-      "url": "https://anothergraphic.org/studio-yukiko-3/",
+    "It's Nice That": {
+      "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
+      "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
       "date": "2026-12-03",
+      "fresh": true
+    },
+    "Fonts In Use": {
+      "title": "Auto dos anfitriões exhibition catalog",
+      "url": "https://fontsinuse.com/uses/81087/auto-dos-anfitrioes-exhibition-catalog",
+      "date": "2026-12-03",
+      "fresh": true
+    },
+    "Another Graphic": {
+      "title": "Damien poulain",
+      "url": "https://anothergraphic.org/damien-poulain/",
+      "date": "2026-12-04",
       "fresh": true
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
-      "fresh": true
+      "fresh": false
     },
     "Hallointer": {
       "title": "siteplan.lidofestival.co.uk",
@@ -43,16 +43,16 @@
       "date": "2026-12-02",
       "fresh": true
     },
+    "Visual Journal": {
+      "title": "Ilail",
+      "url": "https://visualjournal.it/home/2026/ilail",
+      "date": "2026-12-02",
+      "fresh": false
+    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
-      "fresh": false
-    },
-    "Visual Journal": {
-      "title": "Casa Gay 1893",
-      "url": "https://visualjournal.it/home/2026/casagay1893",
-      "date": "2026-12-01",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -62,10 +62,10 @@
       "fresh": false
     },
     "Books Atelier": {
-      "title": "Self-PortraitsVivian Maierヴィヴィアン・マイヤー",
-      "url": "https://www.books-atelier.com/?pid=194913786",
-      "date": "2026-11-26",
-      "fresh": false
+      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
+      "url": "https://www.books-atelier.com/?pid=195010847",
+      "date": "2026-12-02",
+      "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
@@ -73,16 +73,16 @@
       "date": "2026-10-07",
       "fresh": false
     },
-    "Nostos Books": {
-      "title": "Mario Giacomelli 黒と白の往還の果てに &#124; マリオ・ジャコメッリ",
-      "url": "https://nostos.jp/archives/410262",
-      "date": "2026-12-03",
-      "fresh": true
-    },
     "Page Spread": {
       "title": "30 Years of Swiss Typographic Discourse in the Typografische Monatsblätter: TM RSI SGM 1960 &#8211; 90",
       "url": "https://page-spread.com/30-years-of-swiss-typographic-discourse/",
       "date": "2026-12-01",
+      "fresh": false
+    },
+    "Nostos Books": {
+      "title": "Tori &#124; Yamamoto Masao",
+      "url": "https://nostos.jp/archives/582453",
+      "date": "2026-12-04",
       "fresh": true
     },
     "Bird Graphics": {
@@ -92,15 +92,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "IMAが写真学校開講！町口覚がメイン講師を務め、写真集制作から展示販売まで実践！",
-      "url": "https://imaonline.jp/news/ima/20261202/",
-      "date": "2026-12-02",
+      "title": "犬と人間をめぐるユーモアと哀感。エリオット・アーウィットの写真展が虎ノ門で開催",
+      "url": "https://imaonline.jp/news/exhibition/20261203/",
+      "date": "2026-12-03",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "IMAが写真学校開講！町口覚がメイン講師を務め、写真集制作から展示販売まで実践！",
-      "url": "https://imaonline.jp/news/ima/20261202/",
-      "date": "2026-12-02",
+      "title": "犬と人間をめぐるユーモアと哀感。エリオット・アーウィットの写真展が虎ノ門で開催",
+      "url": "https://imaonline.jp/news/exhibition/20261203/",
+      "date": "2026-12-03",
       "fresh": true
     },
     "ECAL Typefaces": {
