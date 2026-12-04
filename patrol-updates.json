@@ -1,6 +1,12 @@
 {
-  "generated": "2026-12-03T23:10:57.806Z",
+  "generated": "2026-12-04T23:11:17.799Z",
   "updates": {
+    "It's Nice That": {
+      "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
+      "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+      "date": "2026-12-03",
+      "fresh": true
+    },
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
@@ -13,35 +19,29 @@
       "date": "2026-11-01",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
-      "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
-      "date": "2026-12-03",
-      "fresh": true
-    },
     "Fonts In Use": {
-      "title": "Auto dos anfitriões exhibition catalog",
-      "url": "https://fontsinuse.com/uses/81087/auto-dos-anfitrioes-exhibition-catalog",
-      "date": "2026-12-03",
+      "title": "Colloque SHESL 2026",
+      "url": "https://fontsinuse.com/uses/74590/colloque-shesl-2026-1",
+      "date": "2026-12-04",
       "fresh": true
     },
     "Another Graphic": {
-      "title": "Damien poulain",
-      "url": "https://anothergraphic.org/damien-poulain/",
-      "date": "2026-12-04",
+      "title": "Leonard Behre",
+      "url": "https://anothergraphic.org/leonard-behre/",
+      "date": "2026-12-05",
       "fresh": true
+    },
+    "Hallointer": {
+      "title": "siteplan.lidofestival.co.uk",
+      "url": "https://hallointer.net/siteplan-lidofestival-co-uk",
+      "date": "2026-12-02",
+      "fresh": false
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
       "fresh": false
-    },
-    "Hallointer": {
-      "title": "siteplan.lidofestival.co.uk",
-      "url": "https://hallointer.net/siteplan-lidofestival-co-uk",
-      "date": "2026-12-02",
-      "fresh": true
     },
     "Visual Journal": {
       "title": "Ilail",
@@ -65,7 +65,7 @@
       "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
       "url": "https://www.books-atelier.com/?pid=195010847",
       "date": "2026-12-02",
-      "fresh": true
+      "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
@@ -74,10 +74,10 @@
       "fresh": false
     },
     "Page Spread": {
-      "title": "30 Years of Swiss Typographic Discourse in the Typografische Monatsblätter: TM RSI SGM 1960 &#8211; 90",
-      "url": "https://page-spread.com/30-years-of-swiss-typographic-discourse/",
-      "date": "2026-12-01",
-      "fresh": false
+      "title": "idea 313 : Warp Records",
+      "url": "https://page-spread.com/idea-313-warp-records/",
+      "date": "2026-12-04",
+      "fresh": true
     },
     "Nostos Books": {
       "title": "Tori &#124; Yamamoto Masao",
@@ -92,15 +92,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "犬と人間をめぐるユーモアと哀感。エリオット・アーウィットの写真展が虎ノ門で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261203/",
-      "date": "2026-12-03",
+      "title": "アーヴィング・ペンの約70年にわたる創作活動をたどる。Paceギャラリー東京で初の写真展",
+      "url": "https://imaonline.jp/news/exhibition/20261204/",
+      "date": "2026-12-04",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "犬と人間をめぐるユーモアと哀感。エリオット・アーウィットの写真展が虎ノ門で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261203/",
-      "date": "2026-12-03",
+      "title": "アーヴィング・ペンの約70年にわたる創作活動をたどる。Paceギャラリー東京で初の写真展",
+      "url": "https://imaonline.jp/news/exhibition/20261204/",
+      "date": "2026-12-04",
       "fresh": true
     },
     "ECAL Typefaces": {
