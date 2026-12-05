@@ -1,16 +1,10 @@
 {
-  "generated": "2026-12-04T23:11:17.799Z",
+  "generated": "2026-12-05T23:11:05.940Z",
   "updates": {
     "It's Nice That": {
       "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
       "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
       "date": "2026-12-03",
-      "fresh": true
-    },
-    "Site of Sites": {
-      "title": "Product Spotlight with Yael Renous / Brik",
-      "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
-      "date": "2026-08-18",
       "fresh": false
     },
     "HTML Review – Archive": {
@@ -20,10 +14,16 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Colloque SHESL 2026",
-      "url": "https://fontsinuse.com/uses/74590/colloque-shesl-2026-1",
-      "date": "2026-12-04",
+      "title": "Onyx",
+      "url": "https://fontsinuse.com/uses/78506/onyx",
+      "date": "2026-12-05",
       "fresh": true
+    },
+    "Site of Sites": {
+      "title": "Product Spotlight with Yael Renous / Brik",
+      "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
+      "date": "2026-08-18",
+      "fresh": false
     },
     "Another Graphic": {
       "title": "Leonard Behre",
@@ -61,12 +61,6 @@
       "date": "2025-11-13",
       "fresh": false
     },
-    "Books Atelier": {
-      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
-      "url": "https://www.books-atelier.com/?pid=195010847",
-      "date": "2026-12-02",
-      "fresh": false
-    },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
       "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
@@ -79,35 +73,41 @@
       "date": "2026-12-04",
       "fresh": true
     },
-    "Nostos Books": {
-      "title": "Tori &#124; Yamamoto Masao",
-      "url": "https://nostos.jp/archives/582453",
-      "date": "2026-12-04",
-      "fresh": true
-    },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
       "url": "https://www.bird-graphics.com/?p=44711",
       "date": "2025-10-23",
       "fresh": false
     },
-    "IMA Pedia – Artist": {
-      "title": "アーヴィング・ペンの約70年にわたる創作活動をたどる。Paceギャラリー東京で初の写真展",
-      "url": "https://imaonline.jp/news/exhibition/20261204/",
-      "date": "2026-12-04",
-      "fresh": true
+    "Books Atelier": {
+      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
+      "url": "https://www.books-atelier.com/?pid=195010847",
+      "date": "2026-12-02",
+      "fresh": false
     },
-    "IMA Graphy": {
-      "title": "アーヴィング・ペンの約70年にわたる創作活動をたどる。Paceギャラリー東京で初の写真展",
-      "url": "https://imaonline.jp/news/exhibition/20261204/",
+    "Nostos Books": {
+      "title": "Tori &#124; Yamamoto Masao",
+      "url": "https://nostos.jp/archives/582453",
       "date": "2026-12-04",
-      "fresh": true
+      "fresh": false
     },
     "ECAL Typefaces": {
       "title": "Steady Letters",
       "url": "https://ecal-typefaces.ch/steady-letters/",
       "date": "2026-11-24",
       "fresh": false
+    },
+    "IMA Pedia – Artist": {
+      "title": "“母”という存在を2つのシリーズから見つめ直す。馬場磨貴写真展",
+      "url": "https://imaonline.jp/news/exhibition/20261205/",
+      "date": "2026-12-05",
+      "fresh": true
+    },
+    "IMA Graphy": {
+      "title": "“母”という存在を2つのシリーズから見つめ直す。馬場磨貴写真展",
+      "url": "https://imaonline.jp/news/exhibition/20261205/",
+      "date": "2026-12-05",
+      "fresh": true
     }
   }
 }
