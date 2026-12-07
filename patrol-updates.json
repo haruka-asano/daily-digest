@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T23:10:50.062Z",
+  "generated": "2026-12-07T23:12:06.112Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -8,10 +8,10 @@
       "fresh": false
     },
     "It's Nice That": {
-      "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
-      "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
-      "date": "2026-12-03",
-      "fresh": false
+      "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
+      "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+      "date": "2026-12-07",
+      "fresh": true
     },
     "HTML Review – Archive": {
       "title": "Submissions are open",
@@ -20,22 +20,22 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "“Einmal Moin! reicht!” greeting card",
-      "url": "https://fontsinuse.com/uses/81971/einmal-moin-reicht-greeting-card",
+      "title": "Don Kichot at Teatr im. Adama Mickiewicza posters",
+      "url": "https://fontsinuse.com/uses/81421/don-kichot-at-teatr-im-adama-mickiewicza-post",
       "date": "2026-12-07",
       "fresh": true
-    },
-    "Another Graphic": {
-      "title": "Leonard Behre",
-      "url": "https://anothergraphic.org/leonard-behre/",
-      "date": "2026-12-05",
-      "fresh": false
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
       "fresh": false
+    },
+    "Another Graphic": {
+      "title": "Elias Charné",
+      "url": "https://anothergraphic.org/elias-charne/",
+      "date": "2026-12-08",
+      "fresh": true
     },
     "Hallointer": {
       "title": "siteplan.lidofestival.co.uk",
@@ -44,9 +44,9 @@
       "fresh": false
     },
     "Visual Journal": {
-      "title": "Ilail",
-      "url": "https://visualjournal.it/home/2026/ilail",
-      "date": "2026-12-02",
+      "title": "Atmos",
+      "url": "https://visualjournal.it/home/2026/atmos",
+      "date": "2026-12-04",
       "fresh": false
     },
     "Whitney Design": {
@@ -55,23 +55,17 @@
       "date": "2020-12-02",
       "fresh": false
     },
-    "Nostos Books": {
-      "title": "Hysteric No.3 Jack Pierson 80’s",
-      "url": "https://nostos.jp/archives/584876",
-      "date": "2026-12-07",
-      "fresh": true
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
+      "fresh": false
     },
     "Page Spread": {
-      "title": "idea 352 : Video Game Graphic",
-      "url": "https://page-spread.com/idea-352-video-game-graphic/",
+      "title": "COMME des GARÇONS 1998 FW DM Gabriel Orozco",
+      "url": "https://page-spread.com/comme-des-garcons-1989-fw-dm/",
       "date": "2026-12-07",
       "fresh": true
-    },
-    "Books Atelier": {
-      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
-      "url": "https://www.books-atelier.com/?pid=195010847",
-      "date": "2026-12-02",
-      "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
@@ -79,11 +73,17 @@
       "date": "2026-10-07",
       "fresh": false
     },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
+    "Books Atelier": {
+      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
+      "url": "https://www.books-atelier.com/?pid=195010847",
+      "date": "2026-12-02",
       "fresh": false
+    },
+    "Nostos Books": {
+      "title": "資生堂化粧品史 1897-1997 商品をして、すべてを語らしめよ。",
+      "url": "https://nostos.jp/archives/188422",
+      "date": "2026-12-08",
+      "fresh": true
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
@@ -92,15 +92,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "クリス・ローズがボッテガ・ヴェネタで捉えたヴェネツィアの色彩と質感",
-      "url": "https://imaonline.jp/news/others/20261206/",
-      "date": "2026-12-06",
+      "title": "幾何学的な光の直線と身体の曲線が交差する。吉野孝行写真展「Beyond the Lines ― 光の境界 ―」",
+      "url": "https://imaonline.jp/news/exhibition/20261207/",
+      "date": "2026-12-07",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "クリス・ローズがボッテガ・ヴェネタで捉えたヴェネツィアの色彩と質感",
-      "url": "https://imaonline.jp/news/others/20261206/",
-      "date": "2026-12-06",
+      "title": "幾何学的な光の直線と身体の曲線が交差する。吉野孝行写真展「Beyond the Lines ― 光の境界 ―」",
+      "url": "https://imaonline.jp/news/exhibition/20261207/",
+      "date": "2026-12-07",
       "fresh": true
     },
     "ECAL Typefaces": {
