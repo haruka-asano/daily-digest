@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T23:12:06.112Z",
+  "generated": "2026-12-08T23:11:05.898Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -8,9 +8,9 @@
       "fresh": false
     },
     "It's Nice That": {
-      "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
-      "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
-      "date": "2026-12-07",
+      "title": "Adobe Max 2026 sees Creative Cloud’s biggest leap yet in creative control",
+      "url": "https://www.itsnicethat.com/articles/adobe-max-2026-event-sponsored-content-081226",
+      "date": "2026-12-08",
       "fresh": true
     },
     "HTML Review – Archive": {
@@ -20,9 +20,15 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Don Kichot at Teatr im. Adama Mickiewicza posters",
-      "url": "https://fontsinuse.com/uses/81421/don-kichot-at-teatr-im-adama-mickiewicza-post",
-      "date": "2026-12-07",
+      "title": "Walker Design Triennial: Beyond Materialism",
+      "url": "https://fontsinuse.com/uses/81640/walker-design-triennial-beyond-materialism",
+      "date": "2026-12-08",
+      "fresh": true
+    },
+    "Another Graphic": {
+      "title": "Luis Adrian Borchardt",
+      "url": "https://anothergraphic.org/luis-adrian-borchardt-2/",
+      "date": "2026-12-09",
       "fresh": true
     },
     "Brands in Motion": {
@@ -31,11 +37,11 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Another Graphic": {
-      "title": "Elias Charné",
-      "url": "https://anothergraphic.org/elias-charne/",
-      "date": "2026-12-08",
-      "fresh": true
+    "Whitney Design": {
+      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
+      "url": "https://design.whitney.org/post/813893844258127872",
+      "date": "2020-12-02",
+      "fresh": false
     },
     "Hallointer": {
       "title": "siteplan.lidofestival.co.uk",
@@ -44,15 +50,9 @@
       "fresh": false
     },
     "Visual Journal": {
-      "title": "Atmos",
-      "url": "https://visualjournal.it/home/2026/atmos",
-      "date": "2026-12-04",
-      "fresh": false
-    },
-    "Whitney Design": {
-      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
-      "url": "https://design.whitney.org/post/813893844258127872",
-      "date": "2020-12-02",
+      "title": "Sensi Materie",
+      "url": "https://visualjournal.it/home/2026/sensimaterie",
+      "date": "2026-12-07",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -62,9 +62,9 @@
       "fresh": false
     },
     "Page Spread": {
-      "title": "COMME des GARÇONS 1998 FW DM Gabriel Orozco",
-      "url": "https://page-spread.com/comme-des-garcons-1989-fw-dm/",
-      "date": "2026-12-07",
+      "title": "COMME des GARÇONS 2011 Six Izumi Kato",
+      "url": "https://page-spread.com/comme-des-garcons-six-izumi-kato/",
+      "date": "2026-12-08",
       "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
@@ -80,9 +80,9 @@
       "fresh": false
     },
     "Nostos Books": {
-      "title": "資生堂化粧品史 1897-1997 商品をして、すべてを語らしめよ。",
-      "url": "https://nostos.jp/archives/188422",
-      "date": "2026-12-08",
+      "title": "写真と絵画 セザンヌより 柴田敏雄と鈴木理策",
+      "url": "https://nostos.jp/archives/373944",
+      "date": "2026-12-09",
       "fresh": true
     },
     "Bird Graphics": {
@@ -91,16 +91,16 @@
       "date": "2025-10-23",
       "fresh": false
     },
-    "IMA Pedia – Artist": {
-      "title": "幾何学的な光の直線と身体の曲線が交差する。吉野孝行写真展「Beyond the Lines ― 光の境界 ―」",
-      "url": "https://imaonline.jp/news/exhibition/20261207/",
-      "date": "2026-12-07",
+    "IMA Graphy": {
+      "title": "多和田有希の初期作から最新作まで、約20年の実践を収載した写真集",
+      "url": "https://imaonline.jp/news/photobook/20261208/",
+      "date": "2026-12-08",
       "fresh": true
     },
-    "IMA Graphy": {
-      "title": "幾何学的な光の直線と身体の曲線が交差する。吉野孝行写真展「Beyond the Lines ― 光の境界 ―」",
-      "url": "https://imaonline.jp/news/exhibition/20261207/",
-      "date": "2026-12-07",
+    "IMA Pedia – Artist": {
+      "title": "多和田有希の初期作から最新作まで、約20年の実践を収載した写真集",
+      "url": "https://imaonline.jp/news/photobook/20261208/",
+      "date": "2026-12-08",
       "fresh": true
     },
     "ECAL Typefaces": {
