@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T23:11:13.120Z",
+  "generated": "2026-12-12T23:11:11.881Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -7,22 +7,22 @@
       "date": "2026-08-18",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
-      "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
-      "date": "2026-12-10",
-      "fresh": true
-    },
     "HTML Review – Archive": {
       "title": "Submissions are open",
       "url": "https://thehtml.review/submit.html",
       "date": "2026-11-01",
       "fresh": false
     },
+    "It's Nice That": {
+      "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
+      "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+      "date": "2026-12-10",
+      "fresh": false
+    },
     "Fonts In Use": {
-      "title": "Heritage Days Brussels, 2022",
-      "url": "https://fontsinuse.com/uses/81016/heritage-days-brussels-2022",
-      "date": "2026-12-11",
+      "title": "Kenton Thatcher – Sessions exhibition and catalog",
+      "url": "https://fontsinuse.com/uses/81094/kenton-thatcher-sessions-exhibition-and-catal",
+      "date": "2026-12-12",
       "fresh": true
     },
     "Another Graphic": {
@@ -31,17 +31,11 @@
       "date": "2026-12-12",
       "fresh": true
     },
-    "Brands in Motion": {
-      "title": "Yat Fung Leung",
-      "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
-      "date": "2026-12-02",
-      "fresh": false
-    },
     "Hallointer": {
       "title": "catwentworth.com",
       "url": "https://hallointer.net/catwentworth-com",
       "date": "2026-12-11",
-      "fresh": true
+      "fresh": false
     },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
@@ -53,6 +47,12 @@
       "title": "We Folk",
       "url": "https://visualjournal.it/home/2026/wefolk",
       "date": "2026-12-10",
+      "fresh": false
+    },
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
       "fresh": false
     },
     "Books Atelier": {
@@ -71,18 +71,6 @@
       "title": "COMME des GARÇONS 2016 WERK DM 7 issues set",
       "url": "https://page-spread.com/comme-des-garcons-2016-werk-dm-7-issues-set/",
       "date": "2026-12-10",
-      "fresh": true
-    },
-    "Nostos Books": {
-      "title": "untitled 71-84 exhibition art book",
-      "url": "https://nostos.jp/archives/584920",
-      "date": "2026-12-10",
-      "fresh": false
-    },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
       "fresh": false
     },
     "Bird Graphics": {
@@ -91,22 +79,34 @@
       "date": "2025-10-23",
       "fresh": false
     },
+    "Nostos Books": {
+      "title": "untitled 71-84 exhibition art book",
+      "url": "https://nostos.jp/archives/584920",
+      "date": "2026-12-10",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "24の都市を巡った身体の記憶をたどる。西野壮平『Assembled 手の記憶』出版記念展が名古屋で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261211/",
-      "date": "2026-12-11",
+      "title": "24年の時を隔て、同じカメラで捉えたコレクションの舞台裏。櫻井啓裕写真展「LATENT / RETARD」",
+      "url": "https://imaonline.jp/news/exhibition/20261212/",
+      "date": "2026-12-12",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "24の都市を巡った身体の記憶をたどる。西野壮平『Assembled 手の記憶』出版記念展が名古屋で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261211/",
-      "date": "2026-12-11",
+      "title": "24年の時を隔て、同じカメラで捉えたコレクションの舞台裏。櫻井啓裕写真展「LATENT / RETARD」",
+      "url": "https://imaonline.jp/news/exhibition/20261212/",
+      "date": "2026-12-12",
       "fresh": true
     },
     "ECAL Typefaces": {
       "title": "Steady Letters",
       "url": "https://ecal-typefaces.ch/steady-letters/",
       "date": "2026-11-24",
+      "fresh": false
+    },
+    "Brands in Motion": {
+      "title": "Yat Fung Leung",
+      "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
+      "date": "2026-12-02",
       "fresh": false
     }
   }
