@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:10:53.068Z",
+  "generated": "2026-12-14T23:11:06.055Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -7,28 +7,34 @@
       "date": "2026-08-18",
       "fresh": false
     },
+    "It's Nice That": {
+      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
+      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
+      "date": "2026-12-15",
+      "fresh": true
+    },
     "HTML Review – Archive": {
       "title": "Submissions are open",
       "url": "https://thehtml.review/submit.html",
       "date": "2026-11-01",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
-      "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
-      "date": "2026-12-10",
-      "fresh": false
-    },
     "Fonts In Use": {
-      "title": "Christina Aguilera – Stripped album art",
-      "url": "https://fontsinuse.com/uses/66294/christina-aguilera-stripped-album-art",
-      "date": "2026-12-13",
+      "title": "Gebrüder Fenk invoice, 1949",
+      "url": "https://fontsinuse.com/uses/81025/gebrueder-fenk-invoice-1949",
+      "date": "2026-12-15",
       "fresh": true
     },
     "Another Graphic": {
-      "title": "Minjung Kim",
-      "url": "https://anothergraphic.org/minjung-kim/",
-      "date": "2026-12-12",
+      "title": "Samuel Weidmann",
+      "url": "https://anothergraphic.org/samuel-weidmann/",
+      "date": "2026-12-15",
+      "fresh": true
+    },
+    "Hallointer": {
+      "title": "catwentworth.com",
+      "url": "https://hallointer.net/catwentworth-com",
+      "date": "2026-12-11",
       "fresh": false
     },
     "Brands in Motion": {
@@ -37,22 +43,16 @@
       "date": "2026-12-02",
       "fresh": false
     },
+    "Visual Journal": {
+      "title": "Pullera",
+      "url": "https://visualjournal.it/home/2026/pullera",
+      "date": "2026-12-11",
+      "fresh": false
+    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
-      "fresh": false
-    },
-    "Hallointer": {
-      "title": "catwentworth.com",
-      "url": "https://hallointer.net/catwentworth-com",
-      "date": "2026-12-11",
-      "fresh": false
-    },
-    "Visual Journal": {
-      "title": "We Folk",
-      "url": "https://visualjournal.it/home/2026/wefolk",
-      "date": "2026-12-10",
       "fresh": false
     },
     "Books Atelier": {
@@ -61,29 +61,23 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Page Spread": {
-      "title": "COMME des GARÇONS 2016 WERK DM 7 issues set",
-      "url": "https://page-spread.com/comme-des-garcons-2016-werk-dm-7-issues-set/",
-      "date": "2026-12-10",
-      "fresh": false
-    },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
       "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
       "date": "2026-10-07",
       "fresh": false
     },
-    "Nostos Books": {
-      "title": "アイデア vs ザ・デザイナーズ・リパブリック コンプリート",
-      "url": "https://nostos.jp/archives/21170",
-      "date": "2026-12-14",
+    "Page Spread": {
+      "title": "Process; A Tomato Project Munich",
+      "url": "https://page-spread.com/process-a-tomato-project-munich/",
+      "date": "2026-12-15",
       "fresh": true
     },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
-      "fresh": false
+    "Nostos Books": {
+      "title": "手塚治虫を装丁する展",
+      "url": "https://nostos.jp/archives/222145",
+      "date": "2026-12-15",
+      "fresh": true
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
@@ -91,16 +85,22 @@
       "date": "2025-10-23",
       "fresh": false
     },
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "1巻き2000円！アート？なトイレットペーパーが発売",
-      "url": "https://imaonline.jp/news/others/20261213/",
-      "date": "2026-12-13",
+      "title": "リカルド・カセス、休憩中の大工らを捉えた写真から“時間”の本質を考察した作品集刊行",
+      "url": "https://imaonline.jp/news/photobook/20261214/",
+      "date": "2026-12-14",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "1巻き2000円！アート？なトイレットペーパーが発売",
-      "url": "https://imaonline.jp/news/others/20261213/",
-      "date": "2026-12-13",
+      "title": "リカルド・カセス、休憩中の大工らを捉えた写真から“時間”の本質を考察した作品集刊行",
+      "url": "https://imaonline.jp/news/photobook/20261214/",
+      "date": "2026-12-14",
       "fresh": true
     },
     "ECAL Typefaces": {
