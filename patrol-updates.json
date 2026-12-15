@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:11:06.055Z",
+  "generated": "2026-12-15T23:12:04.883Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -20,22 +20,16 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Gebrüder Fenk invoice, 1949",
-      "url": "https://fontsinuse.com/uses/81025/gebrueder-fenk-invoice-1949",
+      "title": "Jean Paul Gaultier",
+      "url": "https://fontsinuse.com/uses/45178/jean-paul-gaultier",
       "date": "2026-12-15",
       "fresh": true
     },
     "Another Graphic": {
-      "title": "Samuel Weidmann",
-      "url": "https://anothergraphic.org/samuel-weidmann/",
-      "date": "2026-12-15",
+      "title": "Ioana Petcu",
+      "url": "https://anothergraphic.org/ioana-petcu-2/",
+      "date": "2026-12-16",
       "fresh": true
-    },
-    "Hallointer": {
-      "title": "catwentworth.com",
-      "url": "https://hallointer.net/catwentworth-com",
-      "date": "2026-12-11",
-      "fresh": false
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
@@ -43,9 +37,9 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Visual Journal": {
-      "title": "Pullera",
-      "url": "https://visualjournal.it/home/2026/pullera",
+    "Hallointer": {
+      "title": "catwentworth.com",
+      "url": "https://hallointer.net/catwentworth-com",
       "date": "2026-12-11",
       "fresh": false
     },
@@ -55,10 +49,22 @@
       "date": "2020-12-02",
       "fresh": false
     },
+    "Visual Journal": {
+      "title": "Lululemon",
+      "url": "https://visualjournal.it/home/2026/lululemon",
+      "date": "2026-12-14",
+      "fresh": false
+    },
     "Books Atelier": {
       "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
       "url": "https://www.books-atelier.com/?pid=195010847",
       "date": "2026-12-02",
+      "fresh": false
+    },
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
       "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
@@ -68,15 +74,15 @@
       "fresh": false
     },
     "Page Spread": {
-      "title": "Process; A Tomato Project Munich",
-      "url": "https://page-spread.com/process-a-tomato-project-munich/",
+      "title": "idea special edition: typography-ex [pt.2]",
+      "url": "https://page-spread.com/idea-special-edition-typography-ex-pt2/",
       "date": "2026-12-15",
       "fresh": true
     },
     "Nostos Books": {
-      "title": "手塚治虫を装丁する展",
-      "url": "https://nostos.jp/archives/222145",
-      "date": "2026-12-15",
+      "title": "日本の民家 新版 &#124; 二川幸夫",
+      "url": "https://nostos.jp/archives/377329",
+      "date": "2026-12-16",
       "fresh": true
     },
     "Bird Graphics": {
@@ -85,22 +91,16 @@
       "date": "2025-10-23",
       "fresh": false
     },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
-      "fresh": false
-    },
     "IMA Pedia – Artist": {
-      "title": "リカルド・カセス、休憩中の大工らを捉えた写真から“時間”の本質を考察した作品集刊行",
-      "url": "https://imaonline.jp/news/photobook/20261214/",
-      "date": "2026-12-14",
+      "title": "東日本大震災の津波で一掃された“故郷”を編み上げた鈴木麻弓作品集",
+      "url": "https://imaonline.jp/news/photobook/20261215/",
+      "date": "2026-12-15",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "リカルド・カセス、休憩中の大工らを捉えた写真から“時間”の本質を考察した作品集刊行",
-      "url": "https://imaonline.jp/news/photobook/20261214/",
-      "date": "2026-12-14",
+      "title": "東日本大震災の津波で一掃された“故郷”を編み上げた鈴木麻弓作品集",
+      "url": "https://imaonline.jp/news/photobook/20261215/",
+      "date": "2026-12-15",
       "fresh": true
     },
     "ECAL Typefaces": {
