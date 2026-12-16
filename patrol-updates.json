@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:12:04.883Z",
+  "generated": "2026-12-16T23:11:18.475Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -7,28 +7,28 @@
       "date": "2026-08-18",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
-      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
-      "date": "2026-12-15",
-      "fresh": true
-    },
     "HTML Review – Archive": {
       "title": "Submissions are open",
       "url": "https://thehtml.review/submit.html",
       "date": "2026-11-01",
       "fresh": false
     },
-    "Fonts In Use": {
-      "title": "Jean Paul Gaultier",
-      "url": "https://fontsinuse.com/uses/45178/jean-paul-gaultier",
+    "It's Nice That": {
+      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
+      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
       "date": "2026-12-15",
+      "fresh": false
+    },
+    "Fonts In Use": {
+      "title": "The Best Danish Book Design 2026",
+      "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+      "date": "2026-12-16",
       "fresh": true
     },
     "Another Graphic": {
-      "title": "Ioana Petcu",
-      "url": "https://anothergraphic.org/ioana-petcu-2/",
-      "date": "2026-12-16",
+      "title": "Laura Mas",
+      "url": "https://anothergraphic.org/laura-mas/",
+      "date": "2026-12-17",
       "fresh": true
     },
     "Brands in Motion": {
@@ -37,28 +37,22 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Hallointer": {
-      "title": "catwentworth.com",
-      "url": "https://hallointer.net/catwentworth-com",
-      "date": "2026-12-11",
-      "fresh": false
-    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
       "fresh": false
     },
-    "Visual Journal": {
-      "title": "Lululemon",
-      "url": "https://visualjournal.it/home/2026/lululemon",
-      "date": "2026-12-14",
+    "Hallointer": {
+      "title": "catwentworth.com",
+      "url": "https://hallointer.net/catwentworth-com",
+      "date": "2026-12-11",
       "fresh": false
     },
-    "Books Atelier": {
-      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
-      "url": "https://www.books-atelier.com/?pid=195010847",
-      "date": "2026-12-02",
+    "Visual Journal": {
+      "title": "Royal Copenhagen",
+      "url": "https://visualjournal.it/home/2026/royalcopenhagen",
+      "date": "2026-12-15",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -73,16 +67,22 @@
       "date": "2026-10-07",
       "fresh": false
     },
+    "Books Atelier": {
+      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
+      "url": "https://www.books-atelier.com/?pid=195010847",
+      "date": "2026-12-02",
+      "fresh": false
+    },
     "Page Spread": {
-      "title": "idea special edition: typography-ex [pt.2]",
-      "url": "https://page-spread.com/idea-special-edition-typography-ex-pt2/",
-      "date": "2026-12-15",
+      "title": "Tsuguya Inoue Graphics 1981-2024",
+      "url": "https://page-spread.com/tsuguya-inoue-graphics-1981-2024/",
+      "date": "2026-12-16",
       "fresh": true
     },
     "Nostos Books": {
-      "title": "日本の民家 新版 &#124; 二川幸夫",
-      "url": "https://nostos.jp/archives/377329",
-      "date": "2026-12-16",
+      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
+      "url": "https://nostos.jp/archives/497340",
+      "date": "2026-12-17",
       "fresh": true
     },
     "Bird Graphics": {
@@ -92,15 +92,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "東日本大震災の津波で一掃された“故郷”を編み上げた鈴木麻弓作品集",
-      "url": "https://imaonline.jp/news/photobook/20261215/",
-      "date": "2026-12-15",
+      "title": "IMA PHOTO ACADEMYの応募締切が2027年1月6日まで延長。オンライン説明会動画も公開",
+      "url": "https://imaonline.jp/news/ima/20261216/",
+      "date": "2026-12-16",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "東日本大震災の津波で一掃された“故郷”を編み上げた鈴木麻弓作品集",
-      "url": "https://imaonline.jp/news/photobook/20261215/",
-      "date": "2026-12-15",
+      "title": "IMA PHOTO ACADEMYの応募締切が2027年1月6日まで延長。オンライン説明会動画も公開",
+      "url": "https://imaonline.jp/news/ima/20261216/",
+      "date": "2026-12-16",
       "fresh": true
     },
     "ECAL Typefaces": {
