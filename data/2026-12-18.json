@@ -1,0 +1,2160 @@
+{
+ "date": "2026-12-18",
+ "edition": "morning",
+ "asof": "08:20",
+ "footnote": "AI: 英語の出典のみ: Anthropic「Claude Conjectures」(17日の公式発表。日本語の報道は朝の時点で見つからず)。トーマス氏のエッセイは日本語のGIGAZINEに加えて原文のfast.ai(英語)も併記。 4州の訴訟は産経(ITmedia転載)のみで確認。被告は「OpenAI、Anthropic、DeepSeek、アリババが含まれた」とあり、全体の社数は書かなかった(中国語の二次情報に「9社、GoogleやMetaも」とあるが未確認のため不採用)。 rowsのAnthropic「Auto」(14日)と「Claude Code音声会話・配信モード」(15日)は前号に載っていなかったため、少し古いが収録。Claude for Outlookは前号で日付の食い違いで見送った件で、ITmediaが「11/17提供、12/16告知」と整理したので行に入れた。 xAI、Apple、Microsoft、Google(新しい発表)、ソフトバンク、NEC、富士通、Sakana AI、DeepSeek(訴訟以外)は、12/16夜〜18朝に確かめられる新しい発表が見つからなかった。 見送り: OpenAIの選挙後の報告(18日未明、中身が薄い)、Nous Researchの「Hermes Mobile」、Comfy Tatami(3DCG素材のAI、デザイン担当向きかも)、Jev 1.16、Anthropicの「エージェント開発の遅れの原因」(14日の記事でITmediaは会員限定)、日経クロステックの連載・解説記事、Meta×警察庁のロマンス詐欺アカウント削除(AIの話ではない)。 Adobeの生成AIオフはデザイン・Web担当と重なる可能性あり(重なったらどちらかを外してほしい)。 画像は7本(Claude翻訳画面、暗証番号の実験映像、Photoshop設定画面、ChatGPTのPayPay画面、Ray-Ban Meta、HappyOyster、DeNA久田氏)。すべてcurlでHTTP 200確認(PayPayの画像はimage/webp)。LINEヤフーの画像は宣伝バナー、Claude Conjecturesは飾りの画像のため入れていない。 calendarの出典: Adobe=ITmedia NEWS https://www.itmedia.co.jp/news/article/2612/17/2000004110/、Jev=GIGAZINE https://gigazine.net/news/20261217-jev-decision-model/ 。 rowsの出典: Auto=Impress Watch https://www.watch.impress.co.jp/docs/news/2165475.html、Claude Code=PC Watch https://pc.watch.impress.co.jp/docs/news/2165515.html、Outlook=ITmedia AI+ https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/、NVIDIA=GIGAZINE https://gigazine.net/news/20261217-nvidia-autofa/。 / デザイン・Web: デザイン: アラビックヤマト スタンプの発表自体は12/10ごろ(AXISの記事は12/17〜18)。12/17付のロゴ刷新の大きな発表は見つからず(タナベコンサルティンググループの新ロゴは小さいため見送り)。PRONIWAはネットワーク制限で取得不可。MdN・Web担当者Forumは403。Web: Studio不正アクセスの12月の続報は見つからず(公式・報道とも)。タイムズカーの新しい続報なし。お名前.com/ConoHaは公式の12/18 6時の発表で確認(PHPの重大更新を23時に、という二次報道は公式で確認できず不採用)。Googleのコアアップデート予告は日本語の報道が見つからず英語出典。Railwayは12/10の発表をPublickeyが12/18に報道。見送り: Web Install API(既出)、ChromeのGemini新機能(AI担当向き)、HCP Terraformの障害復旧。画像: デザイン4/4、Web 2/5。 / ギャラリー: 全6サイトで12/17〜12/18朝の新着あり(計17件: SANKOU! 1、MUUUUU 1、S5-Style 10、Brilliant 1、me ki ki ki 2、Minimal Gallery 2)。latestは不要。me ki ki kiは掲載日表示がなく、前号の先頭より上を新着とした。Sony Walkmanの掲載先は aiziza.com のドメイン(ソニー公式かは未確認、ギャラリーの表記のまま)。Brilliant Design CollectのSuetsuguは12/14にMUUUUUにも載り、過去号で注目サイトにしたので注目には選ばなかった。注目サイト3本はWebFetchで本体を開き、サムネイルの画面と合わせて確認。Voyagerの制作者はサイトにもギャラリーにも記載なし。 / 経済: econ 7本(すべてex付き、画像5/7。NY株とマイクロンは記事内容を示す写真が見つからず画像なし)。日銀は結果前のため見通し(報道ベース)のみ。英中銀は共同の公開部分のみで票決・物価の数字は不明のため省略。円相場は17日NY夕方の161円台(共同)まで確認したが独立記事にせず。国内の経済指標・予算案の新しい発表は12/17〜18朝に見つからず。ロシア・ウクライナの捕虜交換(15〜16日)は前号までと重なる可能性と人数の食い違いで見送り。ナイキ決算は財経(フィスコ)の要約のみで数字未確認のため、quickで短く。 / トレンド・映画: 映画ナタリーは403で読めず、映画.com・シネマトゥデイ中心。トレンドの大きな流行ニュースは少なく、生活・新サービス寄り。原宿の旧駅舎再現の商業施設、PostPet30周年は前号で掲載済みのため除外。alertsの6件は前号の確認済み情報を日付だけ更新(本日新たな会期の再確認はしていない)。メルカリの記事は画像の中身が確認できず img を省略。 / お笑い・文化: お笑い5本(全部画像つき)、文化6本(全部画像つき)。お笑いの出典はお笑いナタリー本体(natalie.mu)。よしもとニュースセンターはリダイレクトで読めず、ORICONは見ていない。alertsのお笑い2件(吉本新喜劇の東京公演、100億年LIVE先行)は前号のalertsと同じもので、残り日数だけ更新した(新しい締め切りのお笑い情報は見つからず)。M-1は12/20決勝(敗者復活15時、決勝18時30分、TVerライブ配信あり)で前号と変わりなし。見送り: 北斎《神奈川沖浪裏》約4.8億円落札(12/14の記事で期間外)、府中市美術館「郵便と/の美術」(12/13のレポートで期間外)、ナイナイ矢部の格付けチェック出演(本文未確認)。ジョックロックの結成年は確かめていないので書いていない。 / ファッション: ワンピースの新作で、2〜4万円台のかわいい系は見つからなかった(バッグ・小物・コスメで代用)。ミュシャは公式通販のURLが確かめられず、出典はファッションプレスのみ。SPUR・GINZA・FUDGE・WIRED.jpは今回は見ていない。 / X: Yahoo!リアルタイム検索を9ページ取得(トップ+8キーワード)、08:10〜08:12 JST ごろ。トップの急上昇: 関電不動産開発、クリスマスむかえ隊、大阪延伸、沢尻エリカ など。日銀の結果は発表前(18日12:30ごろ予定と投稿)。角川シネマ有楽町の閉館、GoogleのFTC和解は投稿ベースで未確認。",
+ "ai": {
+  "lead": {
+   "c": "AI / 規制",
+   "s": 3,
+   "t": 2,
+   "h": "米4州、OpenAIやAnthropicを提訴",
+   "a": "ニューメキシコなど米4州の司法長官が16日、安全策の足りない高リスクのAIの開発停止を求めて提訴した。",
+   "b": "州は、今のAIの開発競争を1940年代の核兵器開発になぞらえた。",
+   "u": "使っているAIの機能や提供の条件が、裁判しだいで変わりうると頭に置く。",
+   "m": "被告にはOpenAIとAnthropic、中国のDeepSeekとアリババが含まれる。外部の機関が安全を評価・監督する仕組みができるまで、開発や公開を止めるよう求めた。",
+   "ex": "「司法長官」は州の法律を守らせる役で、企業を訴えられる。つまり、AIの安全を会社まかせにせず、裁判で外からしばる動きが州から広がっている。",
+   "r": [
+    {
+     "t": "ITmedia NEWS(産経新聞)",
+     "u": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/"
+    }
+   ]
+  },
+  "rows": [
+   {
+    "co": "Anthropic",
+    "tag": "新機能",
+    "text": "Claudeのデスクトップアプリに、ほぼどのアプリにも声で入力できる「クイック入力」(β)。スマホには対面の会話のリアルタイム翻訳(17日)。"
+   },
+   {
+    "co": "Anthropic",
+    "tag": "新機能",
+    "text": "Claude Codeで声の会話ができるように(β、Pro以上とTeam)。画面のメールアドレスやAPIキーを隠す「配信モード」も(15日)。"
+   },
+   {
+    "co": "Anthropic",
+    "tag": "新機能",
+    "text": "頼みごとに合わせてHaiku・Sonnet・Opusを自動で選ぶ「Auto」を、Enterprise向けにβで提供(14日)。追加料金なし。"
+   },
+   {
+    "co": "Anthropic",
+    "tag": "提供開始",
+    "text": "「Claude for Outlook」が正式版に(16日告知、提供は11月17日)。Excel、PowerPoint、Wordとあわせ4つがそろった。"
+   },
+   {
+    "co": "Anthropic",
+    "tag": "研究",
+    "text": "Claudeのエージェントが見つけた生物学の発見の候補を、目録「Claude Conjectures」で公開(17日)。確かめる研究に最大1億ドルを助成。"
+   },
+   {
+    "co": "Anthropic",
+    "tag": "訴訟",
+    "text": "米4州の司法長官が、安全策の足りない高リスクAIの開発停止を求めた訴訟の被告に(16日)。"
+   },
+   {
+    "co": "OpenAI",
+    "tag": "訴訟",
+    "text": "同じ米4州の訴訟の被告に(16日)。カリフォルニア州も11月にOpenAIを提訴している。"
+   },
+   {
+    "co": "OpenAI",
+    "tag": "連携",
+    "text": "PayPayが、ChatGPTで会話に合ったクーポンを出して獲得できるプラグインを開始(17日)。"
+   },
+   {
+    "co": "DeepSeek",
+    "tag": "訴訟",
+    "text": "米4州の訴訟で、アリババとともに中国勢として被告に入った(16日)。"
+   },
+   {
+    "co": "アリババ",
+    "tag": "新モデル",
+    "text": "歩き回れる世界を作るAI「HappyOyster 1.5」を公開(15日)。文字の指示で場面を変えられ、解像度は最大720p。"
+   },
+   {
+    "co": "Meta",
+    "tag": "提供開始",
+    "text": "スマートグラス向けにAIエージェント「Muse」のβ版を米国で順に開始(16日)。画面つきのDisplayは対象外。"
+   },
+   {
+    "co": "NVIDIA",
+    "tag": "公開",
+    "text": "AIエージェントが失敗した原因を、記録から自動で探す道具「AutoFA」を研究版として無料公開(16日)。"
+   },
+   {
+    "co": "Adobe",
+    "tag": "新機能",
+    "text": "PhotoshopとLightroomに、生成AIの機能を一括で切る設定(16日)。IllustratorとInDesignは2027年1月の予定。"
+   },
+   {
+    "co": "LINEヤフー",
+    "tag": "新プラン",
+    "text": "AIエージェント「Agent i」を無料版の3倍使える「Agent i+ プラン」を月480円で開始(17日)。"
+   },
+   {
+    "co": "DeNA",
+    "tag": "公開",
+    "text": "日本語の音声合成AI「Irodori-TTS」を軽くした版をHugging Faceで公開(16日)。生成は最大7.4倍速い。"
+   }
+  ],
+  "cards": [
+   {
+    "g": "ai",
+    "c": "AI / 新機能",
+    "s": 3,
+    "t": 2,
+    "h": "Claude、ほぼどのアプリにも声で文章を入力",
+    "a": "Anthropicは17日、Claudeのデスクトップアプリに、声で入力・編集できる「クイック入力」をβ版で加えた。",
+    "b": "言い直しは自動で整い、訂正した後の内容だけが文章に残る。",
+    "u": "メールの返信の下書きを、話して頼める。無料プランでも使える。",
+    "m": "スマホアプリには、対面の会話を通訳するリアルタイム翻訳(有料プラン)も入った。日本語を含む50言語に対応。",
+    "ex": "「音声入力」は、話した言葉を文字にする機能。今回はAIが言い直しを整え、頼めば文章も書く。つまり、キーボードの前でなくても下書きが進む。",
+    "img": {
+     "u": "https://www.itmedia.co.jp/news/article/image/2612/18/2000004168/10015196/728",
+     "a": "Claudeアプリのリアルタイム翻訳の画面。自分は日本語、相手はロシア語を選んでいる",
+     "c": "ITmedia NEWS"
+    },
+    "r": [
+     {
+      "t": "ITmedia NEWS",
+      "u": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 安全",
+    "s": 2,
+    "t": 1,
+    "h": "手元の動画から暗証番号、GPTが5本中4本当てる",
+    "a": "評価会社Intelligenceの小さな実験で、GPT-6.3 Astraは手元の動画5本のうち4本で暗証番号を当てた。",
+    "b": "Claude Opus 5.5は5本とも断り、防御目的と伝えると応じたが全部外した。",
+    "u": "画面共有中やカフェでのロック解除は、手元が映らないよう気をつける。",
+    "m": "MacBookのカメラで、画面が見えない角度から撮った。10個の候補に正解が入れば成功とし、Gemini 4 Neonは1本だった。",
+    "ex": "AIは指の動きの角度から、押した数字を推理する。つまり、見えないはずの暗証番号も、映像があれば読まれうる。",
+    "img": {
+     "u": "https://i.gzn.jp/img/2026/12/17/ai-can-guess-pin/00.png",
+     "a": "スマホを持つ手の映像に、指の動きの線と推測した番号「8419」を重ねた画像",
+     "c": "Intelligence(GIGAZINE)"
+    },
+    "r": [
+     {
+      "t": "GIGAZINE",
+      "u": "https://gigazine.net/news/20261217-ai-can-guess-pin/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 研究",
+    "s": 2,
+    "t": 1,
+    "h": "Claudeが生物学の「予想」を公開、研究費1億ドル",
+    "a": "Anthropicは17日、Claudeのエージェントが公開の遺伝子データから見つけた発見の候補を、目録にして公開した。",
+    "b": "候補は数万件。人の科学者が確かめて絞り、数百件を載せた。",
+    "u": "AIの成果は、「候補を出した」段階か「確かめた」段階かを見分けて読む。",
+    "m": "自社の実験で裏づけが出始めたのは4件だけで、ほかは未検証。確かめる研究者に、最大1億ドルの助成を出す。",
+    "ex": "「予想」は、証拠はあるが実験でまだ確かめていない考え。つまり、AIは発見の候補を大量に出せるが、本当かどうかは人の実験しだいだ。",
+    "r": [
+     {
+      "t": "Anthropic(英語)",
+      "u": "https://www.anthropic.com/conjectures"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 制作ツール",
+    "s": 2,
+    "t": 1,
+    "h": "Photoshop、生成AIを一括でオフにできる",
+    "a": "Adobeは16日、PhotoshopとLightroomに、生成AIの機能をまとめて切る設定を加えた。",
+    "b": "報道写真家など、仕事で生成AIを使えない人の声に応えた。",
+    "u": "「生成AI不使用」が条件の案件でも、設定ひとつで安心して作業できる。",
+    "m": "環境設定の「Enable generative AI features」を外す。被写体の選択など、新しく作らないAI機能は残る。",
+    "ex": "「生成AI」は、絵や文を新しく作るAI。被写体を選ぶAIは見分けるだけなので残る。つまり、使うAIを仕事の条件で選べるようになる。",
+    "img": {
+     "u": "https://www.itmedia.co.jp/news/article/image/2612/17/2000004110/10015029/728",
+     "a": "Photoshopの環境設定に加わった、生成AI機能のオン・オフの項目",
+     "c": "Adobe(ITmedia NEWS)"
+    },
+    "r": [
+     {
+      "t": "ITmedia NEWS",
+      "u": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 連携",
+    "s": 2,
+    "t": 1,
+    "h": "ChatGPTの会話から、PayPayのクーポン",
+    "a": "PayPayは17日、ChatGPTで会話に合ったPayPayクーポンを出すプラグインを始めた。",
+    "b": "「渋谷でランチ」と相談すると、近くで使えるクーポンが出る。",
+    "u": "店のクーポンや情報も、AIとの会話の中で見つけられる形が増えていく。",
+    "m": "獲得には、PayPayアカウントとの連携と、情報提供への同意が要る。距離や使える日時で比べることもできる。",
+    "ex": "「プラグイン」は、AIに後から足す追加の機能。つまり、ChatGPTが調べものだけでなく、買い物の入り口にもなりつつある。",
+    "img": {
+     "u": "https://www.itmedia.co.jp/aiplus/article/image/2612/17/2000004122/10015040/728",
+     "a": "ChatGPTで、渋谷駅周辺で使えるPayPayクーポンを表示した画面",
+     "c": "PayPay(ITmedia AI+)"
+    },
+    "r": [
+     {
+      "t": "ITmedia AI+",
+      "u": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 新機能",
+    "s": 1,
+    "t": 1,
+    "h": "Metaのメガネに、AIエージェント「Muse」",
+    "a": "Metaは16日、Ray-Ban Metaなどのスマートグラスで、AIエージェント「Muse」のβ版を米国で順に始めた。",
+    "b": "外のサービスと連携した作業を、メガネから声で頼めるようになる。",
+    "u": "見かけた店を撮っておき、あとで店探しや予約を頼む、といった使い方ができる。",
+    "m": "18歳以上の英語の利用者が対象。画面つきの「Meta Ray-Ban Display」は、まだ使えない。",
+    "ex": "「AIエージェント」は、答えるだけでなく、予約や登録まで代わりにやるAI。つまり、スマホを出さずに用事が片づく場面が増える。",
+    "img": {
+     "u": "https://ascii.jp/img/2026/12/17/4566949/xl/042fe36e9554e309.jpg",
+     "a": "ケースに収まったRay-Ban Metaのメガネ",
+     "c": "ASCII.jp"
+    },
+    "r": [
+     {
+      "t": "ASCII.jp",
+      "u": "https://ascii.jp/elem/000/004/462/4462052/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 国内",
+    "s": 1,
+    "t": 1,
+    "h": "LINEのAI、月480円で3倍使える新プラン",
+    "a": "LINEヤフーは17日、AIエージェント「Agent i」を無料版の3倍使える「Agent i+ プラン」を始めた。",
+    "b": "機能ごとの上限はなくし、全体の使用量でまとめて数える。",
+    "u": "LINEで画像づくりや返信の提案をよく使う人向け。申し込みはLINEアプリからだけ。",
+    "m": "LYPプレミアムのほかのプランに入っていなくても、単独で入れる。Yahoo! JAPANアプリなどでの利用は、増量の対象外。",
+    "ex": "「利用枠」は、AIを一定の期間に使える量の上限。つまり、無料と有料の差は、機能より「どれだけ使えるか」になってきた。",
+    "r": [
+     {
+      "t": "Impress Watch",
+      "u": "https://www.watch.impress.co.jp/docs/news/2165641.html"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 中国",
+    "s": 1,
+    "t": 1,
+    "h": "アリババ、歩き回れる世界を作るAIの新版",
+    "a": "アリババのAI「HappyOyster」の1.5版が15日に公開され、文字の指示で場面を変えられるようになった。",
+    "b": "「前の雪原を砂漠に変えて」と書くと、その場で景色が変わる。",
+    "u": "絵本や広告の世界観を、歩ける試作として見せる使い方が考えられる。",
+    "m": "解像度は最大720pに上がった。カメラが動いても、場面や人物が崩れにくくなった。",
+    "ex": "このAIは動画を作るだけでなく、キー操作で中を歩ける場面を、その場で作り続ける。つまり、ゲームの下書きが文章だけで作れる方向へ進んでいる。",
+    "img": {
+     "u": "https://i.gzn.jp/img/2026/12/17/happyoyster-1-5/00.jpg",
+     "a": "HappyOysterで作った、駅のホームに大きな猫が寝そべり、少女が歩く場面",
+     "c": "Alibaba(GIGAZINE)"
+    },
+    "r": [
+     {
+      "t": "GIGAZINE",
+      "u": "https://gigazine.net/news/20261217-happyoyster-1-5/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / 考え方",
+    "s": 1,
+    "t": 1,
+    "h": "「AIは役に立ちすぎて、考える楽しさを奪う」",
+    "a": "AI倫理の研究者レイチェル・トーマス氏が、今のAIは人の自律性や集中力を損なうとするエッセイを出した。",
+    "b": "12月のAIの学会「NeurIPS」での基調講演がもとになっている。",
+    "u": "後輩に教えるときは、答えでなくヒントをAIに出させると、学びが残る。",
+    "m": "数学で行き詰まった学生に要るのは、全部の解答よりヒントだと指摘。AIに反対ではなく、大手の作り方を問題にした。",
+    "ex": "今のAIは「問題を解く」ことに向けて鍛えられている。だが難しいのは、解くべき問題を見つけることだという。つまり、考える部分まで任せると、力も楽しさも減る。",
+    "r": [
+     {
+      "t": "GIGAZINE",
+      "u": "https://gigazine.net/news/20261218-ai-miserable/"
+     },
+     {
+      "t": "fast.ai(英語)",
+      "u": "https://www.fast.ai/posts/2026-12-15-ai-miserable/"
+     }
+    ]
+   },
+   {
+    "g": "ai",
+    "c": "AI / みんなの使い方",
+    "s": 1,
+    "t": 1,
+    "h": "みんなの使い方: DeNA、AIのコツを全社の道具箱に",
+    "a": "DeNAのデザイン統括部長、久田歩氏は、個人が見つけたAIのコツを全社の「型」にまとめていると語った。",
+    "b": "共有しやすくするため、事業部ごとのデザインツールを7月に全社で1つにした。",
+    "u": "チームでうまくいったAIの手順を、ひな形にして残しておく。",
+    "m": "新規事業なら、最初にロゴや報道向け資料をAIと作る手順を用意する。組み合わせ方は現場に任せる。",
+    "ex": "「テンプレート」は、作業の手順を決めたひな形。つまり、AIのうまい使い方を個人の技で終わらせず、チームの財産にする。",
+    "img": {
+     "u": "https://image.itmedia.co.jp/business/articles/2612/17/cover_news009.jpg",
+     "a": "インタビューに答えるDeNAの久田歩氏",
+     "c": "ITmedia ビジネスオンライン"
+    },
+    "r": [
+     {
+      "t": "ITmedia ビジネスオンライン",
+      "u": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html"
+     }
+    ]
+   }
+  ]
+ },
+ "buzz": [
+  {
+   "g": "ai",
+   "kw": "ChatGPT",
+   "text": "14日を境に利用枠の減りが速くなったという不満が続き、Plusのままクレジットを買い足す案や、解約したという投稿も出ている。パソコンを声で動かすSkydiveの使い方の紹介や、ChatGPTのエージェントを締め出すサイトが減ったという話題も読まれている(個人の投稿で未確認)。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=ChatGPT"
+  },
+  {
+   "g": "ai",
+   "kw": "Gemini",
+   "text": "話している途中でも聞き続けて相づちを打つ声のAI「Gemini Live Duplex 1」と、48時間で未知の弱点を100件以上見つけたとされる防御用AI「Gemini Titanium」の紹介が並ぶ。子どもへの初期設定をめぐり、GoogleがFTCに10億ドルを払うという投稿も回っている(未確認)。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=Gemini"
+  },
+  {
+   "g": "ai",
+   "kw": "Claude",
+   "text": "デスクトップ版の新機能「クイック入力(Quick Write)」の話題が中心。キーを押しながら話すと、ほかのアプリの入力欄に文章が入り、無料プランも対象と紹介されている。日本での代理店販売の開始や「Claude Duet」を試した感想も流れる。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=Claude"
+  },
+  {
+   "g": "design",
+   "kw": "Figma",
+   "text": "仕様書機能「Specs」がPDFで書き出せるようになった、Slackで「@Figma」と呼ぶと会話の内容をデザインに反映できる、という更新の紹介が読まれている。FigmaのテキストとCSSで上下の余白がずれる問題や、AIでの実装を見越したカンプの作り方の記事も共有されている(同名のフィギュアの投稿も多い)。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=Figma"
+  },
+  {
+   "g": "comedy",
+   "kw": "M-1",
+   "text": "決勝の20日(日)まであと2日。公式の「三連単」予想の投稿が続き、1位予想はミキ、ヤーレンズ、真空ジェシカが目立つ。忘年会と重なった、仕事を終わらせて見る、という声や、芸人がラジオで実況するというニュースも共有されている。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=M-1"
+  },
+  {
+   "g": "film",
+   "kw": "ミニシアター",
+   "text": "有楽町の角川シネマが閉館するという知らせに、惜しむ声が集まっている(詳細は未確認)。平日の夜の上映回が減って通いにくいという意見や、ミニシアター同士で手を組むべきという提案、福岡の中洲大洋劇場の復活を目指すクラウドファンディングの呼びかけも見える。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9F%E3%83%8B%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC"
+  },
+  {
+   "g": "econ",
+   "kw": "日銀",
+   "text": "18日昼の金融政策の発表を前に、政策金利を1.5%に上げるのが本線という見方の投稿が多い。住宅ローンへの影響を気にする声や、半導体株の急反発、円高への動きと合わせて、午後の植田総裁の会見の言い方に注目する声が並ぶ。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E9%8A%80"
+  },
+  {
+   "g": "culture",
+   "kw": "マイケル・ジャクソン",
+   "text": "トレンド1位。28日の日本テレビの音楽番組「今年イチバン聴いた歌」で、Travis Japan、BE:FIRST、MAZZELの選抜メンバーによるマイケル・ジャクソンの特別ステージが発表され、ファンの喜ぶ声が広がっている。",
+   "url": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3"
+  }
+ ],
+ "gallery": {
+  "sites": [
+   {
+    "name": "SANKOU!",
+    "url": "https://sankoudesign.com/",
+    "today": [
+     {
+      "title": "FAIRY TAIL 20周年特設サイト",
+      "url": "https://sp.shonenmagazine.com/fairytail20th/",
+      "img": "https://sankoudesign.com/wp-content/uploads/fairytail20th_3zpzd_t-400x350.jpg",
+      "credit": "制作: necco inc.(Fumito Abe CD・インタラクション/WebGL、Hitomi Natsui ディレクション、Seina Kon・Mari Nagano・Koyuki Nakagawa Webデザイン、Nami Takagi 開発)"
+     }
+    ],
+    "note": "RSS(sankoudesign.com/feed/)とトップの一覧、詳細ページの掲載日で確認。前号の3件より後は、掲載日2026/12/17の fairytail-20th の1件。一覧の先頭の kabajirushihonpo は掲載日2025/03/09の過去掲載なので除外。12/18掲載は8時台の時点でなし。クレジットは詳細ページから。サムネイル400x350版200確認"
+   },
+   {
+    "name": "MUUUUU.ORG",
+    "url": "https://muuuuu.org/",
+    "today": [
+     {
+      "title": "Studio.Drop",
+      "url": "https://drop.studio.design/ja/",
+      "img": "https://muuuuu.org/wp-content/uploads/2026/12/studiodrop_1217-768x576.png",
+      "tag": "SOTD"
+     }
+    ],
+    "note": "RSS(muuuuu.org/feed)で前号のNTT西日本(25526)の次、SITE OF THE DAY DEC 17,2026(12/17 18:00 JST、/industry/technology/25531.html)の1件。詳細ページに制作者の記載なし。サムネイル768x576版200確認"
+   },
+   {
+    "name": "S5-Style",
+    "url": "https://www.s5-style.com/",
+    "today": [
+     {
+      "title": "Nereo | Seedance 2.6 AI Video Model",
+      "url": "https://www.nereo.io/seedance-2-6",
+      "img": "https://api.s5-style.com/media/post-images/dyp9nvogra3z-500x375.webp"
+     },
+     {
+      "title": "The Path of Voyager｜ボイジャーの軌跡",
+      "url": "https://voyager.qew.design/",
+      "img": "https://api.s5-style.com/media/post-images/xylpeb8dkgqt-500x375.webp"
+     },
+     {
+      "title": "採用情報｜株式会社パワーソリューションズ",
+      "url": "https://powersolutions.co.jp/recruit/",
+      "img": "https://api.s5-style.com/media/post-images/7qopzbgycu8m-500x375.webp"
+     },
+     {
+      "title": "イマクリエイト株式会社",
+      "url": "https://ima-create.com/",
+      "img": "https://api.s5-style.com/media/post-images/h2betn8pdsly-500x375.webp"
+     },
+     {
+      "title": "Roof Park Art Fes 2026",
+      "url": "https://roofpark-artfes.metro.tokyo.lg.jp/",
+      "img": "https://api.s5-style.com/media/post-images/8beumdpvkn35-500x375.webp"
+     },
+     {
+      "title": "株式会社LangGenius | Difyエンタープライズ",
+      "url": "https://langgenius.co.jp/",
+      "img": "https://api.s5-style.com/media/post-images/8sokyex75puh-500x375.webp"
+     },
+     {
+      "title": "IAMAS 2027 サワザワ｜情報科学芸術大学院大学",
+      "url": "https://www.iamas.ac.jp/exhibit27/",
+      "img": "https://api.s5-style.com/media/post-images/up3xklroyb80-500x375.webp"
+     },
+     {
+      "title": "ファンテック｜企業の“ここぞ”に強いブランディングの企画技術チーム",
+      "url": "https://www.funtech.inc/ja/service",
+      "img": "https://api.s5-style.com/media/post-images/lenvsa37cit2-500x375.webp"
+     },
+     {
+      "title": "Home · Sony Walkman",
+      "url": "https://sonywalkman.aiziza.com/",
+      "img": "https://api.s5-style.com/media/post-images/xjelrgzwdcti-500x375.webp"
+     },
+     {
+      "title": "株式会社アド・エイト",
+      "url": "https://www.add-eight.com/",
+      "img": "https://api.s5-style.com/media/post-images/7nyg2hef85zo-500x375.webp"
+     }
+    ],
+    "note": "RSS(api.s5-style.com/rss/designs/all)で前号の/12450/より上の10件、/12451/〜/12460/(12/17 12:01〜12/18 02:20 JST)。サイトURLは各詳細ページの外部リンク。制作者の記載なし。サムネイル500x375版すべて200確認"
+   },
+   {
+    "name": "Brilliant Design Collect",
+    "url": "https://brilliantdesign.work/",
+    "today": [
+     {
+      "title": "Suetsugu",
+      "url": "https://suetsugu.ch/",
+      "img": "https://i0.wp.com/brilliantdesign.work/wp-content/uploads/2027/01/suetsugu.png?resize=720%2C450&ssl=1"
+     }
+    ],
+    "note": "RSS(brilliantdesign.work/feed)で前号のNTT西日本(13052)より上の1件、/archives/13139(12/18 08:03 JST、Curators' Choice)。制作者の記載なし。サムネイル200確認"
+   },
+   {
+    "name": "me ki ki ki",
+    "url": "https://mekikiki.com/",
+    "today": [
+     {
+      "title": "ポルノグラフィティ/種水果実/13thアルバム＆20thライヴサーキット",
+      "url": "https://sp.pornograffitti.jp/13thal-20thlc/",
+      "img": "https://mekikiki.com/wp/wp-content/themes/mekikiki-theme/assets/img/archive/thumb_12830_pc.jpg"
+     },
+     {
+      "title": "関電不動産開発の新築分譲マンション『CIELIA』",
+      "url": "https://cielia.com/m/kyoto/",
+      "img": "https://mekikiki.com/wp/wp-content/themes/mekikiki-theme/assets/img/archive/thumb_12829_pc.jpg"
+     }
+    ],
+    "note": "掲載日の表示なし、RSSなし。12/18朝の一覧の先頭に、前号の先頭だったRE:SHAPE(/11034/)より上の2件(/11036/、/11035/)。前号以降の新着として today に入れた。詳細ページに制作者の記載なし。サムネイル200確認"
+   },
+   {
+    "name": "Minimal Gallery",
+    "url": "https://minimal.gallery/",
+    "today": [
+     {
+      "title": "Atmos",
+      "url": "https://atmos.earth/",
+      "img": "https://minimal.gallery/wp-content/uploads/2026/12/atmos.earth_-900x500.jpg",
+      "credit": "制作: 27b(エージェンシー)"
+     },
+     {
+      "title": "Studio Yann Do",
+      "url": "https://yanndo.com/",
+      "img": "https://minimal.gallery/wp-content/uploads/2026/11/yanndo.com_-900x500.jpg"
+     }
+    ],
+    "note": "RSS(minimal.gallery/feed/)で前号のKai Tamaki・Julie Richozより上の2件、/atmos/ と /studio-yann-do/(12/17 12:57〜12:58 JST、PublishedはDecember 17, 2026)。AtmosのクレジットはCreditsのAgency。Studio Yann DoはSubmitterのみでCreditsなし。サムネイル900x500版200確認"
+   }
+  ],
+  "src": [
+   {
+    "t": "SANKOU!",
+    "u": "https://sankoudesign.com/"
+   },
+   {
+    "t": "MUUUUU.ORG",
+    "u": "https://muuuuu.org/"
+   },
+   {
+    "t": "S5-Style",
+    "u": "https://www.s5-style.com/"
+   },
+   {
+    "t": "Brilliant Design Collect",
+    "u": "https://brilliantdesign.work/"
+   },
+   {
+    "t": "me ki ki ki",
+    "u": "https://mekikiki.com/"
+   },
+   {
+    "t": "Minimal Gallery(英語)",
+    "u": "https://minimal.gallery/"
+   }
+  ]
+ },
+ "study": {
+  "design": [
+   {
+    "g": "design",
+    "c": "デザイン / 注目サイト",
+    "s": 2,
+    "t": 1,
+    "h": "注目サイト: FAIRY TAIL 20周年",
+    "a": "漫画『FAIRY TAIL』の連載20周年を祝う、講談社の特設サイト。",
+    "b": "古い紙の質感に、赤い大きな題字と炎の絵を重ね、漫画の熱さを画面全体で出す。",
+    "u": "サイト内に隠れたキャラを探す仕掛けは、ファン向け案件で回遊を増やす参考に。",
+    "m": "制作はnecco。メニューは英字を縦に立てて並べる。光や動きの演出に、ブラウザで立体を描く技術(WebGL)の担当者が付いた。",
+    "img": {
+     "u": "https://sankoudesign.com/wp-content/uploads/fairytail20th_3zpzd_t-400x350.jpg",
+     "a": "FAIRY TAIL 20周年特設サイトのトップ。古い紙の背景に、赤い題字と主要キャラクター",
+     "c": "SANKOU!"
+    },
+    "r": [
+     {
+      "t": "SANKOU!",
+      "u": "https://sankoudesign.com/web/fairytail-20th/"
+     },
+     {
+      "t": "FAIRY TAIL 20周年特設サイト",
+      "u": "https://sp.shonenmagazine.com/fairytail20th/"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / 注目サイト",
+    "s": 2,
+    "t": 1,
+    "h": "注目サイト: The Path of Voyager",
+    "a": "NASAの探査機ボイジャーの旅を、写真と数字でたどる日本語のサイト。",
+    "b": "木星の大きな写真に、細長く太い英字の見出しを重ね、宇宙の広さを伝える。",
+    "u": "日時や距離を写真の下に4つ並べる見せ方は、実績や数字の紹介にも使える。",
+    "m": "スクロールに合わせて、1977年の打ち上げから今まで時間が進む。地球からの距離の数字は推定値だと明記している。",
+    "img": {
+     "u": "https://api.s5-style.com/media/post-images/xylpeb8dkgqt-500x375.webp",
+     "a": "The Path of Voyagerのトップ。木星の前を飛ぶ探査機と、大きな英字の見出し",
+     "c": "S5-Style"
+    },
+    "r": [
+     {
+      "t": "S5-Style",
+      "u": "https://www.s5-style.com/12459/"
+     },
+     {
+      "t": "The Path of Voyager",
+      "u": "https://voyager.qew.design/"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / 注目サイト",
+    "s": 2,
+    "t": 1,
+    "h": "注目サイト: Atmos",
+    "a": "自然や生態系の記事とポッドキャストを出す、海外の雑誌のサイト。",
+    "b": "森の写真を画面いっぱいに置き、細く上品な大文字の見出しをそのまま重ねる。",
+    "u": "写真を信じて飾りを減らす作り方。宿や自然系ブランドのサイトの参考に。",
+    "m": "制作はデザイン会社27b。記事は「海の生き物」「写真」などの分類ラベル付きのカードで並ぶ。",
+    "img": {
+     "u": "https://minimal.gallery/wp-content/uploads/2026/12/atmos.earth_-900x500.jpg",
+     "a": "Atmosのトップ。森の中の三角屋根の建物の写真に、白い大きな英字の見出し",
+     "c": "Minimal Gallery"
+    },
+    "r": [
+     {
+      "t": "Minimal Gallery(英語)",
+      "u": "https://minimal.gallery/atmos/"
+     },
+     {
+      "t": "Atmos(英語)",
+      "u": "https://atmos.earth/"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / 賞",
+    "s": 2,
+    "t": 1,
+    "h": "虫が食べた葉のフンでお茶。若手のデザイン賞の最優秀に",
+    "a": "学生や若手が対象のグッドデザイン・ニューホープ賞で、虫のフンから作るお茶「虫秘茶」が最優秀賞に選ばれた。",
+    "b": "形のある物でなく、食べ物の新しい作り方そのものがデザインとして評価された。",
+    "u": "「何を作るか」より「どう作るか」を見せる伝え方は、提案資料の参考になる。",
+    "m": "京都大学大学院の丸岡毅さんの作品で、植物と虫の組み合わせで香りが変わる。応募は過去最多の1060件だった。",
+    "img": {
+     "u": "https://www.japandesign.ne.jp/wp/wp-content/uploads/2026/12/26NHA040001.jpg",
+     "a": "「CHU-HI-CHA 虫秘茶」の文字と、葉、虫のフン、色の違うお茶のグラスを並べた写真",
+     "c": "日本デザイン振興会(JDN)"
+    },
+    "r": [
+     {
+      "t": "JDN",
+      "u": "https://www.japandesign.ne.jp/news/2026/12/91515/"
+     },
+     {
+      "t": "AXIS",
+      "u": "https://www.axismag.jp/posts/2026/12/734485.html"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / 店舗",
+    "s": 2,
+    "t": 1,
+    "h": "築150年の京町家に、北欧ジュエリーの店",
+    "a": "ノルウェーのジュエリーブランド〈トムウッド〉が、京都の町家に拠点「Tom Wood House Kyoto」を開いた。",
+    "b": "設計はトラフ建築設計事務所で、墨色の空間にショーケースを光の箱のように並べた。",
+    "u": "古い建物を生かした店づくりは、和の店舗サイトの写真や構成の参考になる。",
+    "m": "もとからある柱に沿って金属の照明を渡し、町家らしい奥へ長い空間を見せた。入口にはロゴ入りの白いのれんを掛けた。",
+    "img": {
+     "u": "https://wp2022.casabrutus.com/wp-content/uploads/2027/12/1209tomwoodkyoto_ogp_013.jpg",
+     "a": "京町家の外観。入口に「TOMWOOD」と入った白いのれんが下がる",
+     "c": "Casa BRUTUS"
+    },
+    "r": [
+     {
+      "t": "Casa BRUTUS",
+      "u": "https://casabrutus.com/categories/design/498057"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / プロダクト",
+    "s": 2,
+    "t": 1,
+    "h": "液体のり「アラビックヤマト」、塗らずに押す形に",
+    "a": "ヤマトとkenmaが、押して付けるスタンプ型の液体のり「アラビックヤマト スタンプ」を1月27日に出す。",
+    "b": "四角いスポンジで、紙の角や端まで薄く均一に付き、しわやはみ出しを減らす。",
+    "u": "オレンジのキャップと透明の容器は残した。定番の目印を残す刷新の好例だ。",
+    "m": "同じ量で、従来品の約4倍の面積に塗れるとメーカーはいう。価格は792円で、今の詰め替え用ののりも使える。",
+    "img": {
+     "u": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-3-720x480.jpg",
+     "a": "スタンプ型になったアラビックヤマトの製品写真",
+     "c": "ヤマト(AXIS)"
+    },
+    "r": [
+     {
+      "t": "AXIS",
+      "u": "https://www.axismag.jp/posts/2026/12/734065.html"
+     }
+    ]
+   },
+   {
+    "g": "design",
+    "c": "デザイン / 建築",
+    "s": 1,
+    "t": 1,
+    "h": "千葉県立美術館を設計した、大髙正人の展覧会",
+    "a": "戦後の建築家で都市計画家の大髙正人の展覧会が、1月30日から千葉県立美術館で開かれる。",
+    "b": "会場は大髙が設計した美術館そのもので、2025年に国の登録有形文化財になった。",
+    "u": "図面や模型と、実物の建物を一度に見比べられる、めずらしい機会だ。",
+    "m": "香川の「坂出市人工土地」などの図面や模型を並べる。4月11日まで、一般1000円。",
+    "img": {
+     "u": "https://d6pmnsnqga8dz.cloudfront.net/wp/wp-content/uploads/2026/12/chiba-prefectural-museum-of-art-exhibition-masato-ohtaka-002-2048x1395.jpg",
+     "a": "コンクリートの柱と三角の天井が続く、千葉県立美術館の展示室",
+     "c": "千葉県立美術館(architecturephoto)"
+    },
+    "r": [
+     {
+      "t": "architecturephoto",
+      "u": "https://architecturephoto.net/261169/"
+     }
+    ]
+   }
+  ],
+  "web": [
+   {
+    "g": "web",
+    "c": "Web / 障害",
+    "s": 3,
+    "t": 1,
+    "h": "続き: お名前.comとConoHa、再開は2割どまり",
+    "a": "GMOは18日6時、不正アクセスで止めたレンタルサーバーの再開が20%まで進んだと知らせた。",
+    "b": "17日18時から数字は動いておらず、全部が戻る時期も示していない。",
+    "u": "再開待ちの客には、見通しが立っていないことを先に伝えておきたい。",
+    "m": "再開後に表示がおかしいサイトもあり、順に直しているという。次の知らせは18日10時の予定。",
+    "r": [
+     {
+      "t": "GMOインターネット",
+      "u": "https://internet.gmo/info/news/6/"
+     }
+    ]
+   },
+   {
+    "g": "web",
+    "c": "Web / セキュリティ",
+    "s": 3,
+    "t": 1,
+    "h": "PHPに深刻な弱点。15件を直した新版",
+    "a": "PHPの開発チームが17日、15件の弱点を直した新しい版を、8.2〜8.6の各系で出した。",
+    "b": "5件は最も危ない「緊急」で、外から命令を実行されるおそれのあるものも含む。",
+    "u": "WordPressのサイトもPHPで動く。サーバーの管理画面で版を確かめたい。",
+    "m": "8.2系のセキュリティの修正は12月31日で終わる。古い版のままのサイトは、新しい系への移行も考えたい。",
+    "ex": "PHPは、サーバーの側でページを組み立てるプログラムの言語。レンタルサーバーでは、管理画面から版を切り替えることが多い。",
+    "img": {
+     "u": "https://asset.watch.impress.co.jp/img/wf/docs/2165/864/image1_l.png",
+     "a": "PHP公式サイトの、8.2.37〜8.6.1の公開を知らせるページ",
+     "c": "PHP(窓の杜)"
+    },
+    "r": [
+     {
+      "t": "窓の杜",
+      "u": "https://forest.watch.impress.co.jp/docs/news/2165864.html"
+     }
+    ]
+   },
+   {
+    "g": "web",
+    "c": "Web / 検索",
+    "s": 2,
+    "t": 1,
+    "h": "Google、1月の検索の大きな更新を予告",
+    "a": "Googleは16日、検索の順位の決め方を見直す「コアアップデート」を2027年1月に行うと予告した。",
+    "b": "情報の新しさ(鮮度)の評価が柱で、12月の同じ更新はまだ続いている。",
+    "u": "客のサイトの順位が動いても慌てず、更新が終わってから前後を比べる。",
+    "m": "開始日は示していない。12月の更新は2日に始まり、12月末ごろに終わる見込みと報じられた。",
+    "r": [
+     {
+      "t": "Google 検索ステータス ダッシュボード(英語)",
+      "u": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history"
+     },
+     {
+      "t": "Search Engine Journal(英語)",
+      "u": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/"
+     }
+    ]
+   },
+   {
+    "g": "web",
+    "c": "Web / サービス",
+    "s": 1,
+    "t": 1,
+    "h": "Railway、静的なWebサイトの公開を無料に",
+    "a": "アプリ公開サービスのRailwayが、HTMLやCSSだけの静的なサイトを、転送量によらず無料で公開できるようにした。",
+    "b": "自前の配信網を世界28か所に持ち、外部への支払いがないため無料にできるという。",
+    "u": "AIで作った試作やLPを手軽に公開する場所の、選択肢が1つ増えた。",
+    "m": "AstroやNext.jsなどで作ったサイトにも対応する。サーバーで動く部分があるサイトは、使った分だけ課金される。",
+    "r": [
+     {
+      "t": "Publickey",
+      "u": "https://www.publickey1.jp/blog/26/webrailwayweb.html"
+     }
+    ]
+   },
+   {
+    "g": "web",
+    "c": "Web / ツール",
+    "s": 1,
+    "t": 1,
+    "h": "GitHub、直す前と後の画面を並べて確認",
+    "a": "GitHubが、変更の依頼(プルリクエスト)に、画面の比較や図を付けられる機能を試験公開した。",
+    "b": "これまではコードの差分と文章が中心で、見た目の変化は伝わりにくかった。",
+    "u": "エンジニアと組むとき、デザインの直しが正しく入ったかを画面で確かめやすい。",
+    "m": "資料はMarkdownかHTMLで、特定の変更にひもづく。GitHubのAIがレビューの要約を作る使い方もある。",
+    "img": {
+     "u": "https://www.publickey1.jp/2026/pullrequestartifacts-pp01.png",
+     "a": "変更前と変更後のWeb画面を、スライダーで重ねて見比べる画面",
+     "c": "GitHub(Publickey)"
+    },
+    "r": [
+     {
+      "t": "Publickey",
+      "u": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html"
+     }
+    ]
+   }
+  ],
+  "econ": [
+   {
+    "g": "econ",
+    "c": "経済 / 金融政策",
+    "s": 3,
+    "t": 2,
+    "h": "続き: 日銀きょう結果、1.5%へ利上げの見通し",
+    "a": "日銀は18日に会合2日目を開き、政策金利を1.25%程度から1.5%程度へ上げる見通しと報じられた。",
+    "b": "実施なら6月、9月に続き今年3回目で、年3回は37年ぶりとなる。",
+    "u": "結果は昼ごろ、総裁会見は15時30分。借入や見積もりの金利を見直す目安に。",
+    "m": "市場が見込む利上げの確率は97.4%(15日時点)とされる。反対票の有無や、次の利上げまでの間隔が焦点。",
+    "ex": "政策金利は、お金の「貸し借りの値段」の基準だ。上がると住宅ローンや預金の金利も後から上がりやすく、借りる人は負担が増え、預ける人は少し得をする。",
+    "img": {
+     "u": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93415/20261218de93415_E0000287735_1_l.jpg",
+     "a": "日銀の金融政策決定会合が開かれる会議室",
+     "c": "NHK"
+    },
+    "r": [
+     {
+      "t": "NHK",
+      "u": "https://news.web.nhk/newsweb/na/nd-20261218de93415"
+     },
+     {
+      "t": "日テレNEWS / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/f9bf6f43a06c9e5c36458d34450b6f8e0b7c33f1"
+     },
+     {
+      "t": "OANDA証券",
+      "u": "https://www.oanda.jp/lab-education/market_news/20261217_boj_dec_preview/"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "国際 / 金融政策",
+    "s": 2,
+    "t": 2,
+    "h": "欧州中銀は今年3回目の利上げ、英中銀は据え置き",
+    "a": "欧州中央銀行(ECB)は17日、預金金利を0.25ポイント上げて2.75%にした。",
+    "b": "中東危機でエネルギー高が続き、ユーロ圏の11月の物価は前年より3.7%上がった。",
+    "u": "欧州の金利の行方は、円とユーロの相場を通じて、輸入品の値段に響く。",
+    "m": "英中銀(イングランド銀行)は同じ日、政策金利を4.0%で据え置いた。ECBの新しい金利は23日から。",
+    "ex": "物価が上がりすぎると、中央銀行は金利を上げて景気の熱を冷ます。ユーロ圏は目標2%に対し3.7%で、欧州の品物やサービスの値上がりはまだ続きそうだ。",
+    "img": {
+     "u": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000269-kyodonews-000-3-view.jpg",
+     "a": "ドイツ・フランクフルトの欧州中央銀行の本部",
+     "c": "ゲッティ=共同(共同通信 / Yahoo!ニュース)"
+    },
+    "r": [
+     {
+      "t": "共同通信 / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/1e6f35974f0b0a7b5edafb698c29f39a614a1232"
+     },
+     {
+      "t": "共同通信 / 琉球新報(英中銀)",
+      "u": "https://ryukyushimpo.jp/kyodo/entry-5642538.html"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "経済 / 市場",
+    "s": 2,
+    "t": 1,
+    "h": "NYダウ1057ドル高、AIへの不安がやわらぐ",
+    "a": "17日のNYダウは前日より1057ドル高い4万8973ドルで終え、ナスダックも大きく上げた。",
+    "b": "AIへの懸念が和らぎ、半導体などハイテク株に年末の買い戻しが続いた。",
+    "u": "AI関連株の上げ下げは、AIツールへの投資の勢いを見る目安になる。",
+    "m": "米国の半導体株の指数(SOX)は8.6%上がった。住宅大手レナーは赤字見通しで下げた。",
+    "ex": "NYダウは、米国の代表的な30社の株価の「平均点」だ。前日比約2.2%高と1日としては大きく、日本株もつられやすいので、積立投資の評価額にも響く。",
+    "r": [
+     {
+      "t": "財経新聞(フィスコ)",
+      "u": "https://www.zaikei.co.jp/article/20261218/882987.html"
+     },
+     {
+      "t": "共同通信 / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/594468ed899f2381ae173745b707781f3b6b5b5f"
+     },
+     {
+      "t": "CRYPTO TIMES",
+      "u": "https://crypto-times.jp/news-micron-results-sox-nikkei-futures-1218/"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "経済 / 企業",
+    "s": 2,
+    "t": 1,
+    "h": "マイクロン売上4.7倍、それでも時間外は下落",
+    "a": "米マイクロンの9〜11月期の売上高は636億ドルで、1年前の約4.7倍に増えた。",
+    "b": "市場の期待が高すぎ、決算後の時間外取引では売られた。",
+    "u": "メモリーの値上がりは、PCや制作用マシンの買い替え費用に響く。",
+    "m": "次の12〜2月期の売上高は680億ドルの見通し。自社株買いの枠を広げることも発表した。",
+    "ex": "メモリーは、コンピューターが作業中のデータを置く「机」にあたる部品だ。AIが机を大量に使うので奪い合いになり、PCやスマホの値上げにつながりやすい。",
+    "r": [
+     {
+      "t": "CRYPTO TIMES",
+      "u": "https://crypto-times.jp/news-micron-results-sox-nikkei-futures-1218/"
+     },
+     {
+      "t": "株探ニュース / Yahoo!ファイナンス",
+      "u": "https://finance.yahoo.co.jp/news/detail/e8593a00a009d2483ceb5d9440e70405f33b9b90"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "国際 / 中東・原油",
+    "s": 3,
+    "t": 2,
+    "h": "NY原油81ドル台、ホルムズでタンカー攻撃続く",
+    "a": "17日のNY原油先物は前日より3.17ドル高い1バレル81.51ドルで終えた。",
+    "b": "中東の海の要所ホルムズ海峡で、タンカーへの攻撃が相次いでいる。",
+    "u": "ガソリン代や電気代、配送料の値上げにつながりやすく、年明けの経費に注意。",
+    "m": "米国とイランの協議は行き詰まり、数百隻の船が海峡にとどまるとAP通信が伝えた。米国の原油在庫の減少も値上がりを支えた。",
+    "ex": "ホルムズ海峡は、中東の原油を積んだ船が外へ出る細い出口だ。1日で約4%の値上がりは大きく、数週間遅れてガソリンや電気代に響きやすい。",
+    "img": {
+     "u": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00010005-aptsushinv-000-1-view.jpg",
+     "a": "ホルムズ海峡で航行が止まり、とどまる船(12月15日)",
+     "c": "AP Photo(AP通信 / Yahoo!ニュース)"
+    },
+    "r": [
+     {
+      "t": "共同通信 / デイリースポーツ",
+      "u": "https://www.daily.co.jp/society/economics/2026/12/18/0021148093.shtml"
+     },
+     {
+      "t": "日本経済新聞",
+      "u": "https://nikkei.com/article/DGXZQOFL17CWY0X11C26A2000000"
+     },
+     {
+      "t": "AP通信 / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/012dfc24df6c01b268412362e7eb873b81519604"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "国際 / 米中",
+    "s": 2,
+    "t": 1,
+    "h": "続き: 米中の「貿易休戦」、中国が延長の方針",
+    "a": "中国商務省は17日、1月10日が期限の米中の「貿易休戦」を延長する方針を示した。",
+    "b": "今週の米中首脳会談での共通認識に基づくとしたが、期間は示さなかった。",
+    "u": "電子機器や部品の値上がりの心配が、ひとまず遠のく材料になる。",
+    "m": "休戦の対象は、関税やレアアースの輸出規制など。米国のラトニック商務長官は、半導体の中国への密輸を防いでいると強調した。",
+    "ex": "「貿易休戦」は、互いに上げた関税や輸出の制限を、期限つきで止めておく約束だ。延長されれば、海外から来る部品や機器の値段が急に上がる心配が減る。",
+    "img": {
+     "u": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000088-ann-000-4-view.jpg",
+     "a": "中国商務省の定例会見",
+     "c": "ANN(テレビ朝日系 / Yahoo!ニュース)"
+    },
+    "r": [
+     {
+      "t": "テレビ朝日系(ANN) / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/d0b58694c4cfdf87a29efb22eb942a12c0f96722"
+     },
+     {
+      "t": "共同通信 / Yahoo!ニュース",
+      "u": "https://news.yahoo.co.jp/articles/10aaceb7229e3d7218ffa0da829c53fad452fe46"
+     }
+    ]
+   },
+   {
+    "g": "econ",
+    "c": "国際 / 欧州",
+    "s": 2,
+    "t": 1,
+    "h": "EU、ウクライナの加盟手続きを前へ進めることで合意",
+    "a": "EU27か国の首脳は16日、ウクライナのEU加盟の手続きを前に進めることで合意した。",
+    "b": "和平を望まないのはゼレンスキー氏の側だと、トランプ氏が示唆したことを受けた動き。",
+    "u": "欧州と米国の足並みの乱れは、ユーロ相場や欧州の景気を読む手がかりになる。",
+    "m": "ロシア人への観光ビザを大幅に減らす方針も示した。マクロン仏大統領は、和平を望んでいるのはウクライナだと反論した。",
+    "ex": "EU加盟は、国境のない大きな市場に入るための「会員審査」で、何年もかかる。手続きが進むと、ウクライナでの復興や投資の仕事が欧州企業に広がりやすい。",
+    "img": {
+     "u": "https://afpbb.ismcdn.jp/mwimgs/3/5/810wm/img_35529eabac9fd7aafe791dbfa7850bac3037587.jpg",
+     "a": "EU首脳会議に出席したゼレンスキー大統領(右)とコスタ欧州理事会常任議長",
+     "c": "AFPBB News"
+    },
+    "r": [
+     {
+      "t": "AFPBB News",
+      "u": "https://www.afpbb.com/articles/-/3667857"
+     }
+    ]
+   }
+  ],
+  "trend": [
+   {
+    "g": "trend",
+    "c": "トレンド / 年間ランキング",
+    "s": 2,
+    "t": 1,
+    "h": "メルカリの今年の検索1位は「シール」",
+    "a": "メルカリが17日、2026年によく検索された言葉を発表し、1位はシール・ステッカーだった。",
+    "b": "昨年の流行語「平成女児」のブームが、今年も続いた形だ。",
+    "u": "平成レトロのシールの色や柄は、若い層向けのデザインの参考になる。",
+    "m": "2位はちいかわ、3位はポケモンカード。ファッションの部門では、アディダスが1位だった。",
+    "r": [
+     {
+      "t": "FASHIONSNAP",
+      "u": "https://www.fashionsnap.com/article/2026-12-17/mercari-trend-2026/"
+     }
+    ]
+   },
+   {
+    "g": "trend",
+    "c": "トレンド / 新商品",
+    "s": 2,
+    "t": 1,
+    "h": "USJ、カップヌードル味のポップコーン",
+    "a": "USJと日清食品が、謎肉やエビをのせたカップヌードル味のポップコーンを来年1月28日から売る。",
+    "b": "湯を注ぐ音が鳴り、ふたが3分間開かなくなる専用バケツも出る。",
+    "u": "「待つ3分」を遊びに変える仕掛けは、商品体験の設計の好例だ。",
+    "m": "ポップコーンは700円、バケツは4,800円。販売は3月30日までの期間限定。",
+    "img": {
+     "u": "https://asset.watch.impress.co.jp/img/grw/docs/2165/599/01_l.jpg",
+     "a": "カップヌードル・ポップコーンと、カップの形をしたポップコーンバケツ",
+     "c": "ユー・エス・ジェイ(グルメ Watch)"
+    },
+    "r": [
+     {
+      "t": "グルメ Watch",
+      "u": "https://gourmet.watch.impress.co.jp/docs/news/2165599.html"
+     }
+    ]
+   },
+   {
+    "g": "trend",
+    "c": "トレンド / 街",
+    "s": 2,
+    "t": 1,
+    "h": "サンシャインシティ、建て替えずに100年使う",
+    "a": "池袋のサンシャインシティが、建物を壊さず手入れしながら使い続ける再開発の計画を示した。",
+    "b": "1978年の開業から50年。壊して建て直す再開発とは逆の道だ。",
+    "u": "古い建物を生かす街づくりは、リニューアル案件の考え方に通じる。",
+    "m": "隣の東池袋中央公園と一体で整え、歩道や地下道も新しくする。災害時に帰れない人の待機場所も増やす。",
+    "img": {
+     "u": "https://asset.watch.impress.co.jp/img/ipw/docs/2165/789/sunshine_01_o.jpg",
+     "a": "池袋のサンシャインシティの再開発のイメージ",
+     "c": "サンシャインシティ(Impress Watch)"
+    },
+    "r": [
+     {
+      "t": "Impress Watch",
+      "u": "https://www.watch.impress.co.jp/docs/news/2165789.html"
+     }
+    ]
+   },
+   {
+    "g": "trend",
+    "c": "トレンド / 生活",
+    "s": 1,
+    "t": 1,
+    "h": "ドコモのシェアサイクル、新車と新料金",
+    "a": "ドコモ・バイクシェアが、東京・横浜・仙台で1月5日から新しい電動自転車と料金を始める。",
+    "b": "新しい車体はアプリだけで借りて返せ、鍵や電源の操作がいらない。",
+    "u": "都内の移動に使う人は、新しい車体が10分120円になる点を確かめたい。",
+    "m": "従来の車体は10分99円のまま。新しい車体は交通系ICカードに対応しない。",
+    "img": {
+     "u": "https://asset.watch.impress.co.jp/img/ipw/docs/2165/649/noll01_o.jpg",
+     "a": "ドコモ・バイクシェアの新しい電動アシスト自転車",
+     "c": "ドコモ・バイクシェア(Impress Watch)"
+    },
+    "r": [
+     {
+      "t": "Impress Watch",
+      "u": "https://www.watch.impress.co.jp/docs/news/2165649.html"
+     }
+    ]
+   },
+   {
+    "g": "trend",
+    "c": "トレンド / サービス",
+    "s": 1,
+    "t": 1,
+    "h": "ベローチェなど3社、LINEで贈れるギフト券",
+    "a": "カフェ・ベローチェ、珈琲館、カフェ・ド・クリエが17日、LINEやメールで贈れる「eGift」を始めた。",
+    "b": "住所を知らない相手にも、コーヒー1杯分のお礼を気軽に送れる。",
+    "u": "年末のちょっとしたお礼を、メッセージに添えて送る手段になる。",
+    "m": "ベローチェとクリエは500円から、珈琲館は1,000円から。おつりは出ない。",
+    "img": {
+     "u": "https://asset.watch.impress.co.jp/img/grw/docs/2165/739/01_l.jpg",
+     "a": "3つのカフェのeGiftのチケットの見本",
+     "c": "C-United(グルメ Watch)"
+    },
+    "r": [
+     {
+      "t": "グルメ Watch",
+      "u": "https://gourmet.watch.impress.co.jp/docs/news/2165739.html"
+     }
+    ]
+   }
+  ]
+ },
+ "hobby": {
+  "film": [
+   {
+    "g": "film",
+    "c": "映画 / 新作",
+    "s": 3,
+    "t": 1,
+    "h": "新海誠の新作『窓』、2027年公開",
+    "a": "新海誠監督が17日、『すずめの戸締まり』以来5年ぶりの新作『窓』を発表した。",
+    "b": "ヒロインは約1,400人から選ばれた15歳の稲垣来泉で、アニメ映画の主演は初めて。",
+    "u": "一文字の題とキービジュアルの見せ方は、告知デザインの参考になる。",
+    "m": "舞台は故郷から2億キロ離れた「アジア」と呼ばれる場所。監督は、少女2人の絆を描く物語だと話した。",
+    "img": {
+     "u": "https://img.cinematoday.jp/a/92fxAjrYvsIN/_size_640x/_v_1797483447/main.jpg",
+     "a": "映画『窓』のヒロイン、イナホ役の稲垣来泉",
+     "c": "シネマトゥデイ"
+    },
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261217/16/"
+     },
+     {
+      "t": "シネマトゥデイ",
+      "u": "https://www.cinematoday.jp/news/N0158478"
+     }
+    ]
+   },
+   {
+    "g": "film",
+    "c": "映画 / 映画館",
+    "s": 3,
+    "t": 1,
+    "h": "角川シネマ有楽町、1月24日に閉館",
+    "a": "KADOKAWAが直営する東京・有楽町のミニシアターが、2027年1月24日で営業を終える。",
+    "b": "2011年の開館から16年。名作の修復版や特集上映を多くかけてきた。",
+    "u": "閉館までの特集で、4K修復の名作を映画館で見られる最後の機会になる。",
+    "m": "18日から「16年間ありがとう特集上映会」を開く。『犬神家の一族』『牯嶺街少年殺人事件』など20本。",
+    "img": {
+     "u": "https://media.eiga.com/images/buzz/131401/30f23faea668f38e/640.jpg",
+     "a": "角川シネマ有楽町の入り口",
+     "c": "アフロ(映画.com)"
+    },
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261217/33/"
+     },
+     {
+      "t": "シネマトゥデイ",
+      "u": "https://www.cinematoday.jp/news/N0158610"
+     }
+    ]
+   },
+   {
+    "g": "film",
+    "c": "映画 / 映画祭",
+    "s": 2,
+    "t": 1,
+    "h": "瀬々敬久『存在のすべてを』、ロッテルダムへ",
+    "a": "西島秀俊主演、瀬々敬久監督の『存在のすべてを』が、ロッテルダム国際映画祭のコンペ部門に選ばれた。",
+    "b": "監督が初めて海外の映画祭に出たのも、1995年のロッテルダムだった。",
+    "u": "日本公開は2月5日。映画祭での評判を見てから劇場へ行ける。",
+    "m": "原作は塩田武士の小説。時効を迎えた、2人の子どもの同時誘拐事件を追う。",
+    "img": {
+     "u": "https://media.eiga.com/images/buzz/131352/42bbb7278fa5e471/640.jpg",
+     "a": "映画『存在のすべてを』の一場面",
+     "c": "映画.com"
+    },
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261217/9/"
+     }
+    ]
+   },
+   {
+    "g": "film",
+    "c": "映画 / 公開",
+    "s": 2,
+    "t": 1,
+    "h": "『デューン PART3』、きょう日米同時公開",
+    "a": "ドゥニ・ヴィルヌーヴ監督の『デューン 砂の惑星 PART3』が、18日に日本と米国で同時に公開された。",
+    "b": "前作から19年後、支配者となったポールへの暗殺計画を描く完結編だ。",
+    "u": "砂漠の色や巨大な建物の画づくりは、大きな画面で見る価値がある。",
+    "m": "上映時間は151分。ロバート・パティンソンが暗殺者役で加わった。",
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261218/4/"
+     }
+    ]
+   },
+   {
+    "g": "film",
+    "c": "映画 / リバイバル",
+    "s": 1,
+    "t": 1,
+    "h": "記録映画『アメリカン・バイオレンス』46年ぶり上映",
+    "a": "本物の記録映像で米国の暗殺や事件をたどる1981年の日米合作映画が、2月19日から再び上映される。",
+    "b": "殺人犯本人の証言も含む、強い内容の作品だ。",
+    "u": "見る前に、残酷な映像が多い作品だと知っておきたい。",
+    "m": "ヒューマントラストシネマ渋谷、池袋シネマ・ロサ、アップリンク吉祥寺から順に全国へ。116分。",
+    "img": {
+     "u": "https://media.eiga.com/images/buzz/131346/60382b90d13d9160/640.jpg",
+     "a": "映画『アメリカン・バイオレンス』の一場面",
+     "c": "TOHO-TOWA(映画.com)"
+    },
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261217/20/"
+     }
+    ]
+   },
+   {
+    "g": "film",
+    "c": "映画 / 音楽",
+    "s": 1,
+    "t": 1,
+    "h": "日活の映画音楽を掘り起こす企画が始動",
+    "a": "日活が、約7,000本の映画と4万の音源から、日本の音楽を掘り起こす企画を始めた。",
+    "b": "レコードにならなかった、映画のための録音も世に出す。",
+    "u": "昭和の映画音楽は、レトロな映像やWebの雰囲気づくりの素材探しに役立つ。",
+    "m": "俳優や作曲家、ジャンル別に4つのシリーズで出す。CD、レコード、配信を予定。",
+    "img": {
+     "u": "https://media.eiga.com/images/buzz/131353/20d774afcbd9341d/640.jpg",
+     "a": "「日活フィルム・アーカイブ 映画の音楽 音楽と映画」の告知画像",
+     "c": "映画.com"
+    },
+    "r": [
+     {
+      "t": "映画.com",
+      "u": "https://eiga.com/news/20261217/17/"
+     }
+    ]
+   }
+  ],
+  "comedy": [
+   {
+    "g": "comedy",
+    "c": "お笑い / M-1",
+    "s": 3,
+    "t": 1,
+    "h": "ジョックロック、2年ぶりのM-1決勝「優勝したい」",
+    "a": "お笑いナタリーのM-1決勝進出者の連載に、2年ぶり2回目の決勝のジョックロックが出た。",
+    "b": "去年は準々決勝で敗退。事前の予想に名前がなかった中で、返り咲いた。",
+    "u": "持ち味は「演技をする漫才」。決勝は20日、TVerでも見られる。",
+    "m": "ゆうじろーは同期の空前メテオに「負けたくない」と話す。福本は6年連続の真空ジェシカを倒したいとした。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/owarai/2026/1211/m1_2026_7.jpg?impolicy=ogp_face_crop",
+     "a": "ジョックロックの2人(左から福本ユウショウ、ゆうじろー)",
+     "c": "©M-1グランプリ事務局 / お笑いナタリー"
+    },
+    "r": [
+     {
+      "t": "お笑いナタリー",
+      "u": "https://natalie.mu/owarai/news/703312"
+     }
+    ]
+   },
+   {
+    "g": "comedy",
+    "c": "お笑い / M-1",
+    "s": 2,
+    "t": 1,
+    "h": "M-1決勝を「ながら見」。ラジオ実況と応援配信",
+    "a": "20日のM-1決勝に合わせて、ラジオの実況番組と、ネットの応援配信が決まった。",
+    "b": "ラジオは麒麟・田村、サンドウィッチマン伊達ら、決勝を知る4人がネタを解説する。",
+    "u": "テレビを見ながら聞くと、ネタの見どころがわかる。radikoでも聞ける。",
+    "m": "応援配信はTELASAで18時15分ごろから、MCはニューヨーク。今年のエントリーは過去最多の1万2663組。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/owarai/2026/1217/urazikkyo.jpg?impolicy=ogp_face_crop",
+     "a": "「ラジオでウラ実況!? M-1グランプリ2026」の告知画像",
+     "c": "お笑いナタリー"
+    },
+    "r": [
+     {
+      "t": "お笑いナタリー(ラジオでウラ実況)",
+      "u": "https://natalie.mu/owarai/news/703315"
+     },
+     {
+      "t": "お笑いナタリー(応援生配信)",
+      "u": "https://natalie.mu/owarai/news/703400"
+     }
+    ]
+   },
+   {
+    "g": "comedy",
+    "c": "お笑い / 本",
+    "s": 2,
+    "t": 1,
+    "h": "「大学お笑い」とは何か。源流をたどる新書",
+    "a": "慶応のお笑いサークルの創設メンバーで記者の大前勇の本が、17日に集英社新書から出た。",
+    "b": "令和ロマン、真空ジェシカらを生んだ学生の笑いの歴史を、1990年代から追う。",
+    "u": "ママタルトのインタビューも載る。今の若手の笑いを知る入り口に。",
+    "m": "学生による自治の伝統に注目した本。英国のモンティ・パイソンと比べる章もある。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/owarai/2026/1217/daigakuowaraitoha01.jpg?impolicy=ogp_face_crop",
+     "a": "『「大学お笑い」とは何か』の表紙",
+     "c": "お笑いナタリー"
+    },
+    "r": [
+     {
+      "t": "お笑いナタリー",
+      "u": "https://natalie.mu/owarai/news/703260"
+     }
+    ]
+   },
+   {
+    "g": "comedy",
+    "c": "お笑い / ラジオ",
+    "s": 1,
+    "t": 1,
+    "h": "ダウ90000蓮見、大みそかにラジオ界を振り返る",
+    "a": "特番「蓮見翔のラジオ流行ってない!?2026」が、12月31日13時からJFN系で生放送される。",
+    "b": "今年のラジオの出来事を、約3時間で振り返る。ゲストは伊集院光ら。",
+    "u": "聞き逃したラジオの話題を、年末にまとめて追える。",
+    "m": "印象に残った発言やハプニングを「ラジオニュース2026」として集める。放送時間は局で異なる。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/owarai/2026/1217/hasumisho_radio01.jpg?impolicy=ogp_face_crop",
+     "a": "「蓮見翔のラジオ流行ってない!?2026」の告知画像",
+     "c": "お笑いナタリー"
+    },
+    "r": [
+     {
+      "t": "お笑いナタリー",
+      "u": "https://natalie.mu/owarai/news/703287"
+     }
+    ]
+   },
+   {
+    "g": "comedy",
+    "c": "お笑い / テレビ",
+    "s": 2,
+    "t": 1,
+    "h": "たくろうの漫才「ビバリーヒルズ」を科学で分析",
+    "a": "NHK総合「笑裸 ワラハダカ」が23日23時に放送。名作ネタを最新の技術で調べる。",
+    "b": "声の分析や動きを記録する技術で、赤木のオドオドした話し方の秘密に迫る。",
+    "u": "間や身ぶりの細かな工夫は、動画やアニメの演出にも通じる。",
+    "m": "今回が第2弾。第1弾のミルクボーイ「コーンフレーク」は、20日25時から再放送される。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/owarai/2026/1216/warahadaka_06.jpg?impolicy=ogp_face_crop",
+     "a": "たくろうの漫才を技術で分析する番組の画面",
+     "c": "お笑いナタリー"
+    },
+    "r": [
+     {
+      "t": "お笑いナタリー",
+      "u": "https://natalie.mu/owarai/news/701772"
+     }
+    ]
+   }
+  ],
+  "culture": [
+   {
+    "g": "culture",
+    "c": "文化 / 現代美術",
+    "s": 3,
+    "t": 1,
+    "h": "光に包まれる部屋。タレルの大型個展が京都で",
+    "a": "京都駅の東南に2027年2月に開く「スーパーブルー 京都」で、タレルの個展が始まる。",
+    "b": "国内最大級の個展で、60年代の初期作から最新作まで6作品を、2年間見せる。",
+    "u": "空間を光と色だけで満たす作品。照明や空間演出の考え方の参考に。",
+    "m": "目玉は最新作《ブルー・シー・スカイ》。部屋の境目や奥行きがわからなくなる作品だ。料金は1月中旬に発表。",
+    "img": {
+     "u": "https://bt.imgix.net/magazine/33477/main/1797481121671_9b8a71e9f3f30b8f0d78f0ea2dd29314.jpg?v=4&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+     "a": "タレル《ブルー・シー・スカイ》(2026)の過去の展示風景。青い光に満ちた空間",
+     "c": "© James Turrell, photography by Oriol Tarridas / 美術手帖"
+    },
+    "r": [
+     {
+      "t": "美術手帖",
+      "u": "https://bijutsutecho.com/magazine/news/exhibition/33477"
+     }
+    ]
+   },
+   {
+    "g": "culture",
+    "c": "文化 / 写真展",
+    "s": 2,
+    "t": 1,
+    "h": "川内倫子の写真と植物の作品。京都で22日まで",
+    "a": "京都・岡崎のMtK Contemporary Artで、川内倫子と野田幸江の2人展「それを生きる」が22日に終わる。",
+    "b": "川内の写真《4%》などと、野田が植物で作る大きなインスタレーションを並べる。",
+    "u": "やわらかな光の写真と、素材感のある展示。入場無料。",
+    "m": "10時〜18時、日曜休み。地下鉄東西線の東山駅から歩いて10分。",
+    "img": {
+     "u": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/40a929b1/b3a223d9-b545-418a-a3cb-10ac9a717554.png?w=1200",
+     "a": "光に包まれた木々の写真と、植物の繊維を丸めた作品",
+     "c": "MtK Contemporary Art / Tokyo Art Beat"
+    },
+    "r": [
+     {
+      "t": "Tokyo Art Beat",
+      "u": "https://www.tokyoartbeat.com/events/-/Rinko-Kawauchi-Sachie-Noda-Exhibition/3-EA8011-F/2026-10-31"
+     }
+    ]
+   },
+   {
+    "g": "culture",
+    "c": "文化 / 写真展",
+    "s": 2,
+    "t": 1,
+    "h": "「生きる希望」を撮る。ハービー・山口の写真展",
+    "a": "新設の「JPS写真家賞」の第1回受賞を記念した展示が、新宿のシリウスで23日まで開かれている。",
+    "b": "病気で過ごした少年期のあと、写真のテーマを「生きる希望」と決めた写真家。",
+    "u": "人の明るい表情をとらえる写真は、人物写真の選び方の参考になる。",
+    "m": "賞は日本写真家協会の「笹本恒子写真賞」を改めたもの。10時〜18時(最終日は15時まで)、入場無料。",
+    "img": {
+     "u": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/b0fdba32/0239b90f-6710-4161-b2d4-0ad3c76903c6.webp?w=1200",
+     "a": "工事中の渋谷駅前の歩道橋に、若者たちが並ぶモノクロ写真",
+     "c": "ハービー・山口 / Tokyo Art Beat"
+    },
+    "r": [
+     {
+      "t": "デジカメ Watch",
+      "u": "https://dc.watch.impress.co.jp/docs/news/exhibition/2164552.html"
+     },
+     {
+      "t": "Tokyo Art Beat",
+      "u": "https://www.tokyoartbeat.com/events/-/Herbie-Yamaguchi-The-Sound-of-the-Shutter-a-Prayer-for-Tomorrows-Happiness/idem-photo-gallery-sirius/2026-12-17"
+     }
+    ]
+   },
+   {
+    "g": "culture",
+    "c": "文化 / 現代美術",
+    "s": 2,
+    "t": 1,
+    "h": "タイの映像作家スパパリンヤ、日本初の個展を広島で",
+    "a": "広島市現代美術館で「ソム・スパパリンヤ:ノンフィクション」が、2027年2月13日〜5月23日に開かれる。",
+    "b": "土地を調べ、映像や音、証言を重ねて、変わっていく風景と人の暮らしを描く作家。",
+    "u": "原発事故から東京の電気を考えた作品など、約15点で20年余りの歩みを見る。",
+    "m": "戦時中の日本軍の足跡をタイからたどる新作《Melted Stars》(2026)も並ぶ。",
+    "img": {
+     "u": "https://bt.imgix.net/magazine/33470/main/1797413555830_4ad5f0a02a590a546f9956b7d8afc2f6.jpg?v=24&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+     "a": "ソム・スパパリンヤ《mo num en ts (still)》(2025)",
+     "c": "Courtesy of the artist / 美術手帖"
+    },
+    "r": [
+     {
+      "t": "美術手帖",
+      "u": "https://bijutsutecho.com/magazine/news/exhibition/33470"
+     }
+    ]
+   },
+   {
+    "g": "culture",
+    "c": "文化 / 音楽",
+    "s": 1,
+    "t": 1,
+    "h": "ドレスコーズ、全10曲がプロテストソングの新作",
+    "a": "ドレスコーズが、新しいアルバム「緊張」を2027年4月14日に出すと発表した。",
+    "b": "社会への異議を歌う「プロテストソング」だけを集めた、約2年ぶりのアルバム。",
+    "u": "配信中の「ノイズ時代」「リベラシオン」で、先に作風を確かめられる。",
+    "m": "3月13日に都内で試聴会を開く。6〜7月には8都市を回るツアーもある。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/music/2025/0315/dresscodes_art202503.jpg?impolicy=ogp_face_crop",
+     "a": "ドレスコーズのアーティスト写真",
+     "c": "音楽ナタリー"
+    },
+    "r": [
+     {
+      "t": "音楽ナタリー",
+      "u": "https://natalie.mu/music/news/703324"
+     }
+    ]
+   },
+   {
+    "g": "culture",
+    "c": "文化 / 舞台",
+    "s": 1,
+    "t": 1,
+    "h": "劇団鹿殺し25周年、代表作を生バンドで作り直す",
+    "a": "音楽劇「BONE SONGS」が、1月21日〜31日に東京の本多劇場で上演される。",
+    "b": "主役になろうとあがく少女タエの人生を、全編生演奏で描き直す。",
+    "u": "劇団の代表作に初めて触れるのに向く、作り直しの上演。",
+    "m": "作は丸尾丸一郎、演出と主演は菜月チョビ。劇団に初めて参加する猪野広樹も出る。",
+    "img": {
+     "u": "https://ogre.natalie.mu/media/news/stage/2026/1217/BSdone.jpg?impolicy=ogp_face_crop",
+     "a": "劇団鹿殺し「BONE SONGS」の出演者",
+     "c": "ステージナタリー"
+    },
+    "r": [
+     {
+      "t": "ステージナタリー",
+      "u": "https://natalie.mu/stage/news/703342"
+     }
+    ]
+   }
+  ],
+  "fashion": [
+   {
+    "g": "fashion",
+    "c": "ファッション / 展覧会",
+    "s": 2,
+    "t": 1,
+    "h": "黒と白の服だけを集めた「モノクローム」展",
+    "a": "文化学園服飾博物館で、色を抑えた服の展覧会が2027年1月8日から開かれる。",
+    "b": "色を減らすと、生地の質感や形の違いがよく見える。",
+    "u": "色数をしぼったデザインで、形と質感をどう見せるかの参考になる。",
+    "m": "猫の顔を描いた1968年のドレスや、バレンシアガのドレスが並ぶ。一般1,000円、3月3日まで。",
+    "img": {
+     "u": "https://www.fashion-press.net/img/news/154865/top.jpg",
+     "a": "猫の顔が大きく描かれた、白黒のノースリーブドレス",
+     "c": "ファッションプレス"
+    },
+    "r": [
+     {
+      "t": "ファッションプレス",
+      "u": "https://www.fashion-press.net/news/154865"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ファッション / 展覧会",
+    "s": 2,
+    "t": 1,
+    "h": "ヴァージル・アブローの回顧展、NYで開幕",
+    "a": "故ヴァージル・アブローの回顧展「THE CODES」が、ニューヨークのザ・シェッドで始まった。",
+    "b": "服、建築、音楽まで、分野をまたいだ仕事を約1000点でたどる。",
+    "u": "スケッチや試作も並び、アイデアが形になる過程が見られる。",
+    "m": "没後5年に合わせ、財団がナイキと組んで開いた。会期は2027年1月18日まで。",
+    "img": {
+     "u": "https://media.wwdjapan.com/wp-content/uploads/2026/12/16033934/LLC_VAA-spatial_0001_5abf3d-%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC.jpg",
+     "a": "回顧展「THE CODES」の会場風景",
+     "c": "WWDJAPAN"
+    },
+    "r": [
+     {
+      "t": "WWDJAPAN",
+      "u": "https://www.wwdjapan.com/articles/2576506"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ファッション / ブランド",
+    "s": 2,
+    "t": 1,
+    "h": "ジブリの鈴木敏夫、ストーンアイランドの顔に",
+    "a": "ストーンアイランドの広告に、スタジオジブリのプロデューサー鈴木敏夫が登場した。",
+    "b": "鈴木はふだんからこのブランドを愛用していると紹介された。",
+    "u": "人物写真の横に問いと答えを並べる、文字の多い広告の組み方が見どころ。",
+    "m": "着ているのは2027年春夏のニット。「死ぬまで着つづけます」と直筆のことばを寄せた。",
+    "img": {
+     "u": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/e0311ad8-9ed6-40d5-a4a4-5a36109e930d.jpg",
+     "a": "紺のニットを着た鈴木敏夫と、英文の問答が並ぶ広告",
+     "c": "FASHIONSNAP"
+    },
+    "r": [
+     {
+      "t": "FASHIONSNAP",
+      "u": "https://www.fashionsnap.com/article/2026-12-17/stone-island-27ss-toshio-suzuki/"
+     },
+     {
+      "t": "WWDJAPAN",
+      "u": "https://www.wwdjapan.com/articles/2577617"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ビューティー / 業界",
+    "s": 2,
+    "t": 1,
+    "h": "資生堂「アネッサ」、欧州3か国へ",
+    "a": "資生堂の日焼け止め「アネッサ」が、2027年3月からスペイン、イタリア、フランスで売られる。",
+    "b": "欧州は規制が厳しく、専用の処方で使い心地を保ったという。",
+    "u": "同じ商品でも、国ごとに伝え方を変える海外向けサイトの例になる。",
+    "m": "高級路線の「SHISEIDO」は百貨店、アネッサはドラッグストアなどで売り分ける。",
+    "img": {
+     "u": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/fd1752a7-adfc-4f50-bbd3-7c379a930d64.jpg",
+     "a": "金色のボトルに青いふたの、アネッサの日焼け止め",
+     "c": "FASHIONSNAP"
+    },
+    "r": [
+     {
+      "t": "FASHIONSNAP",
+      "u": "https://www.fashionsnap.com/article/2026-12-17/anessa-global/"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ファッション / 新作",
+    "s": 2,
+    "t": 1,
+    "p": "¥23,100",
+    "h": "手描き風のキツネ。メゾン キツネの新トート",
+    "a": "メゾン キツネの2027年春夏から、ペンで描いたようなキツネの刺繍のトートが出る。",
+    "b": "布と同じ色の糸で刺繍し、ロゴを目立たせすぎない。",
+    "u": "ミニは小物だけを持つ日に、ラージはA4の書類も入る。",
+    "m": "ミニ23,100円、スモール26,400円、ラージ31,900円。2027年1月以降、店舗と公式通販で順に売る。",
+    "img": {
+     "u": "https://www.fashion-press.net/img/news/154809/top.jpg",
+     "a": "キツネとロゴを同じ色で刺繍した、からし色のキャンバストート",
+     "c": "ファッションプレス"
+    },
+    "r": [
+     {
+      "t": "ファッションプレス",
+      "u": "https://www.fashion-press.net/news/154809"
+     },
+     {
+      "t": "メゾン キツネ 公式オンラインストア",
+      "u": "https://www.maisonkitsune.com/jp/"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ファッション / 新作",
+    "s": 1,
+    "t": 1,
+    "p": "¥4,620",
+    "h": "ミュシャの草花をリボンに。冬の小物",
+    "a": "ミュシャの「ノエルフラワー」コレクションが、12月17日に発売された。",
+    "b": "絵の中の草花と、うねる曲線をそのまま柄にした。",
+    "u": "首に結ぶほか、ウエストに巻いてベルトのようにも使える。",
+    "m": "ボウタイリボンとシュシュは各4,620円で、4色。ミュシャ全店と公式通販で売る。",
+    "img": {
+     "u": "https://www.fashion-press.net/img/news/154830/top.jpg",
+     "a": "花柄のリボンシュシュで髪を結んだ後ろ姿",
+     "c": "ファッションプレス"
+    },
+    "r": [
+     {
+      "t": "ファッションプレス",
+      "u": "https://www.fashion-press.net/news/154830"
+     }
+    ]
+   },
+   {
+    "g": "fashion",
+    "c": "ビューティー / 新作",
+    "s": 2,
+    "t": 1,
+    "p": "¥5,060",
+    "h": "20年目の「リップ マキシマイザー」が新しく",
+    "a": "ディオールの唇をふっくら見せるグロスが、処方とチップを変えて1月1日に出る。",
+    "b": "同時に、色が長く残る「ティント」版が初めて加わる。",
+    "u": "透ける色から濃い色まで19色あり、手持ちの服に合わせて選びやすい。",
+    "m": "各5,060円。バニラの新しい香水「バニラ グロウ」は30mL 9,460円。",
+    "img": {
+     "u": "https://fashionsnap-assets.com/asset/format=auto,width=1280,height=670,gravity=auto,fit=pad/article/images/2026/12/1283c8bf-0631-470c-96c4-c4e13a4553f7.jpg",
+     "a": "香水の瓶と、ピンクとローズ色のリップグロス",
+     "c": "FASHIONSNAP"
+    },
+    "r": [
+     {
+      "t": "FASHIONSNAP",
+      "u": "https://www.fashionsnap.com/article/2026-12-18/dior-addict-new/"
+     },
+     {
+      "t": "ディオール 公式ビューティー",
+      "u": "https://www.dior.com/ja_jp/beauty"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "g": "film",
+   "kind": "映画祭",
+   "days": "今日まで",
+   "title": "ブラジル映画祭 in 東京 2026(長編10本)",
+   "place": "ユーロスペース(渋谷) / 12月12日〜18日"
+  },
+  {
+   "g": "film",
+   "kind": "特集上映",
+   "days": "今日まで",
+   "title": "モダニスト増村保造(35mmフィルム中心に24本)",
+   "place": "シネマヴェーラ渋谷 / 11月21日〜12月18日"
+  },
+  {
+   "g": "film",
+   "kind": "映画祭",
+   "days": "今日まで",
+   "title": "東京ドキュメンタリー映画祭2026",
+   "place": "新宿K's cinema / 12月5日〜18日"
+  },
+  {
+   "g": "film",
+   "kind": "クラウドファンディング",
+   "days": "今日まで",
+   "title": "福岡・中洲の「大洋映画劇場」をミニシアターとして復活させる支援の募集",
+   "place": "MotionGallery / 12月18日23時59分まで"
+  },
+  {
+   "g": "film",
+   "kind": "映画祭",
+   "days": "あと2日",
+   "title": "第18回京都ヒストリカ国際映画祭",
+   "place": "京都文化博物館 / 12月13日〜20日"
+  },
+  {
+   "g": "film",
+   "kind": "上映",
+   "days": "あと6日",
+   "title": "大友克洋原作『老人Z』4Kリマスター版の1週間限定上映",
+   "place": "テアトル新宿、テアトル梅田 / 12月18日〜24日"
+  },
+  {
+   "g": "culture",
+   "kind": "現代美術",
+   "days": "あと1日",
+   "title": "淺井裕介「破裂するホロン」(土を絵具にした「泥絵」の作家)",
+   "place": "ANOMALY(東京・天王洲) / 11月21日〜12月19日 / 無料"
+  },
+  {
+   "g": "culture",
+   "kind": "インスタレーション",
+   "days": "あと1日",
+   "title": "土屋信子「ハートのA」",
+   "place": "SCAI THE BATHHOUSE(東京・谷中) / 11月4日〜12月19日 / 無料"
+  },
+  {
+   "g": "comedy",
+   "kind": "公演",
+   "days": "あと2日",
+   "title": "吉本新喜劇 東京特別公演(初めて新喜劇だけで上演)",
+   "place": "IMMシアター(東京・文京区) / 12月20日まで"
+  },
+  {
+   "g": "comedy",
+   "kind": "チケット先行",
+   "days": "あと3日",
+   "title": "福田麻貴・Aマッソ加納・サーヤ「100億年LIVE 2027」FANYチケット1次先行",
+   "place": "12月21日18時締め切り / 公演は東京2月3日、大阪2月15日"
+  },
+  {
+   "g": "culture",
+   "kind": "写真展",
+   "days": "あと4日",
+   "title": "川内倫子 + 野田幸江「それを生きる」",
+   "place": "MtK Contemporary Art(京都・岡崎) / 10月31日〜12月22日(日曜休) / 無料"
+  },
+  {
+   "g": "culture",
+   "kind": "美術展",
+   "days": "あと4日",
+   "title": "東京藝術大学大学院 美術研究科 博士審査展2026(博士課程の最終審査を公開)",
+   "place": "東京藝術大学 大学美術館・陳列館(上野) / 12月14日〜22日 / 無料"
+  },
+  {
+   "g": "culture",
+   "kind": "写真展",
+   "days": "あと5日",
+   "title": "第1回「JPS写真家賞」ハービー・山口写真展「シャッターの響きは明日の幸せを祈っている」",
+   "place": "アイデムフォトギャラリー シリウス(東京・新宿) / 12月17日〜23日(最終日15時まで) / 無料"
+  }
+ ],
+ "alertsSrc": [
+  {
+   "t": "映画.com(ブラジル映画祭)",
+   "u": "https://eiga.com/news/20261127/18/"
+  },
+  {
+   "t": "シネマヴェーラ渋谷(モダニスト増村保造)",
+   "u": "http://www.cinemavera.com/programs.html"
+  },
+  {
+   "t": "クランクイン!(Yahoo!ニュース、東京ドキュメンタリー映画祭)",
+   "u": "https://news.yahoo.co.jp/articles/1b3b83632c3d223eba7df8eb7f089dc725d4d865"
+  },
+  {
+   "t": "MotionGallery(大洋映画劇場)",
+   "u": "https://motion-gallery.net/projects/taiyo-eigagekijyo"
+  },
+  {
+   "t": "神戸新聞NEXT(京都ヒストリカ)",
+   "u": "https://www.kobe-np.co.jp/news/culture/202612/0021107267.shtml"
+  },
+  {
+   "t": "映画.com(Yahoo!ニュース、老人Z)",
+   "u": "https://news.yahoo.co.jp/articles/d68b49d9563a042bb8db57cda88b5d3d3c84fcfc"
+  },
+  {
+   "t": "Tokyo Art Beat(淺井裕介)",
+   "u": "https://www.tokyoartbeat.com/events/-/Yusuke-Asai-Bursting-Holon/F763-C7-A4/2026-11-21"
+  },
+  {
+   "t": "Tokyo Art Beat(土屋信子)",
+   "u": "https://www.tokyoartbeat.com/events/-/Nobuko-Tsuchiya-Ace-of-Hearts/4353-A332/2026-11-04"
+  },
+  {
+   "t": "サンケイスポーツ(Yahoo!ニュース、吉本新喜劇東京特別公演)",
+   "u": "https://news.yahoo.co.jp/articles/eaa54257fed2c2932259c0c4681f6bd41d62fe2b"
+  },
+  {
+   "t": "お笑いナタリー(Yahoo!ニュース、100億年LIVE)",
+   "u": "https://news.yahoo.co.jp/articles/998628dd73100452c1e7d01c459f75c2d25f792c"
+  },
+  {
+   "t": "Tokyo Art Beat(川内倫子 + 野田幸江)",
+   "u": "https://www.tokyoartbeat.com/events/-/Rinko-Kawauchi-Sachie-Noda-Exhibition/3-EA8011-F/2026-10-31"
+  },
+  {
+   "t": "Tokyo Art Beat(東京藝大 博士審査展)",
+   "u": "https://www.tokyoartbeat.com/events/-/Tokyo-University-of-the-Arts-Doctoral-Program-Final-Exhibition-2026/DBFDD779/2026-12-14"
+  },
+  {
+   "t": "デジカメ Watch(ハービー・山口)",
+   "u": "https://dc.watch.impress.co.jp/docs/news/exhibition/2164552.html"
+  }
+ ],
+ "calendar": [
+  {
+   "k": "12/18(金)",
+   "t": "日銀の金融政策決定会合の結果発表(昼ごろ)",
+   "d": "植田総裁の記者会見は15時30分から",
+   "s": "経済"
+  },
+  {
+   "k": "12/23(水)",
+   "t": "欧州中央銀行(ECB)の新しい預金金利2.75%を適用",
+   "s": "経済"
+  },
+  {
+   "k": "2027年1月",
+   "t": "Adobe、IllustratorとInDesignにも生成AIを一括で切る設定を追加予定",
+   "d": "春にはPremiereやAfter Effectsにも広げる",
+   "s": "AI"
+  },
+  {
+   "k": "2027年1月",
+   "t": "TypeSafe AIの判断用AI「Jev 1.13」「Jev 1.14」が非推奨に",
+   "d": "新しい1.16は2年間のサポートを約束",
+   "s": "AI"
+  },
+  {
+   "k": "12/19(土)0時",
+   "t": "JPRS・セコムなどのサーバー証明書、失効",
+   "d": "11月5日23時より前の発行分",
+   "s": "Web"
+  },
+  {
+   "k": "12/31(木)",
+   "t": "PHP 8.2系のセキュリティ修正が終了",
+   "s": "Web"
+  },
+  {
+   "k": "2027年1月",
+   "t": "Google検索のコアアップデート(予告)",
+   "d": "鮮度の評価が柱",
+   "s": "Web"
+  },
+  {
+   "k": "1/27(水)",
+   "t": "「アラビックヤマト スタンプ」発売",
+   "d": "792円",
+   "s": "デザイン"
+  },
+  {
+   "k": "1/30(土)〜4/11(日)",
+   "t": "大髙正人展(千葉県立美術館)",
+   "s": "デザイン"
+  },
+  {
+   "k": "12/18(金)",
+   "t": "『デューン 砂の惑星 PART3』公開",
+   "d": "日米同時。151分",
+   "s": "映画"
+  },
+  {
+   "k": "12/18(金)〜1/24(日)",
+   "t": "角川シネマ有楽町「16年間ありがとう特集上映会」",
+   "d": "20本。1月24日で閉館",
+   "s": "映画"
+  },
+  {
+   "k": "12/22(火)",
+   "t": "宝島社のCUNEのメッセンジャーバッグ付きブック、ファミリーマートで発売",
+   "d": "4,290円。予約・取り置き不可",
+   "s": "トレンド"
+  },
+  {
+   "k": "1/5(火)",
+   "t": "ドコモ・バイクシェア、東京・横浜・仙台で新しい電動自転車と新料金",
+   "d": "新しい車体は10分120円",
+   "s": "トレンド"
+  },
+  {
+   "k": "1/28(木)〜3/30(火)",
+   "t": "USJ「カップヌードル・ポップコーン」販売",
+   "d": "700円。バケツは4,800円",
+   "s": "トレンド"
+  },
+  {
+   "k": "2/5(金)",
+   "t": "瀬々敬久監督『存在のすべてを』公開",
+   "d": "ロッテルダム国際映画祭のコンペ部門に出品",
+   "s": "映画"
+  },
+  {
+   "k": "2/19(金)",
+   "t": "記録映画『アメリカン・バイオレンス』46年ぶりの上映",
+   "d": "ヒューマントラストシネマ渋谷ほか",
+   "s": "映画"
+  },
+  {
+   "k": "12/20(日)",
+   "t": "「ラジオでウラ実況!? M-1グランプリ2026」(ABCラジオ・ニッポン放送)",
+   "d": "18時〜22時20分。radikoでも",
+   "s": "お笑い"
+  },
+  {
+   "k": "12/20(日)",
+   "t": "「みんなでリアタイ!M-1決勝戦 応援生配信」(TELASA)",
+   "d": "18時15分ごろから。MCはニューヨーク",
+   "s": "お笑い"
+  },
+  {
+   "k": "12/20(日)",
+   "t": "「ガキの使い」の「山崎vsモリマン」全13作品、Hulu・DOWNTOWN+で配信開始",
+   "d": "2027年3月末まで",
+   "s": "お笑い"
+  },
+  {
+   "k": "12/23(水)",
+   "t": "「笑裸 ワラハダカ」でたくろう「ビバリーヒルズ」を分析(NHK総合)",
+   "d": "23時から",
+   "s": "お笑い"
+  },
+  {
+   "k": "12/31(木)",
+   "t": "「蓮見翔のラジオ流行ってない!?2026」(JFN系)",
+   "d": "13時〜15時55分(局で異なる)",
+   "s": "お笑い"
+  },
+  {
+   "k": "1/21(木)〜31(日)",
+   "t": "劇団鹿殺し25周年記念公演「BONE SONGS」(本多劇場)",
+   "s": "文化"
+  },
+  {
+   "k": "2月",
+   "t": "「スーパーブルー 京都」開業、「ジェームズ・タレル:Blue Sea Sky」開幕",
+   "d": "会期は2年間の予定",
+   "s": "文化"
+  },
+  {
+   "k": "2/13(土)",
+   "t": "広島市現代美術館「ソム・スパパリンヤ:ノンフィクション」開幕",
+   "d": "5月23日まで",
+   "s": "文化"
+  },
+  {
+   "k": "4/14(水)",
+   "t": "ドレスコーズのアルバム「緊張」発売",
+   "s": "文化"
+  },
+  {
+   "k": "12/19(土)",
+   "t": "トーガ×タビオの靴下 第7弾 発売",
+   "d": "全4型、2,420〜8,580円",
+   "s": "ファッション"
+  },
+  {
+   "k": "1/1(金)",
+   "t": "ディオール「リップ マキシマイザー」新版とティント 発売",
+   "d": "各5,060円",
+   "s": "ファッション"
+  },
+  {
+   "k": "1/3(日)",
+   "t": "アバクロンビー＆フィッチ銀座店 閉店",
+   "d": "国内はアウトレット2店とECに",
+   "s": "ファッション"
+  },
+  {
+   "k": "1/8(金)",
+   "t": "「その服は、モノクローム」展 開幕(文化学園服飾博物館)",
+   "d": "3月3日まで、一般1,000円",
+   "s": "ファッション"
+  },
+  {
+   "k": "1/21(木)",
+   "t": "エテュセ「水光ドロップ アイパレット」発売",
+   "d": "2色、各2,310円、数量限定",
+   "s": "ファッション"
+  }
+ ],
+ "calendarSrc": [
+  {
+   "t": "ITmedia NEWS",
+   "u": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+  },
+  {
+   "t": "GIGAZINE",
+   "u": "https://gigazine.net/news/20261217-jev-decision-model/"
+  },
+  {
+   "t": "NHK",
+   "u": "https://news.web.nhk/newsweb/na/nd-20261218de93415"
+  },
+  {
+   "t": "共同通信 / Yahoo!ニュース",
+   "u": "https://news.yahoo.co.jp/articles/1e6f35974f0b0a7b5edafb698c29f39a614a1232"
+  },
+  {
+   "t": "財経新聞(フィスコ)",
+   "u": "https://www.zaikei.co.jp/article/20261218/882987.html"
+  },
+  {
+   "t": "CRYPTO TIMES",
+   "u": "https://crypto-times.jp/news-micron-results-sox-nikkei-futures-1218/"
+  },
+  {
+   "t": "共同通信 / デイリースポーツ",
+   "u": "https://www.daily.co.jp/society/economics/2026/12/18/0021148093.shtml"
+  },
+  {
+   "t": "テレビ朝日系(ANN) / Yahoo!ニュース",
+   "u": "https://news.yahoo.co.jp/articles/d0b58694c4cfdf87a29efb22eb942a12c0f96722"
+  },
+  {
+   "t": "AFPBB News",
+   "u": "https://www.afpbb.com/articles/-/3667857"
+  },
+  {
+   "t": "JDN",
+   "u": "https://www.japandesign.ne.jp/news/2026/12/91515/"
+  },
+  {
+   "t": "Casa BRUTUS",
+   "u": "https://casabrutus.com/categories/design/498057"
+  },
+  {
+   "t": "AXIS",
+   "u": "https://www.axismag.jp/posts/2026/12/734065.html"
+  },
+  {
+   "t": "architecturephoto",
+   "u": "https://architecturephoto.net/261169/"
+  },
+  {
+   "t": "GMOインターネット",
+   "u": "https://internet.gmo/info/news/6/"
+  }
+ ],
+ "quick": [
+  {
+   "c": "AI",
+   "text": "声でPCを操作する無料のオープンソース「Opensky」が出た。OpenAIの「Skydive」の代わりをめざす。",
+   "m": "Mac・Windows・Linuxで動き、ChatGPTやGeminiとつなぐ。OllamaとWhisperを使えば、ネットなしでも動く。",
+   "src": {
+    "t": "GIGAZINE",
+    "u": "https://gigazine.net/news/20261218-opensky/"
+   }
+  },
+  {
+   "c": "AI",
+   "text": "DeNA、日本語の音声合成AI「Irodori-TTS」を軽くした版を無料で公開。",
+   "m": "元のモデルを「蒸留」して、生成は最大7.4倍速い。読み誤りの率は4%台で、元と遜色ないという。",
+   "src": {
+    "t": "PC Watch",
+    "u": "https://pc.watch.impress.co.jp/docs/news/2165629.html"
+   }
+  },
+  {
+   "c": "Web",
+   "text": "続き: JPRSなどのサーバー証明書は、19日0時に失効する。入れ替えは今日中に。",
+   "m": "11月5日23時より前に発行された証明書が対象。入れ替えないと、サイトに警告が出るおそれがある。",
+   "src": {
+    "t": "JPRS",
+    "u": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html"
+   }
+  },
+  {
+   "c": "デザイン",
+   "text": "玉山拓郎の、蛍光灯100本を一直線に並べた光の作品が、代々木公園で27日まで。",
+   "m": "長さ64メートル。催し「ARTE TOKYO」の一つで、パノラマ広場のあたりに置かれた。",
+   "src": {
+    "t": "Casa BRUTUS",
+    "u": "https://casabrutus.com/categories/art/497839"
+   }
+  },
+  {
+   "c": "経済",
+   "text": "トランプ大統領が、FRBのウォーシュ議長に「失望している」と述べた。",
+   "m": "17日、フロリダ州で発言。公の批判は初めてで、金利を「世界一低くすべきだ」と利下げを求めた。",
+   "src": {
+    "t": "時事ドットコム",
+    "u": "https://www.jiji.com/jc/article?k=2026121800235&g=int"
+   }
+  },
+  {
+   "c": "国際",
+   "text": "米議会がトランプ氏の拒否権を覆し、エプスタイン氏関連文書の開示を徹底させる法が成立した。",
+   "m": "第2次トランプ政権で拒否権が覆るのは初めて。被害者が司法長官を訴えられると明記した。",
+   "src": {
+    "t": "時事ドットコム",
+    "u": "https://www.jiji.com/jc/article?k=2026121800234&g=int"
+   }
+  },
+  {
+   "c": "国際",
+   "text": "英国のバーナム首相が、貴族院を廃止し、選挙で選ぶ上院に替える計画を発表した。",
+   "m": "17日に議会で表明。法案は貴族院自身の審議も必要で、強い抵抗が予想される。",
+   "src": {
+    "t": "時事ドットコム",
+    "u": "https://www.jiji.com/jc/article?k=2026121800252&g=int"
+   }
+  },
+  {
+   "c": "トレンド",
+   "text": "ファミマで、うさぎ柄の裏地のCUNEバッグ",
+   "m": "宝島社のブランドムックで、22日発売の4,290円。黒のメッセンジャーバッグに、うさぎのチャームが付く。",
+   "src": {
+    "t": "グルメ Watch",
+    "u": "https://gourmet.watch.impress.co.jp/docs/news/2165817.html"
+   }
+  },
+  {
+   "c": "お笑い",
+   "text": "「ガキの使い」の名物企画「山崎vsモリマン」全13作品が、20日からHuluなどで配信される。",
+   "m": "1996年に始まった、山崎邦正(現・月亭方正)とモリマンの対決シリーズ。2027年3月末までの期間限定。",
+   "src": {
+    "t": "お笑いナタリー",
+    "u": "https://natalie.mu/owarai/news/703348"
+   }
+  },
+  {
+   "c": "文化",
+   "text": "大阪中之島美術館が、2027年度から所蔵品を見せるシリーズ「NAKKAセレクト」を始める。",
+   "m": "常設の展示室がなく、約7000点の所蔵品を見る機会が少なかった。夏と冬の年2回開く。",
+   "src": {
+    "t": "美術手帖",
+    "u": "https://bijutsutecho.com/magazine/news/exhibition/33478"
+   }
+  },
+  {
+   "c": "ファッション",
+   "text": "アバクロ銀座店が1月3日に閉店",
+   "m": "2009年に開いた日本1号店。国内はアウトレット2店と通販だけになる。",
+   "src": {
+    "t": "WWDJAPAN",
+    "u": "https://www.wwdjapan.com/articles/2577483"
+   }
+  }
+ ],
+ "term": {
+  "w": "中立金利",
+  "text": "景気を温めも冷やしもしない、ちょうどよい金利の水準。政策金利がこれより低いと、お金は借りやすい「緩和的」な状態とされる。直接は測れず、推計に幅がある。日銀が利上げをどこまで続けるかを考える目安になる。",
+  "src": {
+   "t": "大和証券 金融・証券用語解説",
+   "u": "https://www.daiwa.jp/glossary/YST3601.html"
+  }
+ }
+}

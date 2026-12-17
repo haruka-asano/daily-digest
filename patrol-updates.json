@@ -1,16 +1,10 @@
 {
-  "generated": "2026-12-17T04:13:21.113Z",
+  "generated": "2026-12-17T23:11:17.495Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
-      "fresh": false
-    },
-    "HTML Review – Archive": {
-      "title": "Submissions are open",
-      "url": "https://thehtml.review/submit.html",
-      "date": "2026-11-01",
       "fresh": false
     },
     "It's Nice That": {
@@ -19,28 +13,10 @@
       "date": "2026-12-15",
       "fresh": false
     },
-    "Hallointer": {
-      "title": "catwentworth.com",
-      "url": "https://hallointer.net/catwentworth-com",
-      "date": "2026-12-11",
-      "fresh": false
-    },
-    "Another Graphic": {
-      "title": "Laura Mas",
-      "url": "https://anothergraphic.org/laura-mas/",
-      "date": "2026-12-17",
-      "fresh": true
-    },
-    "Fonts In Use": {
-      "title": "The Best Danish Book Design 2026",
-      "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
-      "date": "2026-12-16",
-      "fresh": true
-    },
-    "Brands in Motion": {
-      "title": "Yat Fung Leung",
-      "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
-      "date": "2026-12-02",
+    "HTML Review – Archive": {
+      "title": "Submissions are open",
+      "url": "https://thehtml.review/submit.html",
+      "date": "2026-11-01",
       "fresh": false
     },
     "The Brand Identity": {
@@ -49,11 +25,47 @@
       "date": "2026-12-17",
       "fresh": true
     },
-    "Visual Journal": {
-      "title": "Royal Copenhagen",
-      "url": "https://visualjournal.it/home/2026/royalcopenhagen",
-      "date": "2026-12-15",
+    "Fonts In Use": {
+      "title": "Simon Fraser University signage",
+      "url": "https://fontsinuse.com/uses/82244/simon-fraser-university-signage",
+      "date": "2026-12-17",
+      "fresh": true
+    },
+    "Another Graphic": {
+      "title": "Anna Shlomenko",
+      "url": "https://anothergraphic.org/anna-shlomenko/",
+      "date": "2026-12-18",
+      "fresh": true
+    },
+    "Brands in Motion": {
+      "title": "Yat Fung Leung",
+      "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
+      "date": "2026-12-02",
       "fresh": false
+    },
+    "Pentagram Archive": {
+      "title": "H.E.R.E. Journal",
+      "url": "https://www.pentagram.com/work/here-journal",
+      "date": "2026-12-18",
+      "fresh": true
+    },
+    "Hallointer": {
+      "title": "maxkohler.com",
+      "url": "https://hallointer.net/maxkohler-com",
+      "date": "2026-12-17",
+      "fresh": true
+    },
+    "Whitney Design": {
+      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
+      "url": "https://design.whitney.org/post/813893844258127872",
+      "date": "2020-12-02",
+      "fresh": false
+    },
+    "Visual Journal": {
+      "title": "Newstar Clinic",
+      "url": "https://visualjournal.it/home/2026/newstar",
+      "date": "2026-12-17",
+      "fresh": true
     },
     "SDA Member Archives": {
       "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
@@ -61,9 +73,27 @@
       "date": "2025-11-13",
       "fresh": false
     },
-    "Pentagram Archive": {
-      "title": "Firaxis Games",
-      "url": "https://www.pentagram.com/work/firaxis-games",
+    "Graphic Research （by 北千住デザインさん）": {
+      "title": "Land ahoy studio",
+      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
+      "date": "2026-10-07",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "Minolta CI story",
+      "url": "https://page-spread.com/minolta-ci-story/",
+      "date": "2026-12-17",
+      "fresh": true
+    },
+    "Nostos Books": {
+      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
+      "url": "https://nostos.jp/archives/497340",
+      "date": "2026-12-17",
+      "fresh": true
+    },
+    "Books Atelier": {
+      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
+      "url": "https://www.books-atelier.com/?pid=195283437",
       "date": "2026-12-17",
       "fresh": true
     },
@@ -73,45 +103,15 @@
       "date": "2025-10-23",
       "fresh": false
     },
-    "Whitney Design": {
-      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
-      "url": "https://design.whitney.org/post/813893844258127872",
-      "date": "2020-12-02",
-      "fresh": false
-    },
-    "Page Spread": {
-      "title": "Tsuguya Inoue Graphics 1981-2024",
-      "url": "https://page-spread.com/tsuguya-inoue-graphics-1981-2024/",
-      "date": "2026-12-16",
-      "fresh": true
-    },
-    "Books Atelier": {
-      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
-      "url": "https://www.books-atelier.com/?pid=195010847",
-      "date": "2026-12-02",
-      "fresh": false
-    },
-    "Graphic Research （by 北千住デザインさん）": {
-      "title": "Land ahoy studio",
-      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
-      "date": "2026-10-07",
-      "fresh": false
-    },
-    "Nostos Books": {
-      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
-      "url": "https://nostos.jp/archives/497340",
-      "date": "2026-12-17",
-      "fresh": true
-    },
     "IMA Pedia – Artist": {
-      "title": "暗室での試行錯誤を通して写真の本質を問う。中島宏樹写真展「まるがうまくかけない」",
-      "url": "https://imaonline.jp/news/exhibition/20261217/",
+      "title": "写真と現代社会の関係性を問い直す。石川和人が企画するGoodProject「IN RELATION」",
+      "url": "https://imaonline.jp/news/exhibition/20261217-2/",
       "date": "2026-12-17",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "暗室での試行錯誤を通して写真の本質を問う。中島宏樹写真展「まるがうまくかけない」",
-      "url": "https://imaonline.jp/news/exhibition/20261217/",
+      "title": "写真と現代社会の関係性を問い直す。石川和人が企画するGoodProject「IN RELATION」",
+      "url": "https://imaonline.jp/news/exhibition/20261217-2/",
       "date": "2026-12-17",
       "fresh": true
     },
