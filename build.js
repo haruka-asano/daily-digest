@@ -25,6 +25,9 @@ const G = {
   culture: { n: '文化', v: '--c-culture' },
   fashion: { n: 'ファッション・ビューティー', v: '--c-fashion' },
 };
+const LEN_FROM = '2026-11-11'; // この日以降の最新号は、文字数の目安を超えると警告
+const LEN = { h: 34, a: 72, b: 54, u: 54, ex: 120, m: 108 }; // 目安の1.2倍まで許容
+const WARN = [];
 const EX_FROM = '2026-10-23'; // この日付以降の「最新号」は、AI・経済・国際の記事に ex(やさしい解説)が必須
 const STUDY = ['design', 'web', 'econ', 'trend'];
 const HOBBY = ['film', 'comedy', 'culture', 'fashion'];
@@ -46,6 +49,7 @@ function validate(d, file, isLatest) {
     need([1, 2, 3].includes(c.s), `${where}: s(重要度)は 1〜3`);
     need(Number.isInteger(c.t) && c.t >= 1, `${where}: t(分)は1以上の整数`);
     for (const k of ['h', 'a', 'b', 'u', 'm']) need(typeof c[k] === 'string' && c[k].length > 0, `${where}: ${k} が空`);
+    if (isLatest && d.date >= LEN_FROM) for (const [k, n] of Object.entries(LEN)) if (typeof c[k] === 'string' && [...c[k]].length > n) WARN.push(`${file}: ${where}.${k} が長い(${[...c[k]].length}字 / 目安${n}字)`);
     need(Array.isArray(c.r) && c.r.length >= 1 && c.r.every((x) => x.t && isUrl(x.u)), `${where}: r(出典)にhttp(s)のURLが必要`);
     if (c.img) need(isUrl(c.img.u) && c.img.a && c.img.c, `${where}: img は u(http/https)・a(代替文)・c(出典表記)が必要`);
   };
@@ -344,6 +348,7 @@ if (allErrs.length) {
   console.error('チェックでエラーがありました:\n' + allErrs.join('\n'));
   process.exit(1);
 }
+if (WARN.length) console.warn('文字数の目安を超えている所(エラーではない。短くする):\n' + WARN.join('\n'));
 if (CHECK_ONLY) { console.log(`チェックOK(${files.length}件)`); process.exit(0); }
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
