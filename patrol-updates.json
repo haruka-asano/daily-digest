@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T23:11:18.475Z",
+  "generated": "2026-12-17T04:13:21.113Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -19,16 +19,22 @@
       "date": "2026-12-15",
       "fresh": false
     },
-    "Fonts In Use": {
-      "title": "The Best Danish Book Design 2026",
-      "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
-      "date": "2026-12-16",
-      "fresh": true
+    "Hallointer": {
+      "title": "catwentworth.com",
+      "url": "https://hallointer.net/catwentworth-com",
+      "date": "2026-12-11",
+      "fresh": false
     },
     "Another Graphic": {
       "title": "Laura Mas",
       "url": "https://anothergraphic.org/laura-mas/",
       "date": "2026-12-17",
+      "fresh": true
+    },
+    "Fonts In Use": {
+      "title": "The Best Danish Book Design 2026",
+      "url": "https://fontsinuse.com/uses/81287/the-best-danish-book-design-2026",
+      "date": "2026-12-16",
       "fresh": true
     },
     "Brands in Motion": {
@@ -37,17 +43,11 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Whitney Design": {
-      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
-      "url": "https://design.whitney.org/post/813893844258127872",
-      "date": "2020-12-02",
-      "fresh": false
-    },
-    "Hallointer": {
-      "title": "catwentworth.com",
-      "url": "https://hallointer.net/catwentworth-com",
-      "date": "2026-12-11",
-      "fresh": false
+    "The Brand Identity": {
+      "title": "Serviceplan Innovation and Bolt improve maps for wheelchair users",
+      "url": "https://the-brandidentity.com/project/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users",
+      "date": "2026-12-17",
+      "fresh": true
     },
     "Visual Journal": {
       "title": "Royal Copenhagen",
@@ -61,27 +61,9 @@
       "date": "2025-11-13",
       "fresh": false
     },
-    "Graphic Research （by 北千住デザインさん）": {
-      "title": "Land ahoy studio",
-      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
-      "date": "2026-10-07",
-      "fresh": false
-    },
-    "Books Atelier": {
-      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
-      "url": "https://www.books-atelier.com/?pid=195010847",
-      "date": "2026-12-02",
-      "fresh": false
-    },
-    "Page Spread": {
-      "title": "Tsuguya Inoue Graphics 1981-2024",
-      "url": "https://page-spread.com/tsuguya-inoue-graphics-1981-2024/",
-      "date": "2026-12-16",
-      "fresh": true
-    },
-    "Nostos Books": {
-      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
-      "url": "https://nostos.jp/archives/497340",
+    "Pentagram Archive": {
+      "title": "Firaxis Games",
+      "url": "https://www.pentagram.com/work/firaxis-games",
       "date": "2026-12-17",
       "fresh": true
     },
@@ -91,16 +73,46 @@
       "date": "2025-10-23",
       "fresh": false
     },
-    "IMA Pedia – Artist": {
-      "title": "IMA PHOTO ACADEMYの応募締切が2027年1月6日まで延長。オンライン説明会動画も公開",
-      "url": "https://imaonline.jp/news/ima/20261216/",
+    "Whitney Design": {
+      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
+      "url": "https://design.whitney.org/post/813893844258127872",
+      "date": "2020-12-02",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "Tsuguya Inoue Graphics 1981-2024",
+      "url": "https://page-spread.com/tsuguya-inoue-graphics-1981-2024/",
       "date": "2026-12-16",
       "fresh": true
     },
+    "Books Atelier": {
+      "title": "ONE, TWO, TREEAlexis Polineアレクシー・ポリン",
+      "url": "https://www.books-atelier.com/?pid=195010847",
+      "date": "2026-12-02",
+      "fresh": false
+    },
+    "Graphic Research （by 北千住デザインさん）": {
+      "title": "Land ahoy studio",
+      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
+      "date": "2026-10-07",
+      "fresh": false
+    },
+    "Nostos Books": {
+      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
+      "url": "https://nostos.jp/archives/497340",
+      "date": "2026-12-17",
+      "fresh": true
+    },
+    "IMA Pedia – Artist": {
+      "title": "暗室での試行錯誤を通して写真の本質を問う。中島宏樹写真展「まるがうまくかけない」",
+      "url": "https://imaonline.jp/news/exhibition/20261217/",
+      "date": "2026-12-17",
+      "fresh": true
+    },
     "IMA Graphy": {
-      "title": "IMA PHOTO ACADEMYの応募締切が2027年1月6日まで延長。オンライン説明会動画も公開",
-      "url": "https://imaonline.jp/news/ima/20261216/",
-      "date": "2026-12-16",
+      "title": "暗室での試行錯誤を通して写真の本質を問う。中島宏樹写真展「まるがうまくかけない」",
+      "url": "https://imaonline.jp/news/exhibition/20261217/",
+      "date": "2026-12-17",
       "fresh": true
     },
     "ECAL Typefaces": {
