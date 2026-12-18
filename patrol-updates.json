@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T23:11:17.495Z",
+  "generated": "2026-12-18T23:12:49.204Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -20,21 +20,21 @@
       "fresh": false
     },
     "The Brand Identity": {
-      "title": "Serviceplan Innovation and Bolt improve maps for wheelchair users",
-      "url": "https://the-brandidentity.com/project/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users",
-      "date": "2026-12-17",
+      "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
+      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
+      "date": "2026-12-18",
       "fresh": true
     },
     "Fonts In Use": {
-      "title": "Simon Fraser University signage",
-      "url": "https://fontsinuse.com/uses/82244/simon-fraser-university-signage",
-      "date": "2026-12-17",
+      "title": "New Provostry fountain at St. Vitus Cathedral, Prague",
+      "url": "https://fontsinuse.com/uses/80614/new-provostry-fountain-at-st-vitus-cathedral-",
+      "date": "2026-12-18",
       "fresh": true
     },
     "Another Graphic": {
-      "title": "Anna Shlomenko",
-      "url": "https://anothergraphic.org/anna-shlomenko/",
-      "date": "2026-12-18",
+      "title": "Cosme Mare",
+      "url": "https://anothergraphic.org/cosme-mare/",
+      "date": "2026-12-19",
       "fresh": true
     },
     "Brands in Motion": {
@@ -43,16 +43,16 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Pentagram Archive": {
-      "title": "H.E.R.E. Journal",
-      "url": "https://www.pentagram.com/work/here-journal",
-      "date": "2026-12-18",
-      "fresh": true
-    },
     "Hallointer": {
       "title": "maxkohler.com",
       "url": "https://hallointer.net/maxkohler-com",
       "date": "2026-12-17",
+      "fresh": true
+    },
+    "Pentagram Archive": {
+      "title": "Giorgia Lupi Interviewed for Hube Magazine",
+      "url": "https://hubemag.com/giorgia-lupi-the-human-side-of-data-design",
+      "date": "2026-12-19",
       "fresh": true
     },
     "Whitney Design": {
@@ -65,13 +65,13 @@
       "title": "Newstar Clinic",
       "url": "https://visualjournal.it/home/2026/newstar",
       "date": "2026-12-17",
-      "fresh": true
-    },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
       "fresh": false
+    },
+    "Books Atelier": {
+      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
+      "url": "https://www.books-atelier.com/?pid=195283437",
+      "date": "2026-12-17",
+      "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
@@ -80,22 +80,16 @@
       "fresh": false
     },
     "Page Spread": {
-      "title": "Minolta CI story",
-      "url": "https://page-spread.com/minolta-ci-story/",
-      "date": "2026-12-17",
+      "title": "COMME des GARÇONS Six New again 01-02+03-04+05+06-08",
+      "url": "https://page-spread.com/comme-des-garcons-six-new-again-01-08/",
+      "date": "2026-12-18",
       "fresh": true
     },
     "Nostos Books": {
       "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
       "url": "https://nostos.jp/archives/497340",
       "date": "2026-12-17",
-      "fresh": true
-    },
-    "Books Atelier": {
-      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
-      "url": "https://www.books-atelier.com/?pid=195283437",
-      "date": "2026-12-17",
-      "fresh": true
+      "fresh": false
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
@@ -103,16 +97,22 @@
       "date": "2025-10-23",
       "fresh": false
     },
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "写真と現代社会の関係性を問い直す。石川和人が企画するGoodProject「IN RELATION」",
-      "url": "https://imaonline.jp/news/exhibition/20261217-2/",
-      "date": "2026-12-17",
+      "title": "ファッション写真に革新をもたらしたリリアン・バスマン。日本初公開作品を多数紹介する個展開催",
+      "url": "https://imaonline.jp/news/exhibition/20261218/",
+      "date": "2026-12-18",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "写真と現代社会の関係性を問い直す。石川和人が企画するGoodProject「IN RELATION」",
-      "url": "https://imaonline.jp/news/exhibition/20261217-2/",
-      "date": "2026-12-17",
+      "title": "ファッション写真に革新をもたらしたリリアン・バスマン。日本初公開作品を多数紹介する個展開催",
+      "url": "https://imaonline.jp/news/exhibition/20261218/",
+      "date": "2026-12-18",
       "fresh": true
     },
     "ECAL Typefaces": {
