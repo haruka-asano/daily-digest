@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T23:12:49.204Z",
+  "generated": "2026-12-19T23:11:30.875Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -26,9 +26,9 @@
       "fresh": true
     },
     "Fonts In Use": {
-      "title": "New Provostry fountain at St. Vitus Cathedral, Prague",
-      "url": "https://fontsinuse.com/uses/80614/new-provostry-fountain-at-st-vitus-cathedral-",
-      "date": "2026-12-18",
+      "title": "Chippewa Pride",
+      "url": "https://fontsinuse.com/uses/80818/chippewa-pride",
+      "date": "2026-12-20",
       "fresh": true
     },
     "Another Graphic": {
@@ -43,17 +43,17 @@
       "date": "2026-12-02",
       "fresh": false
     },
-    "Hallointer": {
-      "title": "maxkohler.com",
-      "url": "https://hallointer.net/maxkohler-com",
-      "date": "2026-12-17",
-      "fresh": true
-    },
     "Pentagram Archive": {
       "title": "Giorgia Lupi Interviewed for Hube Magazine",
       "url": "https://hubemag.com/giorgia-lupi-the-human-side-of-data-design",
       "date": "2026-12-19",
       "fresh": true
+    },
+    "Hallointer": {
+      "title": "maxkohler.com",
+      "url": "https://hallointer.net/maxkohler-com",
+      "date": "2026-12-17",
+      "fresh": false
     },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
@@ -67,10 +67,10 @@
       "date": "2026-12-17",
       "fresh": false
     },
-    "Books Atelier": {
-      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
-      "url": "https://www.books-atelier.com/?pid=195283437",
-      "date": "2026-12-17",
+    "Page Spread": {
+      "title": "COMME des GARÇONS happy holidays DM Pack",
+      "url": "https://page-spread.com/comme-des-garcons-happy-holidays-dm-pack/",
+      "date": "2026-12-19",
       "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
@@ -79,22 +79,16 @@
       "date": "2026-10-07",
       "fresh": false
     },
-    "Page Spread": {
-      "title": "COMME des GARÇONS Six New again 01-02+03-04+05+06-08",
-      "url": "https://page-spread.com/comme-des-garcons-six-new-again-01-08/",
-      "date": "2026-12-18",
-      "fresh": true
+    "Books Atelier": {
+      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
+      "url": "https://www.books-atelier.com/?pid=195283437",
+      "date": "2026-12-17",
+      "fresh": false
     },
     "Nostos Books": {
       "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
       "url": "https://nostos.jp/archives/497340",
       "date": "2026-12-17",
-      "fresh": false
-    },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -103,16 +97,22 @@
       "date": "2025-11-13",
       "fresh": false
     },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "ファッション写真に革新をもたらしたリリアン・バスマン。日本初公開作品を多数紹介する個展開催",
-      "url": "https://imaonline.jp/news/exhibition/20261218/",
-      "date": "2026-12-18",
+      "title": "写真誕生200年、15周年を迎えるKYOTOGRAPHIE 京都国際写真祭2027。テーマは「TIME」",
+      "url": "https://imaonline.jp/news/event/20261219/",
+      "date": "2026-12-19",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "ファッション写真に革新をもたらしたリリアン・バスマン。日本初公開作品を多数紹介する個展開催",
-      "url": "https://imaonline.jp/news/exhibition/20261218/",
-      "date": "2026-12-18",
+      "title": "写真誕生200年、15周年を迎えるKYOTOGRAPHIE 京都国際写真祭2027。テーマは「TIME」",
+      "url": "https://imaonline.jp/news/event/20261219/",
+      "date": "2026-12-19",
       "fresh": true
     },
     "ECAL Typefaces": {
