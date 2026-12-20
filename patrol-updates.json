@@ -1,16 +1,10 @@
 {
-  "generated": "2026-12-19T23:11:30.875Z",
+  "generated": "2026-12-20T23:11:34.995Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
-      "fresh": false
-    },
-    "It's Nice That": {
-      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
-      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
-      "date": "2026-12-15",
       "fresh": false
     },
     "HTML Review – Archive": {
@@ -19,35 +13,35 @@
       "date": "2026-11-01",
       "fresh": false
     },
+    "It's Nice That": {
+      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
+      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
+      "date": "2026-12-15",
+      "fresh": false
+    },
+    "Fonts In Use": {
+      "title": "Gebrauchsgraphik, vol.&nbsp;6, issue&nbsp;9, September 1929",
+      "url": "https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9",
+      "date": "2026-12-20",
+      "fresh": true
+    },
     "The Brand Identity": {
       "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
       "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
       "date": "2026-12-18",
-      "fresh": true
-    },
-    "Fonts In Use": {
-      "title": "Chippewa Pride",
-      "url": "https://fontsinuse.com/uses/80818/chippewa-pride",
-      "date": "2026-12-20",
-      "fresh": true
+      "fresh": false
     },
     "Another Graphic": {
       "title": "Cosme Mare",
       "url": "https://anothergraphic.org/cosme-mare/",
       "date": "2026-12-19",
-      "fresh": true
+      "fresh": false
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
       "fresh": false
-    },
-    "Pentagram Archive": {
-      "title": "Giorgia Lupi Interviewed for Hube Magazine",
-      "url": "https://hubemag.com/giorgia-lupi-the-human-side-of-data-design",
-      "date": "2026-12-19",
-      "fresh": true
     },
     "Hallointer": {
       "title": "maxkohler.com",
@@ -67,17 +61,17 @@
       "date": "2026-12-17",
       "fresh": false
     },
+    "Pentagram Archive": {
+      "title": "Giorgia Lupi Interviewed for Hube Magazine",
+      "url": "https://hubemag.com/giorgia-lupi-the-human-side-of-data-design",
+      "date": "2026-12-19",
+      "fresh": false
+    },
     "Page Spread": {
       "title": "COMME des GARÇONS happy holidays DM Pack",
       "url": "https://page-spread.com/comme-des-garcons-happy-holidays-dm-pack/",
       "date": "2026-12-19",
       "fresh": true
-    },
-    "Graphic Research （by 北千住デザインさん）": {
-      "title": "Land ahoy studio",
-      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
-      "date": "2026-10-07",
-      "fresh": false
     },
     "Books Atelier": {
       "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
@@ -85,10 +79,22 @@
       "date": "2026-12-17",
       "fresh": false
     },
+    "Graphic Research （by 北千住デザインさん）": {
+      "title": "Land ahoy studio",
+      "url": "https://scrapbox.io/graphicresearch/Land_ahoy_studio",
+      "date": "2026-10-07",
+      "fresh": false
+    },
     "Nostos Books": {
-      "title": "井上嗣也作品集 INOUE TSUGUYA GRAPHIC WORKS 1981-2007",
-      "url": "https://nostos.jp/archives/497340",
-      "date": "2026-12-17",
+      "title": "竹尾洋紙店70周年記念 手漉和紙",
+      "url": "https://nostos.jp/archives/276379",
+      "date": "2026-12-21",
+      "fresh": true
+    },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -97,22 +103,16 @@
       "date": "2025-11-13",
       "fresh": false
     },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
-      "fresh": false
-    },
     "IMA Pedia – Artist": {
-      "title": "写真誕生200年、15周年を迎えるKYOTOGRAPHIE 京都国際写真祭2027。テーマは「TIME」",
-      "url": "https://imaonline.jp/news/event/20261219/",
-      "date": "2026-12-19",
+      "title": "スコットランドの羊たちを通して自然と人間の関係を見つめる遠藤文香個展が銀座蔦屋で開催",
+      "url": "https://imaonline.jp/news/exhibition/20261220-2/",
+      "date": "2026-12-20",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "写真誕生200年、15周年を迎えるKYOTOGRAPHIE 京都国際写真祭2027。テーマは「TIME」",
-      "url": "https://imaonline.jp/news/event/20261219/",
-      "date": "2026-12-19",
+      "title": "スコットランドの羊たちを通して自然と人間の関係を見つめる遠藤文香個展が銀座蔦屋で開催",
+      "url": "https://imaonline.jp/news/exhibition/20261220-2/",
+      "date": "2026-12-20",
       "fresh": true
     },
     "ECAL Typefaces": {
