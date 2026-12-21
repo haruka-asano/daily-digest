@@ -1,16 +1,10 @@
 {
-  "generated": "2026-12-20T23:11:34.995Z",
+  "generated": "2026-12-21T23:17:03.146Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
-      "fresh": false
-    },
-    "HTML Review – Archive": {
-      "title": "Submissions are open",
-      "url": "https://thehtml.review/submit.html",
-      "date": "2026-11-01",
       "fresh": false
     },
     "It's Nice That": {
@@ -19,23 +13,29 @@
       "date": "2026-12-15",
       "fresh": false
     },
-    "Fonts In Use": {
-      "title": "Gebrauchsgraphik, vol.&nbsp;6, issue&nbsp;9, September 1929",
-      "url": "https://fontsinuse.com/uses/82395/gebrauchsgraphik-vol-andnbsp-6-issueandnbsp-9",
-      "date": "2026-12-20",
-      "fresh": true
-    },
     "The Brand Identity": {
       "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
       "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
       "date": "2026-12-18",
       "fresh": false
     },
-    "Another Graphic": {
-      "title": "Cosme Mare",
-      "url": "https://anothergraphic.org/cosme-mare/",
-      "date": "2026-12-19",
+    "HTML Review – Archive": {
+      "title": "Submissions are open",
+      "url": "https://thehtml.review/submit.html",
+      "date": "2026-11-01",
       "fresh": false
+    },
+    "Another Graphic": {
+      "title": "Kunst Design Studio",
+      "url": "https://anothergraphic.org/kunst-design-studio/",
+      "date": "2026-12-22",
+      "fresh": true
+    },
+    "Fonts In Use": {
+      "title": "Les Colporteuses",
+      "url": "https://fontsinuse.com/uses/81012/les-colporteuses",
+      "date": "2026-12-21",
+      "fresh": true
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
@@ -49,35 +49,35 @@
       "date": "2026-12-17",
       "fresh": false
     },
+    "Pentagram Archive": {
+      "title": "The Dieline Asks Emily Oberman What She’d Like to Redesign in 2027",
+      "url": "https://thedieline.com/6-designers-on-what-they-want-to-redesign-in-2027/",
+      "date": "2026-12-22",
+      "fresh": true
+    },
+    "Visual Journal": {
+      "title": "Romy",
+      "url": "https://visualjournal.it/home/2026/romy",
+      "date": "2026-12-19",
+      "fresh": false
+    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
       "fresh": false
     },
-    "Visual Journal": {
-      "title": "Newstar Clinic",
-      "url": "https://visualjournal.it/home/2026/newstar",
-      "date": "2026-12-17",
-      "fresh": false
-    },
-    "Pentagram Archive": {
-      "title": "Giorgia Lupi Interviewed for Hube Magazine",
-      "url": "https://hubemag.com/giorgia-lupi-the-human-side-of-data-design",
-      "date": "2026-12-19",
-      "fresh": false
-    },
-    "Page Spread": {
-      "title": "COMME des GARÇONS happy holidays DM Pack",
-      "url": "https://page-spread.com/comme-des-garcons-happy-holidays-dm-pack/",
-      "date": "2026-12-19",
+    "Books Atelier": {
+      "title": "〈SIGNED〉石膏の菫 poem graphique鳥居良禅 Torii Ryozen",
+      "url": "https://www.books-atelier.com/?pid=195352640",
+      "date": "2026-12-21",
       "fresh": true
     },
-    "Books Atelier": {
-      "title": "Union des Artistes ModernesThe Union of Modern ArtistsUAM Catalogue",
-      "url": "https://www.books-atelier.com/?pid=195283437",
-      "date": "2026-12-17",
-      "fresh": false
+    "Page Spread": {
+      "title": "idea special edition: typography-ex [pt.0]",
+      "url": "https://page-spread.com/idea-typography-ex-pt0/",
+      "date": "2026-12-21",
+      "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Land ahoy studio",
@@ -86,16 +86,10 @@
       "fresh": false
     },
     "Nostos Books": {
-      "title": "竹尾洋紙店70周年記念 手漉和紙",
-      "url": "https://nostos.jp/archives/276379",
-      "date": "2026-12-21",
+      "title": "Joseph Beuys: We Go This Way &#124; Caroline Tisdall",
+      "url": "https://nostos.jp/archives/588513",
+      "date": "2026-12-22",
       "fresh": true
-    },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
-      "fresh": false
     },
     "SDA Member Archives": {
       "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
@@ -103,16 +97,22 @@
       "date": "2025-11-13",
       "fresh": false
     },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "スコットランドの羊たちを通して自然と人間の関係を見つめる遠藤文香個展が銀座蔦屋で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261220-2/",
-      "date": "2026-12-20",
+      "title": "写真、音楽、サブカルチャーを横断するロンドンの独立系出版社「PpR Editions」がflotsam booksでサインイベント",
+      "url": "https://imaonline.jp/news/event/20261221/",
+      "date": "2026-12-21",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "スコットランドの羊たちを通して自然と人間の関係を見つめる遠藤文香個展が銀座蔦屋で開催",
-      "url": "https://imaonline.jp/news/exhibition/20261220-2/",
-      "date": "2026-12-20",
+      "title": "写真、音楽、サブカルチャーを横断するロンドンの独立系出版社「PpR Editions」がflotsam booksでサインイベント",
+      "url": "https://imaonline.jp/news/event/20261221/",
+      "date": "2026-12-21",
       "fresh": true
     },
     "ECAL Typefaces": {
