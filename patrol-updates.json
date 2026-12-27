@@ -1,22 +1,10 @@
 {
-  "generated": "2026-12-26T23:11:02.958Z",
+  "generated": "2026-12-27T23:10:55.810Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
-      "fresh": false
-    },
-    "HTML Review – Archive": {
-      "title": "Submissions are open",
-      "url": "https://thehtml.review/submit.html",
-      "date": "2026-11-01",
-      "fresh": false
-    },
-    "The Brand Identity": {
-      "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
-      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
-      "date": "2026-12-18",
       "fresh": false
     },
     "It's Nice That": {
@@ -25,17 +13,35 @@
       "date": "2026-12-15",
       "fresh": false
     },
-    "Fonts In Use": {
-      "title": "Fortnum & Mason cracker advertising flyers",
-      "url": "https://fontsinuse.com/uses/82381/fortnum-and-mason-cracker-advertising-flyers",
-      "date": "2026-12-27",
-      "fresh": true
+    "The Brand Identity": {
+      "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
+      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
+      "date": "2026-12-18",
+      "fresh": false
+    },
+    "HTML Review – Archive": {
+      "title": "Submissions are open",
+      "url": "https://thehtml.review/submit.html",
+      "date": "2026-11-01",
+      "fresh": false
     },
     "Another Graphic": {
       "title": "Urszula Grigorova",
       "url": "https://anothergraphic.org/urszula-grigorova/",
       "date": "2026-12-25",
       "fresh": false
+    },
+    "Fonts In Use": {
+      "title": "Wild Animals I Have Known by Ernest Thompson Seton, Charles Scribner’s Sons",
+      "url": "https://fontsinuse.com/uses/82436/wild-animals-i-have-known-by-ernest-thompson-",
+      "date": "2026-12-27",
+      "fresh": true
+    },
+    "Hallointer": {
+      "title": "bigtimechoices.eka-gd-ma.ee/",
+      "url": "https://hallointer.net/bigtimechoices-eka-gd-ma-ee",
+      "date": "2026-12-26",
+      "fresh": true
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
@@ -48,12 +54,6 @@
       "url": "https://www.pentagram.com/news/pentagram-2026-year-in-review",
       "date": "2026-12-23",
       "fresh": false
-    },
-    "Hallointer": {
-      "title": "bigtimechoices.eka-gd-ma.ee/",
-      "url": "https://hallointer.net/bigtimechoices-eka-gd-ma-ee",
-      "date": "2026-12-26",
-      "fresh": true
     },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
@@ -68,33 +68,21 @@
       "fresh": false
     },
     "Books Atelier": {
-      "title": "〈SIGNED〉石膏の菫 poem graphique鳥居良禅 Torii Ryozen",
-      "url": "https://www.books-atelier.com/?pid=195352640",
-      "date": "2026-12-21",
-      "fresh": false
+      "title": "視覚言語Language of VisionGyorgy Kepesジョージ・ケペッシュ",
+      "url": "https://www.books-atelier.com/?pid=195467289",
+      "date": "2026-12-27",
+      "fresh": true
     },
-    "SDA Member Archives": {
-      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
-      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
-      "date": "2025-11-13",
-      "fresh": false
+    "Page Spread": {
+      "title": "idea 280 : DesignX2K",
+      "url": "https://page-spread.com/idea-280-designx2k/",
+      "date": "2026-12-27",
+      "fresh": true
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Takamasa Asano",
       "url": "https://scrapbox.io/graphicresearch/Takamasa_Asano",
       "date": "2026-12-22",
-      "fresh": false
-    },
-    "Page Spread": {
-      "title": "idea 313 : Warp Records",
-      "url": "https://page-spread.com/idea-313-warp-records/",
-      "date": "2026-12-26",
-      "fresh": true
-    },
-    "Nostos Books": {
-      "title": "年末年始の営業日につきまして",
-      "url": "https://nostos.jp/archives/401020",
-      "date": "2026-12-24",
       "fresh": false
     },
     "Bird Graphics": {
@@ -103,16 +91,28 @@
       "date": "2025-10-23",
       "fresh": false
     },
-    "IMA Graphy": {
-      "title": "来年2月、横浜でCP+2027が開催",
-      "url": "https://imaonline.jp/news/event/20261226/",
-      "date": "2026-12-26",
-      "fresh": true
+    "SDA Member Archives": {
+      "title": "「第５８回 日本サインデザイン大賞／経済産業大臣賞 大賞セミナー」開催報告",
+      "url": "https://member.sign.or.jp/news/%e3%80%8c%e7%ac%ac%ef%bc%95%ef%bc%98%e5%9b%9e-%e6%97%a5%e6%9c%ac%e3%82%b5%e3%82%a4%e3%83%b3%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3%e5%a4%a7%e8%b3%9e%ef%bc%8f%e7%b5%8c%e6%b8%88%e7%94%a3%e6%a5%ad%e5%a4%a7/",
+      "date": "2025-11-13",
+      "fresh": false
+    },
+    "Nostos Books": {
+      "title": "年末年始の営業日につきまして",
+      "url": "https://nostos.jp/archives/401020",
+      "date": "2026-12-24",
+      "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "来年2月、横浜でCP+2027が開催",
-      "url": "https://imaonline.jp/news/event/20261226/",
-      "date": "2026-12-26",
+      "title": "ドキュメンタリー写真の巨匠、パオロ・ペレグリンがオンライントークショー",
+      "url": "https://imaonline.jp/news/event/20261227/",
+      "date": "2026-12-27",
+      "fresh": true
+    },
+    "IMA Graphy": {
+      "title": "ドキュメンタリー写真の巨匠、パオロ・ペレグリンがオンライントークショー",
+      "url": "https://imaonline.jp/news/event/20261227/",
+      "date": "2026-12-27",
       "fresh": true
     },
     "ECAL Typefaces": {
