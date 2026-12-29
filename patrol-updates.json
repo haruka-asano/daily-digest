@@ -1,22 +1,10 @@
 {
-  "generated": "2026-12-28T23:10:59.342Z",
+  "generated": "2026-12-29T23:13:12.814Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
-      "fresh": false
-    },
-    "It's Nice That": {
-      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
-      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
-      "date": "2026-12-15",
-      "fresh": false
-    },
-    "The Brand Identity": {
-      "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
-      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
-      "date": "2026-12-18",
       "fresh": false
     },
     "HTML Review – Archive": {
@@ -25,9 +13,21 @@
       "date": "2026-11-01",
       "fresh": false
     },
+    "The Brand Identity": {
+      "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
+      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
+      "date": "2026-12-18",
+      "fresh": false
+    },
+    "It's Nice That": {
+      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
+      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
+      "date": "2026-12-15",
+      "fresh": false
+    },
     "Fonts In Use": {
-      "title": "Chicago Seed, Vol. 3, No. 11",
-      "url": "https://fontsinuse.com/uses/82406/chicago-seed-vol-3-no-11",
+      "title": "The Mountain Goats at The Fillmore poster series",
+      "url": "https://fontsinuse.com/uses/82104/the-mountain-goats-at-the-fillmore-poster-ser",
       "date": "2026-12-29",
       "fresh": true
     },
@@ -36,12 +36,6 @@
       "url": "https://anothergraphic.org/zhuohan-shao/",
       "date": "2026-12-29",
       "fresh": true
-    },
-    "Hallointer": {
-      "title": "bigtimechoices.eka-gd-ma.ee/",
-      "url": "https://hallointer.net/bigtimechoices-eka-gd-ma-ee",
-      "date": "2026-12-26",
-      "fresh": false
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
@@ -55,10 +49,10 @@
       "date": "2026-12-23",
       "fresh": false
     },
-    "Visual Journal": {
-      "title": "Meret",
-      "url": "https://visualjournal.it/home/2026/meret",
-      "date": "2026-12-21",
+    "Hallointer": {
+      "title": "bigtimechoices.eka-gd-ma.ee/",
+      "url": "https://hallointer.net/bigtimechoices-eka-gd-ma-ee",
+      "date": "2026-12-26",
       "fresh": false
     },
     "Whitney Design": {
@@ -67,11 +61,17 @@
       "date": "2020-12-02",
       "fresh": false
     },
+    "Visual Journal": {
+      "title": "Meret",
+      "url": "https://visualjournal.it/home/2026/meret",
+      "date": "2026-12-21",
+      "fresh": false
+    },
     "Books Atelier": {
       "title": "視覚言語Language of VisionGyorgy Kepesジョージ・ケペッシュ",
       "url": "https://www.books-atelier.com/?pid=195467289",
       "date": "2026-12-27",
-      "fresh": true
+      "fresh": false
     },
     "Graphic Research （by 北千住デザインさん）": {
       "title": "Takamasa Asano",
@@ -79,17 +79,17 @@
       "date": "2026-12-22",
       "fresh": false
     },
-    "Nostos Books": {
-      "title": "年末年始の営業日につきまして",
-      "url": "https://nostos.jp/archives/401020",
-      "date": "2026-12-24",
-      "fresh": false
-    },
     "Page Spread": {
       "title": "idea 286 : underworld graphic remixed by tomato",
       "url": "https://page-spread.com/idea-286-underworld/",
       "date": "2026-12-29",
       "fresh": true
+    },
+    "Nostos Books": {
+      "title": "年末年始の営業日につきまして",
+      "url": "https://nostos.jp/archives/401020",
+      "date": "2026-12-24",
+      "fresh": false
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
@@ -104,15 +104,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "筑波の山々で出会った痕跡を収めた『山の響』。山頂、麓の街、山の外へと巡回する写真展",
-      "url": "https://imaonline.jp/news/exhibition/20261228/",
-      "date": "2026-12-28",
+      "title": "2026年IMAインタビューまとめ！リン・チーペン、遠藤文香、池坊専宗、ヴィヴィアン・サッセンなどなど",
+      "url": "https://imaonline.jp/news/others/20261229/",
+      "date": "2026-12-29",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "筑波の山々で出会った痕跡を収めた『山の響』。山頂、麓の街、山の外へと巡回する写真展",
-      "url": "https://imaonline.jp/news/exhibition/20261228/",
-      "date": "2026-12-28",
+      "title": "2026年IMAインタビューまとめ！リン・チーペン、遠藤文香、池坊専宗、ヴィヴィアン・サッセンなどなど",
+      "url": "https://imaonline.jp/news/others/20261229/",
+      "date": "2026-12-29",
       "fresh": true
     },
     "ECAL Typefaces": {
