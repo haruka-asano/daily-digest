@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:13:12.814Z",
+  "generated": "2026-12-30T23:11:06.965Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -7,16 +7,16 @@
       "date": "2026-08-18",
       "fresh": false
     },
-    "HTML Review – Archive": {
-      "title": "Submissions are open",
-      "url": "https://thehtml.review/submit.html",
-      "date": "2026-11-01",
-      "fresh": false
-    },
     "The Brand Identity": {
       "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
       "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
       "date": "2026-12-18",
+      "fresh": false
+    },
+    "HTML Review – Archive": {
+      "title": "Submissions are open",
+      "url": "https://thehtml.review/submit.html",
+      "date": "2026-11-01",
       "fresh": false
     },
     "It's Nice That": {
@@ -26,15 +26,9 @@
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "The Mountain Goats at The Fillmore poster series",
-      "url": "https://fontsinuse.com/uses/82104/the-mountain-goats-at-the-fillmore-poster-ser",
-      "date": "2026-12-29",
-      "fresh": true
-    },
-    "Another Graphic": {
-      "title": "Zhuohan Shao",
-      "url": "https://anothergraphic.org/zhuohan-shao/",
-      "date": "2026-12-29",
+      "title": "Frankie Paul – Live & Love album art",
+      "url": "https://fontsinuse.com/uses/82408/frankie-paul-live-and-love-album-art",
+      "date": "2026-12-30",
       "fresh": true
     },
     "Brands in Motion": {
@@ -43,22 +37,22 @@
       "date": "2026-12-02",
       "fresh": false
     },
+    "Another Graphic": {
+      "title": "Zhuohan Shao",
+      "url": "https://anothergraphic.org/zhuohan-shao/",
+      "date": "2026-12-29",
+      "fresh": false
+    },
+    "Hallointer": {
+      "title": "jk-keller.com",
+      "url": "https://hallointer.net/jk-keller-com",
+      "date": "2026-12-31",
+      "fresh": true
+    },
     "Pentagram Archive": {
       "title": "Pentagram 2026 Year in Review",
       "url": "https://www.pentagram.com/news/pentagram-2026-year-in-review",
       "date": "2026-12-23",
-      "fresh": false
-    },
-    "Hallointer": {
-      "title": "bigtimechoices.eka-gd-ma.ee/",
-      "url": "https://hallointer.net/bigtimechoices-eka-gd-ma-ee",
-      "date": "2026-12-26",
-      "fresh": false
-    },
-    "Whitney Design": {
-      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
-      "url": "https://design.whitney.org/post/813893844258127872",
-      "date": "2020-12-02",
       "fresh": false
     },
     "Visual Journal": {
@@ -67,34 +61,10 @@
       "date": "2026-12-21",
       "fresh": false
     },
-    "Books Atelier": {
-      "title": "視覚言語Language of VisionGyorgy Kepesジョージ・ケペッシュ",
-      "url": "https://www.books-atelier.com/?pid=195467289",
-      "date": "2026-12-27",
-      "fresh": false
-    },
-    "Graphic Research （by 北千住デザインさん）": {
-      "title": "Takamasa Asano",
-      "url": "https://scrapbox.io/graphicresearch/Takamasa_Asano",
-      "date": "2026-12-22",
-      "fresh": false
-    },
-    "Page Spread": {
-      "title": "idea 286 : underworld graphic remixed by tomato",
-      "url": "https://page-spread.com/idea-286-underworld/",
-      "date": "2026-12-29",
-      "fresh": true
-    },
-    "Nostos Books": {
-      "title": "年末年始の営業日につきまして",
-      "url": "https://nostos.jp/archives/401020",
-      "date": "2026-12-24",
-      "fresh": false
-    },
-    "Bird Graphics": {
-      "title": "しゅうまつのやわらかな、",
-      "url": "https://www.bird-graphics.com/?p=44711",
-      "date": "2025-10-23",
+    "Whitney Design": {
+      "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
+      "url": "https://design.whitney.org/post/813893844258127872",
+      "date": "2020-12-02",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -103,16 +73,46 @@
       "date": "2025-11-13",
       "fresh": false
     },
+    "Graphic Research （by 北千住デザインさん）": {
+      "title": "Takamasa Asano",
+      "url": "https://scrapbox.io/graphicresearch/Takamasa_Asano",
+      "date": "2026-12-22",
+      "fresh": false
+    },
+    "Books Atelier": {
+      "title": "視覚言語Language of VisionGyorgy Kepesジョージ・ケペッシュ",
+      "url": "https://www.books-atelier.com/?pid=195467289",
+      "date": "2026-12-27",
+      "fresh": false
+    },
+    "Nostos Books": {
+      "title": "年末年始の営業日につきまして",
+      "url": "https://nostos.jp/archives/401020",
+      "date": "2026-12-24",
+      "fresh": false
+    },
+    "Page Spread": {
+      "title": "idea 142 + 322 Helmut Schmid Covers and Features",
+      "url": "https://page-spread.com/idea-142-322-helmut-schmid/",
+      "date": "2026-12-30",
+      "fresh": true
+    },
+    "Bird Graphics": {
+      "title": "しゅうまつのやわらかな、",
+      "url": "https://www.bird-graphics.com/?p=44711",
+      "date": "2025-10-23",
+      "fresh": false
+    },
     "IMA Pedia – Artist": {
-      "title": "2026年IMAインタビューまとめ！リン・チーペン、遠藤文香、池坊専宗、ヴィヴィアン・サッセンなどなど",
-      "url": "https://imaonline.jp/news/others/20261229/",
-      "date": "2026-12-29",
+      "title": "ウィン・シャが捉えた坂本龍一の創作の時間。未発表写真を収録した写真集『Music for Film』刊行",
+      "url": "https://imaonline.jp/news/photobook/20261230/",
+      "date": "2026-12-30",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "2026年IMAインタビューまとめ！リン・チーペン、遠藤文香、池坊専宗、ヴィヴィアン・サッセンなどなど",
-      "url": "https://imaonline.jp/news/others/20261229/",
-      "date": "2026-12-29",
+      "title": "ウィン・シャが捉えた坂本龍一の創作の時間。未発表写真を収録した写真集『Music for Film』刊行",
+      "url": "https://imaonline.jp/news/photobook/20261230/",
+      "date": "2026-12-30",
       "fresh": true
     },
     "ECAL Typefaces": {
