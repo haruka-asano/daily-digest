@@ -1,10 +1,16 @@
 {
-  "generated": "2026-12-30T23:11:06.965Z",
+  "generated": "2026-12-31T23:11:22.382Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
       "url": "https://www.siteofsites.co/post/product-spotlight-with-yael-renous-brik",
       "date": "2026-08-18",
+      "fresh": false
+    },
+    "It's Nice That": {
+      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
+      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
+      "date": "2026-12-15",
       "fresh": false
     },
     "The Brand Identity": {
@@ -19,28 +25,22 @@
       "date": "2026-11-01",
       "fresh": false
     },
-    "It's Nice That": {
-      "title": "Got a problem? Maybe we can help! Submit your burning Creative Career Conundrums",
-      "url": "https://www.itsnicethat.com/articles/creative-career-conundrums-if-you-could-jobs-advice-141226",
-      "date": "2026-12-15",
+    "Another Graphic": {
+      "title": "Zhuohan Shao",
+      "url": "https://anothergraphic.org/zhuohan-shao/",
+      "date": "2026-12-29",
       "fresh": false
     },
     "Fonts In Use": {
-      "title": "Frankie Paul – Live & Love album art",
-      "url": "https://fontsinuse.com/uses/82408/frankie-paul-live-and-love-album-art",
-      "date": "2026-12-30",
+      "title": "Die besten Glückwünsche zum neuen Jahr 1951",
+      "url": "https://fontsinuse.com/uses/44571/die-besten-glueckwuensche-zum-neuen-jahr-1951",
+      "date": "2027-01-01",
       "fresh": true
     },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
-      "fresh": false
-    },
-    "Another Graphic": {
-      "title": "Zhuohan Shao",
-      "url": "https://anothergraphic.org/zhuohan-shao/",
-      "date": "2026-12-29",
       "fresh": false
     },
     "Hallointer": {
@@ -55,16 +55,16 @@
       "date": "2026-12-23",
       "fresh": false
     },
-    "Visual Journal": {
-      "title": "Meret",
-      "url": "https://visualjournal.it/home/2026/meret",
-      "date": "2026-12-21",
-      "fresh": false
-    },
     "Whitney Design": {
       "title": "Staff Gift Sticker Four-inch sticker created to adorn a gift box...",
       "url": "https://design.whitney.org/post/813893844258127872",
       "date": "2020-12-02",
+      "fresh": false
+    },
+    "Visual Journal": {
+      "title": "Meret",
+      "url": "https://visualjournal.it/home/2026/meret",
+      "date": "2026-12-21",
       "fresh": false
     },
     "SDA Member Archives": {
@@ -85,17 +85,17 @@
       "date": "2026-12-27",
       "fresh": false
     },
+    "Page Spread": {
+      "title": "Lance Wyman: The Monograph",
+      "url": "https://page-spread.com/lance-wyman-the-monograph/",
+      "date": "2026-12-31",
+      "fresh": true
+    },
     "Nostos Books": {
       "title": "年末年始の営業日につきまして",
       "url": "https://nostos.jp/archives/401020",
       "date": "2026-12-24",
       "fresh": false
-    },
-    "Page Spread": {
-      "title": "idea 142 + 322 Helmut Schmid Covers and Features",
-      "url": "https://page-spread.com/idea-142-322-helmut-schmid/",
-      "date": "2026-12-30",
-      "fresh": true
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
