@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:11:22.382Z",
+  "generated": "2027-01-01T23:17:50.663Z",
   "updates": {
     "Site of Sites": {
       "title": "Product Spotlight with Yael Renous / Brik",
@@ -13,17 +13,23 @@
       "date": "2026-12-15",
       "fresh": false
     },
+    "HTML Review – Archive": {
+      "title": "Submissions are open",
+      "url": "https://thehtml.review/submit.html",
+      "date": "2026-11-01",
+      "fresh": false
+    },
     "The Brand Identity": {
       "title": "AREA 17 draws on the history of contracts for Spellbook’s identity",
       "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
       "date": "2026-12-18",
       "fresh": false
     },
-    "HTML Review – Archive": {
-      "title": "Submissions are open",
-      "url": "https://thehtml.review/submit.html",
-      "date": "2026-11-01",
-      "fresh": false
+    "Fonts In Use": {
+      "title": "The American Furniture Co. bicycles ad",
+      "url": "https://fontsinuse.com/uses/82634/the-american-furniture-co-bicycles-ad",
+      "date": "2027-01-01",
+      "fresh": true
     },
     "Another Graphic": {
       "title": "Zhuohan Shao",
@@ -31,28 +37,22 @@
       "date": "2026-12-29",
       "fresh": false
     },
-    "Fonts In Use": {
-      "title": "Die besten Glückwünsche zum neuen Jahr 1951",
-      "url": "https://fontsinuse.com/uses/44571/die-besten-glueckwuensche-zum-neuen-jahr-1951",
-      "date": "2027-01-01",
-      "fresh": true
-    },
     "Brands in Motion": {
       "title": "Yat Fung Leung",
       "url": "https://www.brandsinmotion.xyz/resource/interview-yat-fung-leung",
       "date": "2026-12-02",
       "fresh": false
     },
-    "Hallointer": {
-      "title": "jk-keller.com",
-      "url": "https://hallointer.net/jk-keller-com",
-      "date": "2026-12-31",
-      "fresh": true
-    },
     "Pentagram Archive": {
       "title": "Pentagram 2026 Year in Review",
       "url": "https://www.pentagram.com/news/pentagram-2026-year-in-review",
       "date": "2026-12-23",
+      "fresh": false
+    },
+    "Hallointer": {
+      "title": "jk-keller.com",
+      "url": "https://hallointer.net/jk-keller-com",
+      "date": "2026-12-31",
       "fresh": false
     },
     "Whitney Design": {
@@ -85,17 +85,17 @@
       "date": "2026-12-27",
       "fresh": false
     },
-    "Page Spread": {
-      "title": "Lance Wyman: The Monograph",
-      "url": "https://page-spread.com/lance-wyman-the-monograph/",
-      "date": "2026-12-31",
-      "fresh": true
-    },
     "Nostos Books": {
       "title": "年末年始の営業日につきまして",
       "url": "https://nostos.jp/archives/401020",
       "date": "2026-12-24",
       "fresh": false
+    },
+    "Page Spread": {
+      "title": "idea 308 : Mevis &#038; Van Deursen",
+      "url": "https://page-spread.com/idea-308-mevis-van-deursen/",
+      "date": "2027-01-02",
+      "fresh": true
     },
     "Bird Graphics": {
       "title": "しゅうまつのやわらかな、",
@@ -104,15 +104,15 @@
       "fresh": false
     },
     "IMA Pedia – Artist": {
-      "title": "ウィン・シャが捉えた坂本龍一の創作の時間。未発表写真を収録した写真集『Music for Film』刊行",
-      "url": "https://imaonline.jp/news/photobook/20261230/",
-      "date": "2026-12-30",
+      "title": "2027年1月前半の運勢【マコのポジティブ占い】",
+      "url": "https://imaonline.jp/news/others/20270101/",
+      "date": "2027-01-01",
       "fresh": true
     },
     "IMA Graphy": {
-      "title": "ウィン・シャが捉えた坂本龍一の創作の時間。未発表写真を収録した写真集『Music for Film』刊行",
-      "url": "https://imaonline.jp/news/photobook/20261230/",
-      "date": "2026-12-30",
+      "title": "2027年1月前半の運勢【マコのポジティブ占い】",
+      "url": "https://imaonline.jp/news/others/20270101/",
+      "date": "2027-01-01",
       "fresh": true
     },
     "ECAL Typefaces": {
